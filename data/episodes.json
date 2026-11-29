@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T02:50:30Z",
+ "updated": "2026-11-29T01:27:29Z",
  "sources": {
   "bbc6": {
    "name": "BBC 6 Minute English",
@@ -1132,6 +1132,17 @@
    "name": "TED Talks Daily",
    "items": [
     {
+     "id": "ted:6b0714d75f5f2316633ac0c8",
+     "title": "How to weave a cultural legacy through storytelling | Cohen Bradley (re-release)",
+     "date": "2026-11-28",
+     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b0714d75f5f2316633ac0c8/media.mp3",
+     "dur": 794,
+     "link": "https://audiocollective.ted.com/",
+     "desc": "\"I think of legacy as the weaving together of our stories passed on as a whole,\" says Haida storyteller Cohen Bradley. Highlighting the significance of potlatch ceremonies (or gift-giving feasts) and other Indigenous traditions of the Haida Nation, Bradley shares why we all should prioritize our collective legacies -- and how they live on through the stories we tell. Hosted on Acast. See acast.com…",
+     "transcript": null,
+     "tx": "2004f1cc006da396"
+    },
+    {
      "id": "ted:6b05d68657045eccfdcd6ecc",
      "title": "Want to be happy? Be grateful | David Steindl-Rast",
      "date": "2026-11-27",
@@ -1532,16 +1543,6 @@
      "link": "https://go.ted.com/jennifercearns",
      "desc": "Many people fear AI is eroding our humanity, replacing real relationships with synthetic ones that leave us lonelier than ever. Digital anthropologist Jennifer Cearns believes the opposite may be true. After talking to hundreds of people who turn to AI for grief, love, friendship and more, she pokes holes in this familiar fear — and hints at what these strange new relationships can teach us about …",
      "transcript": "https://www.ted.com/talks/jennifer_cearns_how_people_are_using_ai_to_grieve_love_and_connect/transcript"
-    },
-    {
-     "id": "ted:6adf721fa8783bd475575090",
-     "title": "How video games can power up your parenting | Hannah Boquet (re-release)",
-     "date": "2026-10-27",
-     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6adf721fa8783bd475575090/media.mp3",
-     "dur": 1020,
-     "link": "https://go.ted.com/hannahbouquet",
-     "desc": "Parenting an eye-rolling teenager glued to a gaming system is not a simple feat, but what if you could turn screen time into an opportunity for connection? Hannah Boquet shares how she decided to play video games with her kids and discovered the power of esports to foster trust, communication and essential life skills. Dive deeper into how you can strengthen family bonds, support your child’s deve…",
-     "transcript": "https://www.ted.com/talks/hannah_boquet_how_video_games_can_power_up_your_parenting/transcript"
     }
    ]
   },
@@ -2234,6 +2235,16 @@
    "name": "All Ears English",
    "items": [
     {
+     "id": "allears:04ed29cc-d7f7-11f1-911d-0346270084ac",
+     "title": "AEE: Making Friends in English Part 1: How to Talk to Strangers",
+     "date": "2026-11-28",
+     "audio": "https://traffic.megaphone.fm/ALLE9370967475.mp3",
+     "dur": 963,
+     "link": "https://www.allearsenglish.com/",
+     "desc": "Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+     "tx": "51d7d4c535bf057e"
+    },
+    {
      "id": "allears:d8ed7340-d7f6-11f1-bc84-330cae016afa",
      "title": "AEE 2729: Are You Still Wondering How to Use Yet and Already?",
      "date": "2026-11-26",
@@ -2586,15 +2597,6 @@
      "date": "2026-10-07",
      "audio": "https://traffic.megaphone.fm/ALLE9806597345.mp3",
      "dur": 1107,
-     "link": "https://www.allearsenglish.com/fluencyscore",
-     "desc": "Want to know your English level? Take our free English-level quiz here to find out what your current English level is.  Do you love All Ears English?  Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featur…"
-    },
-    {
-     "id": "allears:0f9344e0-b238-11f1-8bfc-b3624c885bae",
-     "title": "AEE 2699: When to Avoid the Word Regurgitate in English",
-     "date": "2026-10-06",
-     "audio": "https://traffic.megaphone.fm/ALLE5202990616.mp3",
-     "dur": 1098,
      "link": "https://www.allearsenglish.com/fluencyscore",
      "desc": "Want to know your English level? Take our free English-level quiz here to find out what your current English level is.  Do you love All Ears English?  Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featur…"
     }
