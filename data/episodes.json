@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T01:27:29Z",
+ "updated": "2026-11-30T02:04:19Z",
  "sources": {
   "bbc6": {
    "name": "BBC 6 Minute English",
@@ -1132,6 +1132,17 @@
    "name": "TED Talks Daily",
    "items": [
     {
+     "id": "ted:6b07193cc144bb032ec2f837",
+     "title": "Sunday Pick: Does your job title even matter? with Gokul Rajaram | from WorkLife with Molly Graham",
+     "date": "2026-11-29",
+     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b07193cc144bb032ec2f837/media.mp3",
+     "dur": 3189,
+     "link": "https://audiocollective.ted.com/",
+     "desc": "When you’re looking for a new job or reevaluating your position, it can feel like your job title is what determines your value at a company. But how much do titles really matter? According to Gokul Rajaram , not much at all. Gokul is known in the tech industry as an exceptional product leader, but he’s also an expert at picking great companies to work for. In this episode of How to Get What You Wa…",
+     "skip": true,
+     "transcript": null
+    },
+    {
      "id": "ted:6b0714d75f5f2316633ac0c8",
      "title": "How to weave a cultural legacy through storytelling | Cohen Bradley (re-release)",
      "date": "2026-11-28",
@@ -1533,16 +1544,6 @@
      "link": "https://go.ted.com/jonpowers",
      "desc": "Solar energy and storage are the fastest, cheapest ways to add electricity to the grid. So why are small towns across the US pausing or banning these projects? Clean energy entrepreneur Jon Powers shows how fossil fuel companies are waging disinformation campaigns at the local level — and calls for a rapid-response team that sends trusted messengers (like firefighters and farmers) to get communiti…",
      "transcript": "https://www.ted.com/talks/jon_powers_how_fossil_fuel_companies_keep_your_energy_costs_high/transcript"
-    },
-    {
-     "id": "ted:6adb8f7a52428fc30bf6f9ca",
-     "title": "How people are using AI to grieve, love and connect | Jennifer Cearns",
-     "date": "2026-10-28",
-     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6adb8f7a52428fc30bf6f9ca/media.mp3",
-     "dur": 1020,
-     "link": "https://go.ted.com/jennifercearns",
-     "desc": "Many people fear AI is eroding our humanity, replacing real relationships with synthetic ones that leave us lonelier than ever. Digital anthropologist Jennifer Cearns believes the opposite may be true. After talking to hundreds of people who turn to AI for grief, love, friendship and more, she pokes holes in this familiar fear — and hints at what these strange new relationships can teach us about …",
-     "transcript": "https://www.ted.com/talks/jennifer_cearns_how_people_are_using_ai_to_grieve_love_and_connect/transcript"
     }
    ]
   },
@@ -2606,6 +2607,16 @@
    "name": "BBC The Archers",
    "items": [
     {
+     "id": "archers:urn:bbc:podcast:m0034xs5",
+     "title": "The Archers · 29/11/2026",
+     "date": "2026-11-29",
+     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0ppgmf8.mp3",
+     "dur": 798,
+     "link": "https://www.bbc.co.uk/programmes/m0034xs5",
+     "desc": "There’s a special guest at St Stephens, and a mystery is solved.",
+     "tx": "f9cceca8054d00a3"
+    },
+    {
      "id": "archers:urn:bbc:podcast:m0034mhc",
      "title": "The Archers · 27/11/2026",
      "date": "2026-11-27",
@@ -2962,15 +2973,6 @@
      "dur": 774,
      "link": "https://www.bbc.co.uk/programmes/m0032r53",
      "desc": "At Berrow Farm, Martyn Gibson is concerned about costs in their challenging pig industry and warns Jazzer that they’ll need to make hefty savings. Jazzer fishes for information – does he mean job losses? Martyn assures him that Jazzer's job at least is safe. Jazzer is worried. Hannah’s put an offer in for her first house – and what about Neil? After talking about the stormy forecast for the weddin…"
-    },
-    {
-     "id": "archers:urn:bbc:podcast:m0032sb7",
-     "title": "The Archers · 13/10/2026",
-     "date": "2026-10-13",
-     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0pf8hp4.mp3",
-     "dur": 775,
-     "link": "https://www.bbc.co.uk/programmes/m0032sb7",
-     "desc": "Keira and Henry wish Khalil a happy 16th birthday and promise him a treat at the school shop. Keira is looking forward to dancing and celebrating with the boys at the wedding, however she’s less impressed at having to go to school over half term for catch up lessons. Waiting in the shop queue, Henry almost lets slip that he knows about Khalil’s childhood cancer and covers himself, however Khalil i…"
     }
    ]
   },
