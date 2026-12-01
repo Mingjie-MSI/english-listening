@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T02:04:19Z",
+ "updated": "2026-12-01T09:28:27Z",
  "sources": {
   "bbc6": {
    "name": "BBC 6 Minute English",
@@ -413,6 +413,27 @@
    "name": "NPR Short Wave",
    "items": [
     {
+     "id": "shortwave:332fa5a3-0229-4472-810c-f62e94602ee5",
+     "title": "Are mushroom supplements legit?",
+     "date": "2026-12-01",
+     "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/edf65996-7669-4705-8a42-9eee467d22dd/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=edf65996-7669-4705-8a42-9eee467d22dd&feed=F0qJcgXZ&t=podcast&e=nx-s1-6050957&p=510351&d=605&size=9690009",
+     "dur": 605,
+     "link": "https://www.npr.org/2026/12/01/nx-s1-6050957/mushroom-supplement-health-hype-science",
+     "desc": "Today, we sort fact from fungal fiction. Mushrooms have nutritional value — they contain vitamins, fiber, and protein. They’re also having something of a moment in the form of health supplements. On social media, influencers promise better immune health and focus. But just how real are these claims? Science reporter Ari Daniel takes us through the research. Read more of Ari’s mushroom reporting he…",
+     "transcript": "https://www.npr.org/transcripts/nx-s1-6050957",
+     "tx": "1a29b4fd2f4fd7c7"
+    },
+    {
+     "id": "shortwave:d9835c70-69c1-424a-a6eb-05cbd2d7294f",
+     "title": "Use your dreams to get unstuck | Your Turn",
+     "date": "2026-11-30",
+     "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/affd9df9-f6a4-45a8-a1c0-3d964225a06e/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=affd9df9-f6a4-45a8-a1c0-3d964225a06e&feed=F0qJcgXZ&t=podcast&e=nx-s1-6051336&p=510351&d=2080&size=33281298",
+     "dur": 2080,
+     "link": "https://www.npr.org/2026/11/30/nx-s1-6051336/dream-science-analysis-mind-conscious",
+     "desc": "Recently, we’ve been listening to NPR’s newest podcast, Your Turn . Hosted by health correspondent Allison Aubrey, each episode is designed to help you navigate the twists and turns of midlife – with practical, evidence-backed ideas for everything from maintaining your memory to managing burnout. In this episode, the science that powers your dreams. What is your unconscious telling you… and why? I…",
+     "transcript": "https://www.npr.org/transcripts/nx-s1-6051336"
+    },
+    {
      "id": "shortwave:fafc9091-06dd-4b54-bcc6-98ce67ae736e",
      "title": "Feeling more anxious? Researchers may know what’s driving it",
      "date": "2026-11-27",
@@ -797,26 +818,6 @@
      "link": "https://www.npr.org/2026/09/23/nx-s1-5974052/measles-outbreak-epidemic-vaccination-rfk",
      "desc": "Measles is making a comeback. Ongoing outbreaks in Pennsylvania, South Carolina, Texas, and Utah have documented hundreds of cases, mostly among unvaccinated people. And while local and federal politicians debate the definitions and impact of those measles-associated deaths, health experts worry that we’re overlooking the real problem: the threat of a full-scale epidemic. Today, we talk to one of …",
      "transcript": "https://www.npr.org/transcripts/nx-s1-5974052"
-    },
-    {
-     "id": "shortwave:be3f5f24-7bc3-42c3-a973-2fbaa7bb2410",
-     "title": "The science of self-worth (and how to boost yours)",
-     "date": "2026-09-22",
-     "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/b86ef78d-e61d-4d89-822d-f0b1147d9341/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=b86ef78d-e61d-4d89-822d-f0b1147d9341&feed=F0qJcgXZ&t=podcast&e=nx-s1-5968850&p=510351&d=765&size=12244576",
-     "dur": 765,
-     "link": "https://www.npr.org/2026/09/22/nx-s1-5968850/self-worth-science-memory-reconsolidation",
-     "desc": "Your self-worth today can be affected by your memories. But you have power over those memories – when you re-experience them. By doing that, you can reshape your self-esteem for the better and change your perspective. That idea and the broader science of self-worth are at the heart of Marisa Franco’s new book Worth. It’s so intriguing to us, we couldn’t pass up the chance to share it with you. Tha…",
-     "transcript": "https://www.npr.org/transcripts/nx-s1-5968850"
-    },
-    {
-     "id": "shortwave:65f05bfb-0f95-46cf-8a06-2690c6d92c53",
-     "title": "Why we should all be 'bookmaxxing'",
-     "date": "2026-09-19",
-     "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/280cc23f-b5ca-41af-9ec4-8f51101ca6fb/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=280cc23f-b5ca-41af-9ec4-8f51101ca6fb&feed=F0qJcgXZ&t=podcast&e=nx-s1-5968677&p=510351&d=658&size=10541017",
-     "dur": 658,
-     "link": "https://www.npr.org/2026/09/18/nx-s1-5968677/reading-fun-brain-science",
-     "desc": "Remember your mom, dad and teachers telling you to read because it’s good for you? Well, a compilation of the latest research shows they were right. “Reading is one of the simplest and most accessible activities for actually supporting cognitive performance, brain health, mental health, but also overall wellbeing throughout our lives,” said Christelle Langley, a cognitive neuroscientist at the Uni…",
-     "transcript": "https://www.npr.org/transcripts/nx-s1-5968677"
     }
    ]
   },
@@ -1131,6 +1132,16 @@
   "ted": {
    "name": "TED Talks Daily",
    "items": [
+    {
+     "id": "ted:6b0c7233f46394931a2704df",
+     "title": "How to build a reputation that gets you job referrals | Stephen Oommen",
+     "date": "2026-11-30",
+     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b0c7233f46394931a2704df/media.mp3",
+     "dur": 1206,
+     "link": "https://go.ted.com/StephenOommen",
+     "desc": "In a job market where AI filters out resumes, floods hiring teams’ inboxes and makes it hard to tell who’s even real, a personal referral can go a long way. So how do you get one? Reputation expert Stephen Oommen breaks down what people who consistently get referred have in common — and shares a simple question that could unlock the network that’s been right in front of you all along. Hosted on Ac…",
+     "transcript": null
+    },
     {
      "id": "ted:6b07193cc144bb032ec2f837",
      "title": "Sunday Pick: Does your job title even matter? with Gokul Rajaram | from WorkLife with Molly Graham",
@@ -1534,22 +1545,21 @@
      "link": "https://go.ted.com/sheridanvoysey",
      "desc": "Who could you call at 2am when everything’s gone wrong? Friendship expert Sheridan Voysey believes we’re in a friendship recession, with many of us forgetting how to foster meaningful relationships. He explores three hidden barriers keeping us apart, why it feels harder to make friends as an adult — and how to nurture the deep connections that sustain us. Hosted on Acast. See acast.com/privacy for…",
      "transcript": "https://www.ted.com/talks/sheridan_voysey_how_to_make_friends_and_keep_them/transcript"
-    },
-    {
-     "id": "ted:6ae35ff72ce0a6edbe8a84d3",
-     "title": "How fossil fuel companies keep your energy costs high | Jon Powers",
-     "date": "2026-10-29",
-     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6ae35ff72ce0a6edbe8a84d3/media.mp3",
-     "dur": 727,
-     "link": "https://go.ted.com/jonpowers",
-     "desc": "Solar energy and storage are the fastest, cheapest ways to add electricity to the grid. So why are small towns across the US pausing or banning these projects? Clean energy entrepreneur Jon Powers shows how fossil fuel companies are waging disinformation campaigns at the local level — and calls for a rapid-response team that sends trusted messengers (like firefighters and farmers) to get communiti…",
-     "transcript": "https://www.ted.com/talks/jon_powers_how_fossil_fuel_companies_keep_your_energy_costs_high/transcript"
     }
    ]
   },
   "inourtime": {
    "name": "BBC In Our Time",
    "items": [
+    {
+     "id": "inourtime:urn:bbc:podcast:p0pkv1j3",
+     "title": "Archive: The Cell",
+     "date": "2026-11-30",
+     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0pkv1z5.mp3",
+     "dur": 2635,
+     "link": "https://www.bbc.co.uk/programmes/p0pkv1j3",
+     "desc": "Every organism alive today consists of one or more cells: a single human body contains up to a hundred trillion of them. In this archive episode, first released in September 2012, Melvyn Bragg and guests discuss the origins and structure of the cell, which was first observed in 1665 by the English polymath Robert Hooke (1635-1703). The first life on Earth was a single-celled organism which is thou…"
+    },
     {
      "id": "inourtime:urn:bbc:podcast:m0033g1x",
      "title": "Immune cells",
@@ -1810,21 +1820,23 @@
      "dur": 3222,
      "link": "https://www.bbc.co.uk/programmes/m002xgz1",
      "desc": "Misha Glenny and guests discuss one of the towering figures of Brazilian and world literature, Machado de Assis (1839 - 1908). He was the descendant of slaves and built his career while slavery was still in place in Brazil (abolished 1888) and many of his characters were from the slave-owning class who were also the readers of his books. At the time, those readers were delighted to see themselves …"
-    },
-    {
-     "id": "inourtime:urn:bbc:podcast:m002x5jl",
-     "title": "The Evolution of Trees",
-     "date": "2026-07-02",
-     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0npng58.mp3",
-     "dur": 3283,
-     "link": "https://www.bbc.co.uk/programmes/m002x5jl",
-     "desc": "Misha Glenny and guests discuss the earliest evidence we have of the existence of trees and how even plants we might have on windowsills or as vegetables in gardens can and do, in the right conditions, evolve into trees. Since their emergence around 400 million years ago after low lying plants started to develop stronger stems and grow taller and more upright, trees have transformed our planet, so…"
     }
    ]
   },
   "lifekit": {
    "name": "NPR Life Kit",
    "items": [
+    {
+     "id": "lifekit:80ce8c76-0f6f-4ba4-a377-300bd1c1828d",
+     "title": "Your path out of credit card debt",
+     "date": "2026-11-30",
+     "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510338/npr.simplecastaudio.com/8ae5a040-e346-4b89-ba6b-625f91f1fbd4/episodes/4599b468-98b3-459b-bf1f-10e0cd7d5a76/audio/128/default.mp3?awCollectionId=8ae5a040-e346-4b89-ba6b-625f91f1fbd4&awEpisodeId=4599b468-98b3-459b-bf1f-10e0cd7d5a76&feed=XkY2SBZJ&t=podcast&e=nx-s1-6054162&p=510338&d=1007&size=16114878",
+     "dur": 1007,
+     "link": "https://www.npr.org/2026/11/30/nx-s1-6054162/your-path-out-of-credit-card-debt",
+     "desc": "Credit card debt can make you feel stressed, ashamed and lonely. But there are proven strategies to free yourself from this burden. In this episode, five tips to help you get out from under credit card debt. This episode originally published October 6, 2025. Follow us on Instagram: @nprlifekit Sign up for our newsletter here. Have an episode idea or feedback you want to share? Email us at lifekit@…",
+     "transcript": "https://www.npr.org/transcripts/nx-s1-6054162",
+     "tx": "e97abfb36128e0eb"
+    },
     {
      "id": "lifekit:ee30560e-8d6f-46c2-b18f-a18777519c58",
      "title": "How to avoid counterfeit and unsafe products online",
@@ -2219,22 +2231,31 @@
      "link": "https://www.npr.org/2026/08/31/nx-s1-5946731/find-your-lost-keys-faster-with-these-techniques",
      "desc": "Finding missing items isn't a matter of \"looking harder.\" There's an art and a science to it. The next time you misplace your wedding ring, try these strategies to hunt it down. They'll make your search process faster, smoother and calmer. Life Kit digital editor Malaka Gharib talks with visual search experts, a metal detector enthusiast and a detective about their best tricks for finding what's l…",
      "transcript": "https://www.npr.org/transcripts/nx-s1-5946731"
-    },
-    {
-     "id": "lifekit:80c075d8-eaa6-4db0-ac8a-99dbf384d135",
-     "title": "How to stop fixating on your body in the era of GLP-1s",
-     "date": "2026-08-27",
-     "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510338/npr.simplecastaudio.com/8ae5a040-e346-4b89-ba6b-625f91f1fbd4/episodes/6e1c4f30-1ca7-4784-8895-079c6e783e89/audio/128/default.mp3?awCollectionId=8ae5a040-e346-4b89-ba6b-625f91f1fbd4&awEpisodeId=6e1c4f30-1ca7-4784-8895-079c6e783e89&feed=XkY2SBZJ&t=podcast&e=nx-s1-5945735&p=510338&d=1295&size=20723297",
-     "dur": 1295,
-     "link": "https://www.npr.org/2026/08/27/nx-s1-5945735/how-to-stop-fixating-on-your-body-in-the-era-of-glp-1s",
-     "desc": "It can be difficult to love how your body looks, or even like it. But what if you could expand the way you think about your body? This episode, psychologist Diana Hill shares how to practice body image flexibility and appreciate all of the ways your body allows you to experience the world. She gives mental exercises that help you fixate less on your appearance in an image-obsessed culture. Follow …",
-     "transcript": "https://www.npr.org/transcripts/nx-s1-5945735"
     }
    ]
   },
   "allears": {
    "name": "All Ears English",
    "items": [
+    {
+     "id": "allears:6f4434ee-dd76-11f1-93f9-8b9bec7f5d1a",
+     "title": "AEE 2731: How to Tell Self Deprecating Stories in English with Martin Johnston",
+     "date": "2026-12-01",
+     "audio": "https://traffic.megaphone.fm/ALLE5053431912.mp3",
+     "dur": 1353,
+     "link": "https://www.allearsenglish.com/",
+     "desc": "Learn more about your ad choices. Visit podcastchoices.com/adchoices"
+    },
+    {
+     "id": "allears:508687d2-dd76-11f1-9f87-cb247590e2ac",
+     "title": "AEE 2730: Should You Still Learn English?",
+     "date": "2026-11-30",
+     "audio": "https://traffic.megaphone.fm/ALLE6492701799.mp3",
+     "dur": 1087,
+     "link": "https://www.allearsenglish.com/",
+     "desc": "Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+     "tx": "71e809c5aa0d10c1"
+    },
     {
      "id": "allears:04ed29cc-d7f7-11f1-911d-0346270084ac",
      "title": "AEE: Making Friends in English Part 1: How to Talk to Strangers",
@@ -2582,24 +2603,6 @@
      "dur": 1210,
      "link": "https://www.allearsenglish.com/fluencyscore",
      "desc": "Want to know your English level? Take our free English-level quiz here to find out what your current English level is.  Do you love All Ears English?  Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featur…"
-    },
-    {
-     "id": "allears:67c4ad48-b238-11f1-a86a-63d016c5adfe",
-     "title": "AEE 2701: Us Neither or We Neither? Would you Believe… Neither!",
-     "date": "2026-10-08",
-     "audio": "https://traffic.megaphone.fm/ALLE4503754130.mp3",
-     "dur": 991,
-     "link": "https://www.allearsenglish.com/fluencyscore",
-     "desc": "Want to know your English level? Take our free English-level quiz here to find out what your current English level is.  Do you love All Ears English?  Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featur…"
-    },
-    {
-     "id": "allears:3d38372a-b238-11f1-a4d2-a31a959f4446",
-     "title": "AEE 2700: What Would You Do for a Million Dollars?",
-     "date": "2026-10-07",
-     "audio": "https://traffic.megaphone.fm/ALLE9806597345.mp3",
-     "dur": 1107,
-     "link": "https://www.allearsenglish.com/fluencyscore",
-     "desc": "Want to know your English level? Take our free English-level quiz here to find out what your current English level is.  Do you love All Ears English?  Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featur…"
     }
    ]
   },
@@ -2607,13 +2610,23 @@
    "name": "BBC The Archers",
    "items": [
     {
+     "id": "archers:urn:bbc:podcast:m0034xtk",
+     "title": "The Archers · 30/11/2026",
+     "date": "2026-11-30",
+     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0ppgms1.mp3",
+     "dur": 784,
+     "link": "https://www.bbc.co.uk/programmes/m0034xtk",
+     "desc": "Lily attempts to help a loved one see sense, and there’s a spanner in the works at the Bull.",
+     "tx": "602fc27b8a038be5"
+    },
+    {
      "id": "archers:urn:bbc:podcast:m0034xs5",
      "title": "The Archers · 29/11/2026",
      "date": "2026-11-29",
      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0ppgmf8.mp3",
      "dur": 798,
      "link": "https://www.bbc.co.uk/programmes/m0034xs5",
-     "desc": "There’s a special guest at St Stephens, and a mystery is solved.",
+     "desc": "Alan chats to his special guest, poet and bell enthusiast Ian McMillan, who has been at St Stephen’s over the weekend hanging the new bell. Alan tells him that when he heard on Friday that the final payment had been made by a parishioner, he got down on his knees to thank God. David and Elizabeth admire their mother who they can see on the front pew with Leonard. Jill’s so excited about the bell b…",
      "tx": "f9cceca8054d00a3"
     },
     {
@@ -2623,7 +2636,7 @@
      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0pnx6g3.mp3",
      "dur": 791,
      "link": "https://www.bbc.co.uk/programmes/m0034mhc",
-     "desc": "Sunday 22nd to Friday, 27th November 2026 Writer: Katie Hims Director: Jeremy Howe Editor: Jeremy Howe Ben Archer … Ben Norris Josh Archer … Sam Wilkinson Natasha Archer … Mali Harries Harrison Burns … James Cartwright Neil Carter … Brian Hewlett Susan Carter … Charlotte Martin Alan Franks … John Telfer Usha Franks … Souad Faress Martyn Gibson … Jon Glover Eddie Grundy … Trevor Harrison Ed Grundy …",
+     "desc": "Josh offers to look at Esme’s accounts. He’s shocked to see how badly Meadow Farm is doing. He’s honest with her – maybe she can carry on until the spring or sell some of the young stock, but it’s not looking good. Esme doesn’t think his gloomy outlook is helping her. He responds that there’s a difference between struggling and drowning, and you have to know when you’re beaten. Martyn has had some…",
      "tx": "e87bb3ff2bec8d6d"
     },
     {
@@ -2964,15 +2977,6 @@
      "dur": 764,
      "link": "https://www.bbc.co.uk/programmes/m0032r5l",
      "desc": "After two days of being ignored by Khalil, Keira has had enough and confronts him on the bus to school. He thinks she should know why he’s not talking to her, but she is adamant that she hasn’t got a clue. Later, Khalil reveals to Henry that Keira broke her promise, telling Henry about Khalil’s childhood cancer. Henry reveals that he actually found out online via a fundraising page featuring an ol…"
-    },
-    {
-     "id": "archers:urn:bbc:podcast:m0032r53",
-     "title": "The Archers · 14/10/2026",
-     "date": "2026-10-14",
-     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0pf8j39.mp3",
-     "dur": 774,
-     "link": "https://www.bbc.co.uk/programmes/m0032r53",
-     "desc": "At Berrow Farm, Martyn Gibson is concerned about costs in their challenging pig industry and warns Jazzer that they’ll need to make hefty savings. Jazzer fishes for information – does he mean job losses? Martyn assures him that Jazzer's job at least is safe. Jazzer is worried. Hannah’s put an offer in for her first house – and what about Neil? After talking about the stormy forecast for the weddin…"
     }
    ]
   },
