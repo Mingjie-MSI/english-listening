@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T09:28:27Z",
+ "updated": "2026-12-02T16:17:43Z",
  "sources": {
   "bbc6": {
    "name": "BBC 6 Minute English",
@@ -413,6 +413,17 @@
    "name": "NPR Short Wave",
    "items": [
     {
+     "id": "shortwave:8fbfa7b8-f31e-4c64-997d-e6e0bc5101ec",
+     "title": "Could we treat cancer with personalized vaccines?",
+     "date": "2026-12-02",
+     "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/21103fa0-dc97-48fa-9c08-053ee0950167/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=21103fa0-dc97-48fa-9c08-053ee0950167&feed=F0qJcgXZ&t=podcast&e=nx-s1-6036788&p=510351&d=700&size=11203857",
+     "dur": 700,
+     "link": "https://www.npr.org/2026/12/02/nx-s1-6036788/cancer-vaccine-science-medicine",
+     "desc": "It sounds futuristic, almost delusional: a vaccine that could cure cancer. But thanks to new mRNA breakthroughs, a handful of promising experimental trials and newfound investor support, that could be our new reality. NPR’s consumer health correspondent Yuki Noguchi explains what’s shifted in the science… and why doctors and patients alike are hopeful about this new medical technology. Interested …",
+     "transcript": "https://www.npr.org/transcripts/nx-s1-6036788",
+     "tx": "12fdaf7d983ebfce"
+    },
+    {
      "id": "shortwave:332fa5a3-0229-4472-810c-f62e94602ee5",
      "title": "Are mushroom supplements legit?",
      "date": "2026-12-01",
@@ -808,22 +819,23 @@
      "link": "https://www.npr.org/2026/09/25/nx-s1-5953022/weather-super-rain-climate-extreme-godzilla-el-nino",
      "desc": "The world is bracing for the worst effects of a Super El Niño. Or a Godzilla El Niño. But what does that really even mean? For millennia El Niño has shaped weather across the globe, fueling flooding in parts of the U.S., droughts and wildfires in Australia and Indonesia, and disrupting fisheries across the Pacific. Scientists have long wondered if human activities — chiefly the burning of fossil f…",
      "transcript": "https://www.npr.org/transcripts/nx-s1-5953022"
-    },
-    {
-     "id": "shortwave:ba4f38a3-1e49-4e5b-8540-3790122a8547",
-     "title": "Vaccinated or not, we’re on the brink of a measles epidemic",
-     "date": "2026-09-23",
-     "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/042f306b-3241-4610-838c-bfa3ce7a1b55/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=042f306b-3241-4610-838c-bfa3ce7a1b55&feed=F0qJcgXZ&t=podcast&e=nx-s1-5974052&p=510351&d=858&size=13743377",
-     "dur": 858,
-     "link": "https://www.npr.org/2026/09/23/nx-s1-5974052/measles-outbreak-epidemic-vaccination-rfk",
-     "desc": "Measles is making a comeback. Ongoing outbreaks in Pennsylvania, South Carolina, Texas, and Utah have documented hundreds of cases, mostly among unvaccinated people. And while local and federal politicians debate the definitions and impact of those measles-associated deaths, health experts worry that we’re overlooking the real problem: the threat of a full-scale epidemic. Today, we talk to one of …",
-     "transcript": "https://www.npr.org/transcripts/nx-s1-5974052"
     }
    ]
   },
   "planetmoney": {
    "name": "NPR Planet Money",
    "items": [
+    {
+     "id": "planetmoney:e7faeb51-4a8e-4fa7-a421-fb1ddd0a0722",
+     "title": "Remembering Warren Buffett’s big bet",
+     "date": "2026-12-02",
+     "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/4b9b0914-6963-4cc2-82aa-387784a10e4c/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=4b9b0914-6963-4cc2-82aa-387784a10e4c&feed=hvWWWzRv&t=podcast&e=nx-s1-6060870&p=510289&d=1268&size=20289079",
+     "dur": 1268,
+     "link": "https://www.npr.org/2026/12/02/nx-s1-6060870/warren-buffett-obituary-seides-bet-index-hedge",
+     "desc": "Warren Buffett has died. And at Planet Money , we’re remembering a bet he once made. Buffett is known for many things: his huge investment returns, his pledge to give away most of his wealth, his folksy charm, wisdom, and frugality. And then there’s that bet. In 2006, Buffett bet a million dollars that over ten years, his investment in the most brainless, boring fund would do better than the inves…",
+     "transcript": "https://www.npr.org/transcripts/nx-s1-6060870",
+     "tx": "50bb1f908ba50068"
+    },
     {
      "id": "planetmoney:c1a4114a-d661-4e44-8e4b-6f0c0833878c",
      "title": "The economics of podcasting and NPR+",
@@ -1116,22 +1128,33 @@
      "link": "https://www.npr.org/2026/08/26/nx-s1-5943609/summer-school-antarctica",
      "desc": "This episode is packed with your best economic ideas from around the world and a penguin interview. It all comes together in this final session of Summer School 2026. Pack your parka, we’re headed to Antarctica. First, we’ll travel back in time to the late 1970s when NPR was a scrappy young network, with a synth soundtrack , and tons of heart. Science reporter Ira Flatow took a trip to the South P…",
      "transcript": "https://www.npr.org/transcripts/nx-s1-5943609"
-    },
-    {
-     "id": "planetmoney:b23000fa-66fb-4df2-a3be-455bf17c5477",
-     "title": "Who decides what big box sells? Our GAME got us answers",
-     "date": "2026-08-21",
-     "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/9130f48d-4fd4-444e-b120-02f86c0e2cf5/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=9130f48d-4fd4-444e-b120-02f86c0e2cf5&feed=hvWWWzRv&t=podcast&e=nx-s1-5940897&p=510289&d=2278&size=36461592",
-     "dur": 2278,
-     "link": "https://www.npr.org/2026/08/21/nx-s1-5940897/buyer-boardgame-bigbox-target-walmart",
-     "desc": "There’s a room where the fates of retail products are decided. Will they make it onto the shelves of the big box stores? Usually the rest of us can’t get inside the room where decisions are made – until now! Today on the show, we pitch the Planet Money game, Sell Me a Sasquatch, to big box retailers. We go behind the scenes to learn about how products end up on big box store shelves, what’s going …",
-     "transcript": "https://www.npr.org/transcripts/nx-s1-5940897"
     }
    ]
   },
   "ted": {
    "name": "TED Talks Daily",
    "items": [
+    {
+     "id": "ted:6b0eebef6e85744b0974fa0d",
+     "title": "How to build your support network | Raj Panjabi",
+     "date": "2026-12-02",
+     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b0eebef6e85744b0974fa0d/media.mp3",
+     "dur": 2709,
+     "link": "https://go.ted.com/rajpanjabi26",
+     "desc": "Physician Raj Panjabi knows a thing or two about navigating crises: he fled civil war as a child and, later in life, helped guide the United States’ pandemic response when he was senior director for global health security. In conversation with “TED Talks Daily” host Elise Hu, he shares why slow-moving crises are so hard to spot, what the Situation Room taught him about taking decisive action and t…",
+     "transcript": "https://www.ted.com/talks/raj_panjabi_how_to_build_your_support_network/transcript"
+    },
+    {
+     "id": "ted:6b0c72e0f46394931a2704e0",
+     "title": "How to squeeze all the juice out of retirement | Riley Moynes (re-release)",
+     "date": "2026-12-01",
+     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b0c72e0f46394931a2704e0/media.mp3",
+     "dur": 942,
+     "link": "https://audiocollective.ted.com/",
+     "desc": "Despite common belief, retirement takes more than financial planning. And while you may be beyond ready to go on permanent vacation, you also have to psychologically prepare for when the novelty wears off. Riley Moynes explains the four phases of retirement and offers a framework for how to avoid the inevitable pitfalls of taking it too easy in order to help you make the most of your golden years.…",
+     "transcript": null,
+     "tx": "7e8658127dc9b19b"
+    },
     {
      "id": "ted:6b0c7233f46394931a2704df",
      "title": "How to build a reputation that gets you job referrals | Stephen Oommen",
@@ -1525,26 +1548,6 @@
      "link": "https://audiocollective.ted.com/",
      "desc": "Scientist Saad Bhamla is on a mission to answer a question most people don't think to ask: How do insects pee? Taking inspiration from the incredible \"butt flickers\" of the glassy-winged sharpshooter, Bhamla presents a fascinating study of the physics behind how bugs take care of business and invites us to be more curious about the seemingly mundane. Hosted on Acast. See acast.com/privacy for more…",
      "transcript": null
-    },
-    {
-     "id": "ted:6ad667bb98b58b8b524628ec",
-     "title": "Zombie roaches and other parasite tales | Ed Yong (re-release)",
-     "date": "2026-10-31",
-     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6ad667bb98b58b8b524628ec/media.mp3",
-     "dur": 947,
-     "link": "https://audiocollective.ted.com/",
-     "desc": "In this fascinating, hilarious and ever-so-slightly creepy talk, science writer Ed Yong tells the story of his favorite parasites -- animals and organisms that live on the bodies (and brains!) of other organisms, causing them to do their bidding. Do humans have them too? Maybe ... Hosted on Acast. See acast.com/privacy for more information.",
-     "transcript": null
-    },
-    {
-     "id": "ted:6ae36e30e9e95f232bb6df41",
-     "title": "How to make friends (and keep them) | Sheridan Voysey",
-     "date": "2026-10-30",
-     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6ae36e30e9e95f232bb6df41/media.mp3",
-     "dur": 960,
-     "link": "https://go.ted.com/sheridanvoysey",
-     "desc": "Who could you call at 2am when everything’s gone wrong? Friendship expert Sheridan Voysey believes we’re in a friendship recession, with many of us forgetting how to foster meaningful relationships. He explores three hidden barriers keeping us apart, why it feels harder to make friends as an adult — and how to nurture the deep connections that sustain us. Hosted on Acast. See acast.com/privacy for…",
-     "transcript": "https://www.ted.com/talks/sheridan_voysey_how_to_make_friends_and_keep_them/transcript"
     }
    ]
   },
@@ -1826,6 +1829,17 @@
   "lifekit": {
    "name": "NPR Life Kit",
    "items": [
+    {
+     "id": "lifekit:bd698d3d-5de6-4df3-8caf-dbad02a9ba19",
+     "title": "Dear Life Kit: I’m dreading dealing with my family",
+     "date": "2026-12-02",
+     "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510338/npr.simplecastaudio.com/8ae5a040-e346-4b89-ba6b-625f91f1fbd4/episodes/fa33f47e-3ce0-489d-8835-2ccf2c596288/audio/128/default.mp3?awCollectionId=8ae5a040-e346-4b89-ba6b-625f91f1fbd4&awEpisodeId=fa33f47e-3ce0-489d-8835-2ccf2c596288&feed=XkY2SBZJ&t=podcast&e=nx-s1-6060302&p=510338&d=849&size=13589569",
+     "dur": 849,
+     "link": "https://www.npr.org/2026/12/02/nx-s1-6060302/dear-life-kit-im-dreading-dealing-with-my-family",
+     "desc": "In this edition of Dear Life Kit, more wisdom from our vast archives to help you figure out: -How to share important life updates with family -Visiting a partner’s family on your terms -When to set boundaries with family members Follow us on Instagram: @nprlifekit Sign up for our newsletter here. Have an episode idea or feedback you want to share? Email us at lifekit@npr.org Support public media w…",
+     "transcript": "https://www.npr.org/transcripts/nx-s1-6060302",
+     "tx": "7534c9fbde000ca8"
+    },
     {
      "id": "lifekit:80ce8c76-0f6f-4ba4-a377-300bd1c1828d",
      "title": "Your path out of credit card debt",
@@ -2221,22 +2235,22 @@
      "link": "https://www.npr.org/2026/08/31/nx-s1-5950582/the-reasons-you-procrastinate-and-how-to-finally-stop",
      "desc": "Want to finally stop doomscrolling and actually do the thing you've been putting off? Itamar Shatz, author of the book Solving Procrastination, explains the evolutionary reason we avoid difficult tasks and the research-backed methods that can help you take action. Follow us on Instagram: @nprlifekit Sign up for our newsletter here. Have an episode idea or feedback you want to share? Email us at li…",
      "transcript": "https://www.npr.org/transcripts/nx-s1-5950582"
-    },
-    {
-     "id": "lifekit:8c038c48-6819-42f4-8819-93b03c824d1b",
-     "title": "Find your lost keys faster with these techniques",
-     "date": "2026-08-31",
-     "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510338/npr.simplecastaudio.com/8ae5a040-e346-4b89-ba6b-625f91f1fbd4/episodes/e81498ea-349a-47af-93c8-fd63d2144aec/audio/128/default.mp3?awCollectionId=8ae5a040-e346-4b89-ba6b-625f91f1fbd4&awEpisodeId=e81498ea-349a-47af-93c8-fd63d2144aec&feed=XkY2SBZJ&t=podcast&e=nx-s1-5946731&p=510338&d=1078&size=17256743",
-     "dur": 1078,
-     "link": "https://www.npr.org/2026/08/31/nx-s1-5946731/find-your-lost-keys-faster-with-these-techniques",
-     "desc": "Finding missing items isn't a matter of \"looking harder.\" There's an art and a science to it. The next time you misplace your wedding ring, try these strategies to hunt it down. They'll make your search process faster, smoother and calmer. Life Kit digital editor Malaka Gharib talks with visual search experts, a metal detector enthusiast and a detective about their best tricks for finding what's l…",
-     "transcript": "https://www.npr.org/transcripts/nx-s1-5946731"
     }
    ]
   },
   "allears": {
    "name": "All Ears English",
    "items": [
+    {
+     "id": "allears:831b635c-dd76-11f1-945f-67fc4fc65c5b",
+     "title": "AEE 2732: That Is Too Cute! How to Add Extra Energy to Your Reactions",
+     "date": "2026-12-02",
+     "audio": "https://traffic.megaphone.fm/ALLE1062760678.mp3",
+     "dur": 1038,
+     "link": "https://www.allearsenglish.com/",
+     "desc": "Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+     "tx": "b91d9e0206fdf91a"
+    },
     {
      "id": "allears:6f4434ee-dd76-11f1-93f9-8b9bec7f5d1a",
      "title": "AEE 2731: How to Tell Self Deprecating Stories in English with Martin Johnston",
@@ -2594,15 +2608,6 @@
      "dur": 1076,
      "link": "https://www.allearsenglish.com/",
      "desc": "Learn more about your ad choices. Visit podcastchoices.com/adchoices"
-    },
-    {
-     "id": "allears:90f502e4-b238-11f1-89bf-9be592f3c61d",
-     "title": "AEE: What is Lookism and What Can We Do About It?",
-     "date": "2026-10-10",
-     "audio": "https://traffic.megaphone.fm/ALLE1779391053.mp3",
-     "dur": 1210,
-     "link": "https://www.allearsenglish.com/fluencyscore",
-     "desc": "Want to know your English level? Take our free English-level quiz here to find out what your current English level is.  Do you love All Ears English?  Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featur…"
     }
    ]
   },
@@ -2610,13 +2615,23 @@
    "name": "BBC The Archers",
    "items": [
     {
+     "id": "archers:urn:bbc:podcast:m0034xv3",
+     "title": "The Archers · 01/12/2026",
+     "date": "2026-12-01",
+     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0ppgn2g.mp3",
+     "dur": 771,
+     "link": "https://www.bbc.co.uk/programmes/m0034xv3",
+     "desc": "It’s the opening night of Deck the Hall, and Kirsty and Erik are dressed in many layers at Lower Loxley. Unable to avoid Elizabeth, Kirsty asks her how Vince is, and tries to bring up the fallen tree at Rewilding Ambridge. Elizabeth avoids the subject but agrees to speak with her another time. Lilian is manning The Bull’s Hot Port stall. Lynda shares her news that Ambridge Hall is now on the marke…",
+     "tx": "5fcad23fdf3c7c61"
+    },
+    {
      "id": "archers:urn:bbc:podcast:m0034xtk",
      "title": "The Archers · 30/11/2026",
      "date": "2026-11-30",
      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0ppgms1.mp3",
      "dur": 784,
      "link": "https://www.bbc.co.uk/programmes/m0034xtk",
-     "desc": "Lily attempts to help a loved one see sense, and there’s a spanner in the works at the Bull.",
+     "desc": "Customer enthusiasm for The Feathers’ celebrated gravy is annoying Joy and Mags. Mags shares that she’s visited their rival several times and their gravy is indeed out of this world. Joy agrees to join her for another visit. At The Feathers, Joy rates the pie and vegetables as bog standard, but admits the gravy is to die for. Mags scoops some gravy into a small pot. They go on to experiment in Joy…",
      "tx": "602fc27b8a038be5"
     },
     {
@@ -2968,15 +2983,6 @@
      "dur": 783,
      "link": "https://www.bbc.co.uk/programmes/m0032rdm",
      "desc": "Officially finished work to concentrate on Sunday’s wedding, Pip and Stella visit Lower Loxley to hear Elizabeth’s wet weather contingency plans. The brides-to-be are upbeat and confident. They’re determined to make the most of it, whatever the weather. Stella reveals to Pip that she and David have possibly fallen out over her comments about Josh. David joins them with an apology about his outburs…"
-    },
-    {
-     "id": "archers:urn:bbc:podcast:m0032r5l",
-     "title": "The Archers · 15/10/2026",
-     "date": "2026-10-15",
-     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0pf8j5w.mp3",
-     "dur": 764,
-     "link": "https://www.bbc.co.uk/programmes/m0032r5l",
-     "desc": "After two days of being ignored by Khalil, Keira has had enough and confronts him on the bus to school. He thinks she should know why he’s not talking to her, but she is adamant that she hasn’t got a clue. Later, Khalil reveals to Henry that Keira broke her promise, telling Henry about Khalil’s childhood cancer. Henry reveals that he actually found out online via a fundraising page featuring an ol…"
     }
    ]
   },
