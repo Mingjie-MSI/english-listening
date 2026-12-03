@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-02T16:17:43Z",
+ "updated": "2026-12-03T20:37:52Z",
  "sources": {
   "bbc6": {
    "name": "BBC 6 Minute English",
    "items": [
+    {
+     "id": "bbc6:urn:bbc:podcast:p0pr6jv8",
+     "title": "Is ignoring someone ever OK?",
+     "date": "2026-12-03",
+     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0pr6j7k.mp3",
+     "dur": 373,
+     "link": "https://www.bbc.co.uk/programmes/p0pr6jv8",
+     "desc": "Imagine the situation… you go on a first date with someone and everything seems like it went quite well. You say you'll see each other again and you send a message trying to arrange a second date. But there's no response. You message again… still no response! Sadly, many of us have had this experience. It's called ghosting and it doesn't only happen in the dating world. Becca and Phil discuss this…",
+     "transcript": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261203",
+     "tx": "91eb80a94b63fd63"
+    },
     {
      "id": "bbc6:urn:bbc:podcast:p0ppzy2r",
      "title": "Is Gen Z getting less intelligent?",
@@ -396,16 +407,6 @@
      "link": "https://www.bbc.co.uk/programmes/p0n4qt65",
      "desc": "How many animals can you think of that are black and white? Zebras, penguins, orcas, snow leopards… there are loads! But have you ever wondered why these animals have developed such unique and striking appearances? Neil and Becca discuss this and teach you some new vocabulary. As always, find a free transcript, worksheet and quiz for this episode on our website: ✔️ https://www.bbc.co.uk/learningen…",
      "transcript": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-260305"
-    },
-    {
-     "id": "bbc6:urn:bbc:podcast:p0n3bs52",
-     "title": "The power of pepper",
-     "date": "2026-02-26",
-     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0n3bp8v.mp3",
-     "dur": 406,
-     "link": "https://www.bbc.co.uk/programmes/p0n3bs52",
-     "desc": "How often do you use pepper? It's one of the most common spices to add to food, so common in fact that many of us don't just use it when cooking, but also place it on our dinner tables to add extra flavour! But how much do we really know about pepper? There are hundreds of different varieties worldwide and they all have the power to add that special something to our food. Neil and Becca discuss th…",
-     "transcript": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-260226"
     }
    ]
   },
@@ -1135,6 +1136,17 @@
    "name": "TED Talks Daily",
    "items": [
     {
+     "id": "ted:6b10321d4dc316b976a956d3",
+     "title": "The clean energy juggernaut you didn’t know about | Barry Smitherman",
+     "date": "2026-12-03",
+     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b10321d4dc316b976a956d3/media.mp3",
+     "dur": 935,
+     "link": "https://go.ted.com/barrysmitherman",
+     "desc": "Texas pumps more oil and gas than any other state in America — yet on many days, more than half of its electricity comes from zero-carbon sources. Texas energy regulator Barry Smitherman explores how the Lone Star State became a surprising leader in wind, solar and battery power, offering lessons for the rest of the world to chase energy abundance with every resource it has. Hosted on Acast. See a…",
+     "transcript": "https://www.ted.com/talks/barry_smitherman_the_clean_energy_juggernaut_you_didn_t_know_about/transcript",
+     "tx": "251cfcb10ac0a69b"
+    },
+    {
      "id": "ted:6b0eebef6e85744b0974fa0d",
      "title": "How to build your support network | Raj Panjabi",
      "date": "2026-12-02",
@@ -1538,22 +1550,21 @@
      "link": "https://go.ted.com/dantaberski",
      "desc": "After a mysterious wave of tics and twitches swept through a small-town high school in New York, documentary podcaster Dan Taberski set out to investigate what was really happening. Drawing on extensive research and intimate interviews with the people involved, he explores the roots of mass hysteria — and what it reveals about the line between illness and belonging. What happens when the very thin…",
      "transcript": "https://www.ted.com/talks/dan_taberski_the_razor_thin_line_between_contagion_and_connection/transcript"
-    },
-    {
-     "id": "ted:6ad669e798b58b8b524628ed",
-     "title": "The fascinating physics of insect pee | Saad Bhamla (re-release)",
-     "date": "2026-10-31",
-     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6ad669e798b58b8b524628ed/media.mp3",
-     "dur": 646,
-     "link": "https://audiocollective.ted.com/",
-     "desc": "Scientist Saad Bhamla is on a mission to answer a question most people don't think to ask: How do insects pee? Taking inspiration from the incredible \"butt flickers\" of the glassy-winged sharpshooter, Bhamla presents a fascinating study of the physics behind how bugs take care of business and invites us to be more curious about the seemingly mundane. Hosted on Acast. See acast.com/privacy for more…",
-     "transcript": null
     }
    ]
   },
   "inourtime": {
    "name": "BBC In Our Time",
    "items": [
+    {
+     "id": "inourtime:urn:bbc:podcast:m0033pd5",
+     "title": "Jataka Tales : Stories of the Buddha's Many Births",
+     "date": "2026-12-03",
+     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0pl9xzb.mp3",
+     "dur": 3302,
+     "link": "https://www.bbc.co.uk/programmes/m0033pd5",
+     "desc": "The Jataka Tales are an ancient collection of stories, narrating the past lives of the Buddha Siddhartha Gautama. The stories exist in different forms across the Buddhist world. In this edition, Misha Glenny and his guests explore the Pali collection of around 550 Jataka Tales. On the night of his Enlightenment, before he became the Buddha, Siddhartha Gautama is believed to have gained the ability…"
+    },
     {
      "id": "inourtime:urn:bbc:podcast:p0pkv1j3",
      "title": "Archive: The Cell",
@@ -1814,15 +1825,6 @@
      "dur": 3284,
      "link": "https://www.bbc.co.uk/programmes/m002xp5l",
      "desc": "Misha Glenny and guests discuss the origins and evolution of an alliance which transformed the geopolitics of the classical world: the Delian League. Since the start of the 5th Century BCE, city states across Greece had been fighting a series of armed conflicts in the Greco-Persian Wars. After the defeat of a second Persian invasion in 478 BCE, a league of cities across Greece came together and fo…"
-    },
-    {
-     "id": "inourtime:urn:bbc:podcast:m002xgz1",
-     "title": "Machado de Assis",
-     "date": "2026-07-09",
-     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0nqz886.mp3",
-     "dur": 3222,
-     "link": "https://www.bbc.co.uk/programmes/m002xgz1",
-     "desc": "Misha Glenny and guests discuss one of the towering figures of Brazilian and world literature, Machado de Assis (1839 - 1908). He was the descendant of slaves and built his career while slavery was still in place in Brazil (abolished 1888) and many of his characters were from the slave-owning class who were also the readers of his books. At the time, those readers were delighted to see themselves …"
     }
    ]
   },
@@ -2242,6 +2244,16 @@
    "name": "All Ears English",
    "items": [
     {
+     "id": "allears:980bd954-dd76-11f1-b989-173ccec51606",
+     "title": "AEE 2733: Puzzling Prepositions Part 3: In or On?",
+     "date": "2026-12-03",
+     "audio": "https://traffic.megaphone.fm/ALLE3464274539.mp3",
+     "dur": 921,
+     "link": "https://www.allearsenglish.com/",
+     "desc": "Learn more about your ad choices. Visit podcastchoices.com/adchoices",
+     "tx": "37dfb2e84b094146"
+    },
+    {
      "id": "allears:831b635c-dd76-11f1-945f-67fc4fc65c5b",
      "title": "AEE 2732: That Is Too Cute! How to Add Extra Energy to Your Reactions",
      "date": "2026-12-02",
@@ -2599,21 +2611,31 @@
      "dur": 866,
      "link": "https://www.allearsenglish.com/",
      "desc": "Learn more about your ad choices. Visit podcastchoices.com/adchoices"
-    },
-    {
-     "id": "allears:ab8c190e-bb06-11f1-a7b8-839410de6b8c",
-     "title": "AEE 2702: Have the Last Laugh With These English Idioms",
-     "date": "2026-10-12",
-     "audio": "https://traffic.megaphone.fm/ALLE2494556127.mp3",
-     "dur": 1076,
-     "link": "https://www.allearsenglish.com/",
-     "desc": "Learn more about your ad choices. Visit podcastchoices.com/adchoices"
     }
    ]
   },
   "archers": {
    "name": "BBC The Archers",
    "items": [
+    {
+     "id": "archers:urn:bbc:podcast:m0034y8k",
+     "title": "The Archers · 03/12/2026",
+     "date": "2026-12-03",
+     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0ppgrwl.mp3",
+     "dur": 789,
+     "link": "https://www.bbc.co.uk/programmes/m0034y8k",
+     "desc": "David gets involved in a family matter, and Joy finds herself embroiled in a controversial idea.",
+     "tx": "3fa7a16fc42a30ba"
+    },
+    {
+     "id": "archers:urn:bbc:podcast:m0034xx5",
+     "title": "The Archers · 02/12/2026",
+     "date": "2026-12-02",
+     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0ppgngb.mp3",
+     "dur": 784,
+     "link": "https://www.bbc.co.uk/programmes/m0034xx5",
+     "desc": "Outside the shop, Erik chats to Amber, who is off to drop Storm at the childminder for another trial session. This prompts Erik to speak to Kirsty about their childcare, as there may not be lots of options. Kirsty would like to not think about it just yet and wait until the baby arrives. She promises to look in the New Year. They jokingly talk about Erik giving up his lucrative job to look after t…"
+    },
     {
      "id": "archers:urn:bbc:podcast:m0034xv3",
      "title": "The Archers · 01/12/2026",
@@ -2965,24 +2987,6 @@
      "dur": 791,
      "link": "https://www.bbc.co.uk/programmes/m00331p4",
      "desc": "It’s still Sunday and Ben and Ruth are enjoying the buffet and looking forward to the brides’ first dance. Ruth wishes Josh was there to be part of it – he shouldn’t be missing his own sister’s wedding over a girl he’s just met. Out in the storm, Vince finally regains consciousness encouraged by Chelsea. She doesn’t want to move him, and can’t raise the alarm on either of their phones, which are t…"
-    },
-    {
-     "id": "archers:urn:bbc:podcast:m00331nt",
-     "title": "The Archers · 18/10/2026",
-     "date": "2026-10-18",
-     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0pfp82t.mp3",
-     "dur": 790,
-     "link": "https://www.bbc.co.uk/programmes/m00331nt",
-     "desc": "At Brookfield bungalow, Chelsea is hurricane-proofing Pip’s hair with extra spray when Stella comes in. The brides admire each other’s beauty – they’ve decided not to follow the bad luck superstitions of not seeing each other before the wedding. David arrives with the tractor decorated with fairy lights and Stella drives Pip to Lower Loxley in the pouring rain. Clarrie and Eddie are ready to leave…"
-    },
-    {
-     "id": "archers:urn:bbc:podcast:m0032rdm",
-     "title": "The Archers · 16/10/2026",
-     "date": "2026-10-16",
-     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0pfmnyb.mp3",
-     "dur": 783,
-     "link": "https://www.bbc.co.uk/programmes/m0032rdm",
-     "desc": "Officially finished work to concentrate on Sunday’s wedding, Pip and Stella visit Lower Loxley to hear Elizabeth’s wet weather contingency plans. The brides-to-be are upbeat and confident. They’re determined to make the most of it, whatever the weather. Stella reveals to Pip that she and David have possibly fallen out over her comments about Josh. David joins them with an apology about his outburs…"
     }
    ]
   },
