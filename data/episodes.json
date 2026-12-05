@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T20:37:52Z",
+ "updated": "2026-12-05T02:33:25Z",
  "sources": {
   "bbc6": {
    "name": "BBC 6 Minute English",
@@ -414,6 +414,17 @@
    "name": "NPR Short Wave",
    "items": [
     {
+     "id": "shortwave:888c4493-3ac7-4f22-9854-35581bdc61ea",
+     "title": "The math and magic of a Rubik’s cube",
+     "date": "2026-12-04",
+     "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/f89e1450-1451-40e6-bdd4-2fc872abc7df/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=f89e1450-1451-40e6-bdd4-2fc872abc7df&feed=F0qJcgXZ&t=podcast&e=nx-s1-6062498&p=510351&d=814&size=13026160",
+     "dur": 814,
+     "link": "https://www.npr.org/2026/12/04/nx-s1-6062498/rubiks-cube-math-solve-algorithm",
+     "desc": "The Rubik’s Cube was created in 1974 by Hungarian inventor Erno Rubik. The 3D puzzle has captured the imagination of countless students around the world, and inspired all kinds of speed cubing events. But no matter the cube, the process of solving one involves mathematics – specifically algorithms. Roman Chavez loved Rubik’s Cubes so much, he founded the Jr. Oakland Cubers in high school. Now a ma…",
+     "transcript": "https://www.npr.org/transcripts/nx-s1-6062498",
+     "tx": "b1f37346ccfc5f48"
+    },
+    {
      "id": "shortwave:8fbfa7b8-f31e-4c64-997d-e6e0bc5101ec",
      "title": "Could we treat cancer with personalized vaccines?",
      "date": "2026-12-02",
@@ -810,22 +821,23 @@
      "link": "https://www.npr.org/2026/09/28/nx-s1-5980105/a-fall-mystery-why-do-only-certain-leaves-turn-red",
      "desc": "Leaves turn yellow in the fall because Chlorophyll breaks down, revealing the yellow pigment that was there all along. But why red? Red is a different story altogether. Leaves have to make a new pigment to turn red. Why would a dying leaf go an extra mile to do that? Scientists don’t really know. NPR science correspondent Nell Greenfieldboyce reports on the leading hypotheses out there. Read more …",
      "transcript": "https://www.npr.org/transcripts/nx-s1-5980105"
-    },
-    {
-     "id": "shortwave:789e05a2-e656-4d61-960d-dc615acf8aa6",
-     "title": "'Super' El Niño is coming. What should you expect?",
-     "date": "2026-09-25",
-     "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/4a7dd3ff-a325-45f0-9ddb-183108a64806/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=4a7dd3ff-a325-45f0-9ddb-183108a64806&feed=F0qJcgXZ&t=podcast&e=nx-s1-5953022&p=510351&d=751&size=12017624",
-     "dur": 751,
-     "link": "https://www.npr.org/2026/09/25/nx-s1-5953022/weather-super-rain-climate-extreme-godzilla-el-nino",
-     "desc": "The world is bracing for the worst effects of a Super El Niño. Or a Godzilla El Niño. But what does that really even mean? For millennia El Niño has shaped weather across the globe, fueling flooding in parts of the U.S., droughts and wildfires in Australia and Indonesia, and disrupting fisheries across the Pacific. Scientists have long wondered if human activities — chiefly the burning of fossil f…",
-     "transcript": "https://www.npr.org/transcripts/nx-s1-5953022"
     }
    ]
   },
   "planetmoney": {
    "name": "NPR Planet Money",
    "items": [
+    {
+     "id": "planetmoney:2ab426e3-9157-494d-b6b7-8718ad0924b6",
+     "title": "How Warren Buffett actually got rich",
+     "date": "2026-12-04",
+     "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/8d760491-6c16-48ff-9f59-e4a0f4359191/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=8d760491-6c16-48ff-9f59-e4a0f4359191&feed=hvWWWzRv&t=podcast&e=nx-s1-6065758&p=510289&d=1218&size=19499116",
+     "dur": 1218,
+     "link": "https://www.npr.org/2026/12/04/nx-s1-6065758/warren-buffett-geico-berkshire-hathaway",
+     "desc": "Behind the Midwestern aphorisms, and love of Cherry Coke, Warren Buffett was a ruthless capitalist — maybe the most famous one of our age. Today on the show, we look at three of Buffett’s most influential deals and what they can teach us about the way modern capitalism works. Read: Our book: Planet Money: A Guide to the Economic Forces That Shape Your Life Our weekly longform Planet Money newslett…",
+     "transcript": "https://www.npr.org/transcripts/nx-s1-6065758",
+     "tx": "4de0011e57f207aa"
+    },
     {
      "id": "planetmoney:e7faeb51-4a8e-4fa7-a421-fb1ddd0a0722",
      "title": "Remembering Warren Buffett’s big bet",
@@ -1119,22 +1131,23 @@
      "link": "https://www.npr.org/2026/08/28/nx-s1-5947931/tomato-varieties-nixon-apples",
      "desc": "The produce aisle is changing. You’ve noticed this, I’m sure. It is now full of superstar fruits and vegetables: The Honeycrisp apple, The Cotton Candy grape, The Cuties mandarin orange. They stand out. They cost more. They have branding and sometimes trademarks and patent-ish kinds of protections. And now – it’s happening in the tomato bin too! Where once there were just plain old cherry or grape…",
      "transcript": "https://www.npr.org/transcripts/nx-s1-5947931"
-    },
-    {
-     "id": "planetmoney:267391af-c63f-4343-a9be-55a5446379a0",
-     "title": "The continent nobody owns & everyone benefits from (Summer School)",
-     "date": "2026-08-26",
-     "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/13c82386-c3fe-4d77-ada1-b2fd72596278/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=13c82386-c3fe-4d77-ada1-b2fd72596278&feed=hvWWWzRv&t=podcast&e=nx-s1-5943609&p=510289&d=2444&size=39106438",
-     "dur": 2444,
-     "link": "https://www.npr.org/2026/08/26/nx-s1-5943609/summer-school-antarctica",
-     "desc": "This episode is packed with your best economic ideas from around the world and a penguin interview. It all comes together in this final session of Summer School 2026. Pack your parka, we’re headed to Antarctica. First, we’ll travel back in time to the late 1970s when NPR was a scrappy young network, with a synth soundtrack , and tons of heart. Science reporter Ira Flatow took a trip to the South P…",
-     "transcript": "https://www.npr.org/transcripts/nx-s1-5943609"
     }
    ]
   },
   "ted": {
    "name": "TED Talks Daily",
    "items": [
+    {
+     "id": "ted:6b1091f57b71704ba0f0eb9e",
+     "title": "A comedian's plan to break out of the algorithm | George Civeris",
+     "date": "2026-12-04",
+     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1091f57b71704ba0f0eb9e/media.mp3",
+     "dur": 886,
+     "link": "https://go.ted.com/georgeciveris",
+     "desc": "In this quick-witted performance, comedian George Civeris offers his take on fixing American politics, breaking out of niche internet subcultures and getting back on the same page with your neighbors. Hosted on Acast. See acast.com/privacy for more information.",
+     "skip": true,
+     "transcript": "https://www.ted.com/talks/george_civeris_a_comedian_s_plan_to_break_out_of_the_algorithm/transcript"
+    },
     {
      "id": "ted:6b10321d4dc316b976a956d3",
      "title": "The clean energy juggernaut you didn’t know about | Barry Smitherman",
@@ -1540,16 +1553,6 @@
      "link": "https://audiocollective.ted.com/",
      "desc": "Rituals for the dead span much of the natural world, seen in practices from humans and elephants to bees, dolphins and beyond. With charm and playful insight, animal behaviorist Kaeli Swift delves into the life (and death) habits of crows and shares what their responses could reveal about our own relationship to mortality. Hosted on Acast. See acast.com/privacy for more information.",
      "transcript": null
-    },
-    {
-     "id": "ted:6ad66ac598b58b8b524628ee",
-     "title": "The razor-thin line between contagion and connection | Dan Taberski (re-release)",
-     "date": "2026-10-31",
-     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6ad66ac598b58b8b524628ee/media.mp3",
-     "dur": 918,
-     "link": "https://go.ted.com/dantaberski",
-     "desc": "After a mysterious wave of tics and twitches swept through a small-town high school in New York, documentary podcaster Dan Taberski set out to investigate what was really happening. Drawing on extensive research and intimate interviews with the people involved, he explores the roots of mass hysteria — and what it reveals about the line between illness and belonging. What happens when the very thin…",
-     "transcript": "https://www.ted.com/talks/dan_taberski_the_razor_thin_line_between_contagion_and_connection/transcript"
     }
    ]
   },
@@ -1831,6 +1834,17 @@
   "lifekit": {
    "name": "NPR Life Kit",
    "items": [
+    {
+     "id": "lifekit:01377fe5-5337-4096-9750-ba307f81556f",
+     "title": "Why you should treat your home like a relative",
+     "date": "2026-12-04",
+     "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510338/npr.simplecastaudio.com/8ae5a040-e346-4b89-ba6b-625f91f1fbd4/episodes/dd212494-e693-43d3-82f4-1279d768a439/audio/128/default.mp3?awCollectionId=8ae5a040-e346-4b89-ba6b-625f91f1fbd4&awEpisodeId=dd212494-e693-43d3-82f4-1279d768a439&feed=XkY2SBZJ&t=podcast&e=nx-s1-6062423&p=510338&d=1273&size=20370538",
+     "dur": 1273,
+     "link": "https://www.npr.org/2026/12/04/nx-s1-6062423/why-you-should-treat-your-home-like-a-relative",
+     "desc": "Caring for your home requires seemingly endless labor, from cleaning and organizing to choosing decor. But Chelsey Luger, author of Native Home: The Ancestral Art of Creating Healing Spaces , says this labor is how we connect to our homes more deeply. This episode, Luger shares Native practices that can help you create a home that feeds you intellectually, spiritually, physically and emotionally. …",
+     "transcript": "https://www.npr.org/transcripts/nx-s1-6062423",
+     "tx": "d1d30569cf63141b"
+    },
     {
      "id": "lifekit:bd698d3d-5de6-4df3-8caf-dbad02a9ba19",
      "title": "Dear Life Kit: I’m dreading dealing with my family",
@@ -2227,16 +2241,6 @@
      "link": "https://www.npr.org/2026/09/03/nx-s1-5954204/5-rituals-to-reclaim-that-back-to-school-buzz",
      "desc": "Meal prep. Refresh your wardrobe. Make a new friend. You don't have to be headed to a classroom to harness the back-to-school buzz. In this episode of Life Kit, we bring you tactics and tips that will help you break old habits or start new ones — and reclaim the excitement of a new school year. Show notes: How to use avocados (or onions) to dye clothes Play Styles Quiz from the National Institute …",
      "transcript": "https://www.npr.org/transcripts/nx-s1-5954204"
-    },
-    {
-     "id": "lifekit:9c91e81b-1d5c-45a1-bbc1-198addb5b8e9",
-     "title": "The reasons you procrastinate -- and how to finally stop",
-     "date": "2026-09-01",
-     "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510338/npr.simplecastaudio.com/8ae5a040-e346-4b89-ba6b-625f91f1fbd4/episodes/24899179-c7d0-4e72-9320-ba68bc97bdf3/audio/128/default.mp3?awCollectionId=8ae5a040-e346-4b89-ba6b-625f91f1fbd4&awEpisodeId=24899179-c7d0-4e72-9320-ba68bc97bdf3&feed=XkY2SBZJ&t=podcast&e=nx-s1-5950582&p=510338&d=948&size=15182872",
-     "dur": 948,
-     "link": "https://www.npr.org/2026/08/31/nx-s1-5950582/the-reasons-you-procrastinate-and-how-to-finally-stop",
-     "desc": "Want to finally stop doomscrolling and actually do the thing you've been putting off? Itamar Shatz, author of the book Solving Procrastination, explains the evolutionary reason we avoid difficult tasks and the research-backed methods that can help you take action. Follow us on Instagram: @nprlifekit Sign up for our newsletter here. Have an episode idea or feedback you want to share? Email us at li…",
-     "transcript": "https://www.npr.org/transcripts/nx-s1-5950582"
     }
    ]
   },
@@ -2518,7 +2522,7 @@
      "title": "AEE: Working Async? How to Set Yourself Up for Success",
      "date": "2026-10-27",
      "audio": "https://traffic.megaphone.fm/ALLE6420944141.mp3",
-     "dur": 1220,
+     "dur": 1280,
      "link": "https://www.allearsenglish.com/business",
      "desc": "The Business English Course is available for a special price this week only! Speak up with confidence in meetings, impress your colleagues on your next conference call, and build real connections at the office in English. For a limited time, get the course for $199 (regularly $249), or choose Personal Coach for $299 (regularly $399) to get teacher feedback on 12 exercises plus our Live Weekly Q+A.…"
     },
@@ -2618,13 +2622,23 @@
    "name": "BBC The Archers",
    "items": [
     {
+     "id": "archers:urn:bbc:podcast:m0034y94",
+     "title": "The Archers · 04/12/2026",
+     "date": "2026-12-04",
+     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0ppgtnt.mp3",
+     "dur": 783,
+     "link": "https://www.bbc.co.uk/programmes/m0034y94",
+     "desc": "Writer: Sarah Hehir Director: Dave Payne Editor: Jeremy Howe David Archer … Timothy Bentinck Josh Archer … Sam Wilkinson Kenton Archer … Richard Attlee Lilian Bellamy … Sunny Ormonde Neil Carter … Brian Hewlett Susan Carter … Charlotte Martin Vince Casey … Tony Turner Alan Franks … John Telfer Amber Gordon … Olivia Bernstone Joy Horville … Jackie Lye Kirsty Miller … Annabelle Dowler Esme Mulligan …",
+     "tx": "a6436a02264be1d4"
+    },
+    {
      "id": "archers:urn:bbc:podcast:m0034y8k",
      "title": "The Archers · 03/12/2026",
      "date": "2026-12-03",
      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0ppgrwl.mp3",
      "dur": 789,
      "link": "https://www.bbc.co.uk/programmes/m0034y8k",
-     "desc": "David gets involved in a family matter, and Joy finds herself embroiled in a controversial idea.",
+     "desc": "After smelling sage in the church herb garden, Mags introduces it, as well as liver and roasted onions, to the gravy experiment, completing the copy of The Feathers’ recipe. Now all she and Joy need to do is sell it in their superior pub, with superior grub, kill the hype that The Feathers have, and big up The Bull. Gravy Wars will be a lot of fun. Lily and David try to convince Elizabeth to accep…",
      "tx": "3fa7a16fc42a30ba"
     },
     {
@@ -2978,15 +2992,6 @@
      "dur": 782,
      "link": "https://www.bbc.co.uk/programmes/m0033367",
      "desc": "The storm continues into the early evening of Sunday. At Lower Loxley, David approaches Elizabeth with the news of Vince’s accident and that the ambulance can’t get through. Pip and Stella want to help and remember they have the tractor and front loader. As Chelsea and Josh wait for the ambulance, Chelsea praises unconscious Vince for saving her life by pushing her out of the way of the tree. As t…"
-    },
-    {
-     "id": "archers:urn:bbc:podcast:m00331p4",
-     "title": "The Archers · 19/10/2026",
-     "date": "2026-10-19",
-     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0pg8ks8.mp3",
-     "dur": 791,
-     "link": "https://www.bbc.co.uk/programmes/m00331p4",
-     "desc": "It’s still Sunday and Ben and Ruth are enjoying the buffet and looking forward to the brides’ first dance. Ruth wishes Josh was there to be part of it – he shouldn’t be missing his own sister’s wedding over a girl he’s just met. Out in the storm, Vince finally regains consciousness encouraged by Chelsea. She doesn’t want to move him, and can’t raise the alarm on either of their phones, which are t…"
     }
    ]
   },
