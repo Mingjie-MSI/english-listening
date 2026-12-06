@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T02:33:25Z",
+ "updated": "2026-12-06T01:49:21Z",
  "sources": {
   "bbc6": {
    "name": "BBC 6 Minute English",
@@ -414,6 +414,16 @@
    "name": "NPR Short Wave",
    "items": [
     {
+     "id": "shortwave:3d62dcf0-0391-4b60-a601-a8c7bf01a11a",
+     "title": "Superintelligence predictions + test-driving personal AI agents  | Machine Gods",
+     "date": "2026-12-05",
+     "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/1d3dbf43-5d13-41a2-a27f-62471b119413/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=1d3dbf43-5d13-41a2-a27f-62471b119413&feed=F0qJcgXZ&t=podcast&e=nx-s1-6060490&p=510351&d=2793&size=44703704",
+     "dur": 2793,
+     "link": "https://www.npr.org/2026/12/05/nx-s1-6060490/superintelligence-predictions-test-driving-personal-ai-agents-machine-gods",
+     "desc": "Machine Gods is a new podcast from NPR about the people, ideas, and technology driving the AI revolution. Today we're sharing one their recent episodes. Hosts Kevin Roose and Casey Newton unpack a leaked investor letter from Leopold Aschenbrenner's AI hedge fund Situational Awareness, which predicts superintelligence is coming in 2028. Then they share how they've been experimenting with personal A…",
+     "transcript": "https://www.npr.org/transcripts/nx-s1-6060490"
+    },
+    {
      "id": "shortwave:888c4493-3ac7-4f22-9854-35581bdc61ea",
      "title": "The math and magic of a Rubik’s cube",
      "date": "2026-12-04",
@@ -811,16 +821,6 @@
      "link": "https://www.npr.org/2026/09/29/nx-s1-5958510/health-medical-inflammation-chronic-acute",
      "desc": "Inflammation is all over our feeds. Influencers claim it’s the reason you're bloated or fatigued, the source of digestive problems and the cause of more serious illnesses like Alzheimer's or cardiovascular disease. But how much of that is scientifically backed, and how viable are the solutions you see on social media? Short Wave talks to immunologist Shruti Naik to separate the health from the hyp…",
      "transcript": "https://www.npr.org/transcripts/nx-s1-5958510"
-    },
-    {
-     "id": "shortwave:9011c1ae-c12f-4f3b-9f90-e82b26ca9b7a",
-     "title": "A fall mystery: why do only certain leaves turn red?",
-     "date": "2026-09-28",
-     "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/fe8e85b1-c0f6-4c58-9a28-0cb35fdd706d/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=fe8e85b1-c0f6-4c58-9a28-0cb35fdd706d&feed=F0qJcgXZ&t=podcast&e=nx-s1-5980105&p=510351&d=839&size=13435760",
-     "dur": 839,
-     "link": "https://www.npr.org/2026/09/28/nx-s1-5980105/a-fall-mystery-why-do-only-certain-leaves-turn-red",
-     "desc": "Leaves turn yellow in the fall because Chlorophyll breaks down, revealing the yellow pigment that was there all along. But why red? Red is a different story altogether. Leaves have to make a new pigment to turn red. Why would a dying leaf go an extra mile to do that? Scientists don’t really know. NPR science correspondent Nell Greenfieldboyce reports on the leading hypotheses out there. Read more …",
-     "transcript": "https://www.npr.org/transcripts/nx-s1-5980105"
     }
    ]
   },
@@ -1137,6 +1137,17 @@
   "ted": {
    "name": "TED Talks Daily",
    "items": [
+    {
+     "id": "ted:6b1190cc2f8918f6df4f7e94",
+     "title": "AI broke cybersecurity — can it fix it? | Mikko Hypponen",
+     "date": "2026-12-05",
+     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1190cc2f8918f6df4f7e94/media.mp3",
+     "dur": 1006,
+     "link": "https://go.ted.com/mikkohypponen",
+     "desc": "Cybersecurity researcher Mikko Hypponen saw AI’s hacking skills coming years before his peers believed him. In a year when rogue AI agents have broken out of their sandboxes and even hacked crypto exchanges, he explains where security vulnerabilities come from — and why he’s still hopeful for a future with no bugs at all. Hosted on Acast. See acast.com/privacy for more information.",
+     "transcript": "https://www.ted.com/talks/mikko_hypponen_ai_broke_cybersecurity_can_it_fix_it/transcript",
+     "tx": "a92602785269ecea"
+    },
     {
      "id": "ted:6b1091f57b71704ba0f0eb9e",
      "title": "A comedian's plan to break out of the algorithm | George Civeris",
@@ -1542,16 +1553,6 @@
      "dur": 855,
      "link": "https://audiocollective.ted.com/",
      "desc": "Ghost stories reveal much more than the ghouls and spirits that haunt them. Settle in for a spooky delight as theater educator Coya Paz Brownrigg lays out three types of bone-chilling tales and exhumes the grave truths they hold about longing, meaning and the cultural value of eerie encounters. Hosted on Acast. See acast.com/privacy for more information.",
-     "transcript": null
-    },
-    {
-     "id": "ted:6ad66b9898b58b8b524628ef",
-     "title": "What crows teach us about death | Kaeli Swift (re-release)",
-     "date": "2026-10-31",
-     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6ad66b9898b58b8b524628ef/media.mp3",
-     "dur": 883,
-     "link": "https://audiocollective.ted.com/",
-     "desc": "Rituals for the dead span much of the natural world, seen in practices from humans and elephants to bees, dolphins and beyond. With charm and playful insight, animal behaviorist Kaeli Swift delves into the life (and death) habits of crows and shares what their responses could reveal about our own relationship to mortality. Hosted on Acast. See acast.com/privacy for more information.",
      "transcript": null
     }
    ]
@@ -2248,6 +2249,16 @@
    "name": "All Ears English",
    "items": [
     {
+     "id": "allears:ae219a76-dd76-11f1-8c60-9b2699bf83a4",
+     "title": "AEE: Phrases That Will Help Your English Vocabulary Take Off",
+     "date": "2026-12-05",
+     "audio": "https://traffic.megaphone.fm/ALLE6697669060.mp3",
+     "dur": 1271,
+     "link": "https://www.allearsenglish.com/fluencyscore",
+     "desc": "Want to know your English level? Take our free English-level quiz here to find out what your current English level is.  Do you love All Ears English?  Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featur…",
+     "tx": "f1cf15ba9fa69d1b"
+    },
+    {
      "id": "allears:980bd954-dd76-11f1-b989-173ccec51606",
      "title": "AEE 2733: Puzzling Prepositions Part 3: In or On?",
      "date": "2026-12-03",
@@ -2606,15 +2617,6 @@
      "dur": 1034,
      "link": "https://www.allearsenglish.com/fluencyscore",
      "desc": "Want to know your English level? Take our free English-level quiz here to find out what your current English level is.  Do you love All Ears English?  Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featur…"
-    },
-    {
-     "id": "allears:e1e22f5c-bb06-11f1-a51c-b72e5e075629",
-     "title": "AEE 2703: A More Interesting Way to Say You're Interested",
-     "date": "2026-10-13",
-     "audio": "https://traffic.megaphone.fm/ALLE2049564324.mp3",
-     "dur": 866,
-     "link": "https://www.allearsenglish.com/",
-     "desc": "Learn more about your ad choices. Visit podcastchoices.com/adchoices"
     }
    ]
   },
