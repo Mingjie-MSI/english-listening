@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T01:49:21Z",
+ "updated": "2026-12-07T01:57:36Z",
  "sources": {
   "bbc6": {
    "name": "BBC 6 Minute English",
@@ -1138,6 +1138,17 @@
    "name": "TED Talks Daily",
    "items": [
     {
+     "id": "ted:6b12e2b6aaf674b16b9e61cf",
+     "title": "Sunday Pick: Laverne Cox | from Design Matters",
+     "date": "2026-12-06",
+     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b12e2b6aaf674b16b9e61cf/media.mp3",
+     "dur": 2669,
+     "link": "https://ted.com/podcasts",
+     "desc": "Laverne Cox—best known for her groundbreaking role as Sophia Burset on Orange Is the New Black—is an Emmy-winning actor, producer, advocate, and one of the defining cultural figures of our time. She joins live at the Pride Book Fair in New York City to discuss her new memoir, Transcendent, reflecting on what it means to survive, heal, and become more fully yourself in a world determined to define …",
+     "skip": true,
+     "transcript": null
+    },
+    {
      "id": "ted:6b1190cc2f8918f6df4f7e94",
      "title": "AI broke cybersecurity — can it fix it? | Mikko Hypponen",
      "date": "2026-12-05",
@@ -1543,16 +1554,6 @@
      "link": "https://audiocollective.ted.com/",
      "desc": "Why does making friends as an adult feel like mission impossible? In today’s Sunday Pick, Corner Piece , host Melissa Fernandes explores what it means to be a friend while grappling with a friendship break up. Along the way, she interviews Anna Goldfarb, journalist and author of “Modern Friendship: How to Nurture Our Most Valuable Connections,” and Dr. Marisa G. Franco, professor and author of “Pl…",
      "skip": true,
-     "transcript": null
-    },
-    {
-     "id": "ted:6ad66bf798b58b8b524628f0",
-     "title": "The haunting truth of ghost stories | Coya Paz Brownrigg (re-release)",
-     "date": "2026-10-31",
-     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6ad66bf798b58b8b524628f0/media.mp3",
-     "dur": 855,
-     "link": "https://audiocollective.ted.com/",
-     "desc": "Ghost stories reveal much more than the ghouls and spirits that haunt them. Settle in for a spooky delight as theater educator Coya Paz Brownrigg lays out three types of bone-chilling tales and exhumes the grave truths they hold about longing, meaning and the cultural value of eerie encounters. Hosted on Acast. See acast.com/privacy for more information.",
      "transcript": null
     }
    ]
@@ -2624,6 +2625,16 @@
    "name": "BBC The Archers",
    "items": [
     {
+     "id": "archers:urn:bbc:podcast:m003586x",
+     "title": "The Archers · 06/12/2026",
+     "date": "2026-12-06",
+     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0pqnfb8.mp3",
+     "dur": 773,
+     "link": "https://www.bbc.co.uk/programmes/m003586x",
+     "desc": "Usha takes desperate measures, and Lynda offers the benefit of her experience.",
+     "tx": "ee06090aeaffb0e0"
+    },
+    {
      "id": "archers:urn:bbc:podcast:m0034y94",
      "title": "The Archers · 04/12/2026",
      "date": "2026-12-04",
@@ -2985,15 +2996,6 @@
      "dur": 786,
      "link": "https://www.bbc.co.uk/programmes/m00333bx",
      "desc": "Keira and Eddie are surveying the damaged trees at the Community Orchard the day after the storm. Many trees have been destroyed and there are hundreds of apples to collect before they start to rot. Keira’s glad to have mild injuries, enough to allow her off school for the day. Eddie comments on how the storm is good for the tree surgery business. After half an hour of collecting apples they’ve st…"
-    },
-    {
-     "id": "archers:urn:bbc:podcast:m0033367",
-     "title": "The Archers · 20/10/2026",
-     "date": "2026-10-20",
-     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0pg8mg0.mp3",
-     "dur": 782,
-     "link": "https://www.bbc.co.uk/programmes/m0033367",
-     "desc": "The storm continues into the early evening of Sunday. At Lower Loxley, David approaches Elizabeth with the news of Vince’s accident and that the ambulance can’t get through. Pip and Stella want to help and remember they have the tractor and front loader. As Chelsea and Josh wait for the ambulance, Chelsea praises unconscious Vince for saving her life by pushing her out of the way of the tree. As t…"
     }
    ]
   },
