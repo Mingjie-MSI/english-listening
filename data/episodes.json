@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T01:57:36Z",
+ "updated": "2026-12-08T06:48:42Z",
  "sources": {
   "bbc6": {
    "name": "BBC 6 Minute English",
@@ -414,6 +414,17 @@
    "name": "NPR Short Wave",
    "items": [
     {
+     "id": "shortwave:55ca847c-aa54-47bf-bb70-fc3a91b03289",
+     "title": "Fluffy stars, space rainbows, and the origin of carbon",
+     "date": "2026-12-07",
+     "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/94d4c354-2596-49db-9ad6-da9be77e5ff0/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=94d4c354-2596-49db-9ad6-da9be77e5ff0&feed=F0qJcgXZ&t=podcast&e=nx-s1-6050970&p=510351&d=926&size=14818368",
+     "dur": 926,
+     "link": "https://www.npr.org/2026/12/07/nx-s1-6050970/star-space-carbon-chemistry-science-nasa",
+     "desc": "Carbon is essential to life on Earth, and it’s all around us. But where does it come from? In this episode, taped during Short Wave’s live event with Carnegie Science, we explore the origins of carbon. Astrophysicist Madeleine McKenzie takes us deep into space to discover how carbon is made in stars, and what it can teach us about our planetary system. Interested in more space science? Email us at…",
+     "transcript": "https://www.npr.org/transcripts/nx-s1-6050970",
+     "tx": "fbd264b560aaa2a4"
+    },
+    {
      "id": "shortwave:3d62dcf0-0391-4b60-a601-a8c7bf01a11a",
      "title": "Superintelligence predictions + test-driving personal AI agents  | Machine Gods",
      "date": "2026-12-05",
@@ -438,8 +449,8 @@
      "id": "shortwave:8fbfa7b8-f31e-4c64-997d-e6e0bc5101ec",
      "title": "Could we treat cancer with personalized vaccines?",
      "date": "2026-12-02",
-     "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/21103fa0-dc97-48fa-9c08-053ee0950167/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=21103fa0-dc97-48fa-9c08-053ee0950167&feed=F0qJcgXZ&t=podcast&e=nx-s1-6036788&p=510351&d=700&size=11203857",
-     "dur": 700,
+     "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/21103fa0-dc97-48fa-9c08-053ee0950167/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=21103fa0-dc97-48fa-9c08-053ee0950167&feed=F0qJcgXZ&t=podcast&e=nx-s1-6036788&p=510351&d=694&size=11109399",
+     "dur": 694,
      "link": "https://www.npr.org/2026/12/02/nx-s1-6036788/cancer-vaccine-science-medicine",
      "desc": "It sounds futuristic, almost delusional: a vaccine that could cure cancer. But thanks to new mRNA breakthroughs, a handful of promising experimental trials and newfound investor support, that could be our new reality. NPR’s consumer health correspondent Yuki Noguchi explains what’s shifted in the science… and why doctors and patients alike are hopeful about this new medical technology. Interested …",
      "transcript": "https://www.npr.org/transcripts/nx-s1-6036788",
@@ -811,16 +822,6 @@
      "link": "https://www.npr.org/2026/09/30/nx-s1-5978106/new-cat-penguin-species-discovery-biodiversity-genetics",
      "desc": "If you, like us, clicked on the cute cat photos posted everywhere recently, announcing the discovery of the first new cat species in more than a century, you might have wondered how rare it is to find a new species. Turns out, it’s not! We live in an era of “unprecedented” discovery, says John Wiens , a professor of ecology and evolutionary biology at the University of Arizona. And scientists say …",
      "transcript": "https://www.npr.org/transcripts/nx-s1-5978106"
-    },
-    {
-     "id": "shortwave:53721718-7aa5-4eb6-a2cd-51250064b225",
-     "title": "What social media gets wrong about inflammation",
-     "date": "2026-09-29",
-     "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/aa8093c3-ee49-44b4-848b-39593ad7df9c/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=aa8093c3-ee49-44b4-848b-39593ad7df9c&feed=F0qJcgXZ&t=podcast&e=nx-s1-5958510&p=510351&d=872&size=13968240",
-     "dur": 872,
-     "link": "https://www.npr.org/2026/09/29/nx-s1-5958510/health-medical-inflammation-chronic-acute",
-     "desc": "Inflammation is all over our feeds. Influencers claim it’s the reason you're bloated or fatigued, the source of digestive problems and the cause of more serious illnesses like Alzheimer's or cardiovascular disease. But how much of that is scientifically backed, and how viable are the solutions you see on social media? Short Wave talks to immunologist Shruti Naik to separate the health from the hyp…",
-     "transcript": "https://www.npr.org/transcripts/nx-s1-5958510"
     }
    ]
   },
@@ -1138,6 +1139,17 @@
    "name": "TED Talks Daily",
    "items": [
     {
+     "id": "ted:6b13167c10471f761a80409c",
+     "title": "Ethereum's cofounder on the future of crypto and AI | Vitalik Buterin",
+     "date": "2026-12-07",
+     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b13167c10471f761a80409c/media.mp3",
+     "dur": 1093,
+     "link": "https://go.ted.com/vitalikbuterin",
+     "desc": "In 2015, Vitalik Buterin cofounded Ethereum, one of the world's largest cryptocurrency networks — but he says it was never just about money. In conversation with social technologist Divya Siddarth, he explores the bigger idea behind the technology and seeks to answer a new question: Could AI, built on the same principles as Ethereum, help us govern ourselves better than ever? Hosted on Acast. See …",
+     "transcript": "https://www.ted.com/talks/vitalik_buterin_ethereum_s_cofounder_on_the_future_of_crypto_and_ai/transcript",
+     "tx": "64ea58c167f04629"
+    },
+    {
      "id": "ted:6b12e2b6aaf674b16b9e61cf",
      "title": "Sunday Pick: Laverne Cox | from Design Matters",
      "date": "2026-12-06",
@@ -1367,7 +1379,7 @@
      "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6aff1debc1a867006b449928/media.mp3",
      "dur": 1184,
      "link": "https://go.ted.com/launoah",
-     "desc": "You’ve likely never met composer Lau Noah, but she has a wish for you: that someday you’ll look back on your life and feel at peace. In a soulful performance that’s part concert, part story hour, she weaves together songs and short fables that celebrate love, friendship and the natural world. Hosted on Acast. See acast.com/privacy for more information.",
+     "desc": "Composer Lau Noah has a wish for you: someday you'll look back on your life and feel at peace. In a soulful performance that’s part concert, part story hour, she weaves together songs and short fables that celebrate love, friendship and the natural world. Hosted on Acast. See acast.com/privacy for more information.",
      "skip": true,
      "transcript": "https://www.ted.com/talks/lau_noah_a_letter_to_the_end_of_time/transcript"
     },
@@ -1544,23 +1556,21 @@
      "link": "https://go.ted.com/harvillehendrix",
      "desc": "Couples therapists Harville Hendrix and Helen LaKelly Hunt spent decades teaching the world how to love well … even as their own marriage was falling apart. In this candid, funny talk, Hendrix recounts the yearlong experiment in listening that saved their relationship — and shows how any couple can break the cycle of criticism to rediscover joy. Hosted on Acast. See acast.com/privacy for more info…",
      "transcript": "https://www.ted.com/talks/harville_hendrix_the_couples_therapists_who_nearly_got_divorced/transcript"
-    },
-    {
-     "id": "ted:6ae36eb4be038592d36d3fb4",
-     "title": "Sunday Pick: Do all my friends secretly hate me? | from Corner Piece",
-     "date": "2026-11-01",
-     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6ae36eb4be038592d36d3fb4/media.mp3",
-     "dur": 2478,
-     "link": "https://audiocollective.ted.com/",
-     "desc": "Why does making friends as an adult feel like mission impossible? In today’s Sunday Pick, Corner Piece , host Melissa Fernandes explores what it means to be a friend while grappling with a friendship break up. Along the way, she interviews Anna Goldfarb, journalist and author of “Modern Friendship: How to Nurture Our Most Valuable Connections,” and Dr. Marisa G. Franco, professor and author of “Pl…",
-     "skip": true,
-     "transcript": null
     }
    ]
   },
   "inourtime": {
    "name": "BBC In Our Time",
    "items": [
+    {
+     "id": "inourtime:urn:bbc:podcast:p0plmh9b",
+     "title": "Archive: Karma",
+     "date": "2026-12-07",
+     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0plmj93.mp3",
+     "dur": 3107,
+     "link": "https://www.bbc.co.uk/programmes/p0plmh9b",
+     "desc": "Karma, in Indian philosophical terms, is a universal process through which actions can determine future existence. It has ancient roots, but it is still a highly influential part of modern life and global religions. In this archive episode, first broadcast in 2024, Melvyn Bragg and guests discuss the doctrine of Karma as developed initially among Hindus, Jains and Buddhists in India from the first…"
+    },
     {
      "id": "inourtime:urn:bbc:podcast:m0033pd5",
      "title": "Jataka Tales : Stories of the Buddha's Many Births",
@@ -1821,21 +1831,23 @@
      "dur": 3383,
      "link": "https://www.bbc.co.uk/programmes/m002y1gt",
      "desc": "Misha Glenny and guests discuss the French portrait painter Élisabeth Vigée Le Brun (1755 - 1842). From her teens she delighted her high society subjects in and around Paris, notably Marie Antoinette who she painted around 30 times, and she invariably found ways to show her sitters at their best. Some critics were affronted that she, a young woman, dared paint at all and, when they saw how good he…"
-    },
-    {
-     "id": "inourtime:urn:bbc:podcast:m002xp5l",
-     "title": "The Delian League",
-     "date": "2026-07-16",
-     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0nsj70w.mp3",
-     "dur": 3284,
-     "link": "https://www.bbc.co.uk/programmes/m002xp5l",
-     "desc": "Misha Glenny and guests discuss the origins and evolution of an alliance which transformed the geopolitics of the classical world: the Delian League. Since the start of the 5th Century BCE, city states across Greece had been fighting a series of armed conflicts in the Greco-Persian Wars. After the defeat of a second Persian invasion in 478 BCE, a league of cities across Greece came together and fo…"
     }
    ]
   },
   "lifekit": {
    "name": "NPR Life Kit",
    "items": [
+    {
+     "id": "lifekit:4454f171-9be0-4427-833b-e0bfb3c40f8f",
+     "title": "Hold the chips and seltzer. What to bring to a holiday party",
+     "date": "2026-12-07",
+     "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510338/npr.simplecastaudio.com/8ae5a040-e346-4b89-ba6b-625f91f1fbd4/episodes/648f827b-1e21-4a9f-b84b-71ffba1a0b84/audio/128/default.mp3?awCollectionId=8ae5a040-e346-4b89-ba6b-625f91f1fbd4&awEpisodeId=648f827b-1e21-4a9f-b84b-71ffba1a0b84&feed=XkY2SBZJ&t=podcast&e=nx-s1-6062421&p=510338&d=1270&size=20335012",
+     "dur": 1270,
+     "link": "https://www.npr.org/2026/12/07/nx-s1-6062421/hold-the-chips-and-seltzer-what-to-bring-to-a-holiday-party",
+     "desc": "In this episode of Life Kit, food writer Casey Elsass shares tips to help you navigate seasonal gatherings, from that office holiday party to your friend’s New Year’s brunch. His cookbook, What Should I Bring? has thoughtful, delicious recipes that ensure you’ll be invited back. Follow us on Instagram: @nprlifekit Sign up for our newsletter here. Have an episode idea or feedback you want to share?…",
+     "transcript": "https://www.npr.org/transcripts/nx-s1-6062421",
+     "tx": "c5cb5031312b1c3e"
+    },
     {
      "id": "lifekit:01377fe5-5337-4096-9750-ba307f81556f",
      "title": "Why you should treat your home like a relative",
@@ -2233,22 +2245,31 @@
      "link": "https://www.npr.org/2026/09/07/nx-s1-5955675/boost-your-mood-in-15-minutes",
      "desc": "Sometimes you're just feeling blah: maybe the weather's bad, you can't get out of bed and you're struggling to shake off that listlessness. In these moments, the solution is often simpler than we think. This episode, NPR's Science desk and Life Kit staff present research-backed mood boosters to instantly shake yourself out of a slump and turn your day around. This episode originally published Sept…",
      "transcript": "https://www.npr.org/transcripts/nx-s1-5955675"
-    },
-    {
-     "id": "lifekit:e6968d8d-66f6-4fc7-8ce5-02ac0c70bf96",
-     "title": "5 rituals to reclaim that back-to-school buzz",
-     "date": "2026-09-03",
-     "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510338/npr.simplecastaudio.com/8ae5a040-e346-4b89-ba6b-625f91f1fbd4/episodes/58cafedd-fafe-4356-8a4c-0ff64e9f9cbf/audio/128/default.mp3?awCollectionId=8ae5a040-e346-4b89-ba6b-625f91f1fbd4&awEpisodeId=58cafedd-fafe-4356-8a4c-0ff64e9f9cbf&feed=XkY2SBZJ&t=podcast&e=nx-s1-5954204&p=510338&d=916&size=14662889",
-     "dur": 916,
-     "link": "https://www.npr.org/2026/09/03/nx-s1-5954204/5-rituals-to-reclaim-that-back-to-school-buzz",
-     "desc": "Meal prep. Refresh your wardrobe. Make a new friend. You don't have to be headed to a classroom to harness the back-to-school buzz. In this episode of Life Kit, we bring you tactics and tips that will help you break old habits or start new ones — and reclaim the excitement of a new school year. Show notes: How to use avocados (or onions) to dye clothes Play Styles Quiz from the National Institute …",
-     "transcript": "https://www.npr.org/transcripts/nx-s1-5954204"
     }
    ]
   },
   "allears": {
    "name": "All Ears English",
    "items": [
+    {
+     "id": "allears:a48059d4-e2e5-11f1-98aa-575bc8c0b1d8",
+     "title": "AEE 2735: Twist, Tear, Peel, or Pop?",
+     "date": "2026-12-08",
+     "audio": "https://traffic.megaphone.fm/ALLE9954716332.mp3",
+     "dur": 1396,
+     "link": "https://www.allearsenglish.com/fluencyscore",
+     "desc": "Want to know your English level? Take our free English-level quiz here to find out what your current English level is.  Do you love All Ears English?  Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featur…"
+    },
+    {
+     "id": "allears:82c20b62-e2e5-11f1-8f7a-ef9cd51915b9",
+     "title": "AEE 2734: Are You Ending Conversations On a Good Note?",
+     "date": "2026-12-07",
+     "audio": "https://traffic.megaphone.fm/ALLE8546848195.mp3",
+     "dur": 1032,
+     "link": "https://www.allearsenglish.com/fluencyscore",
+     "desc": "Want to know your English level? Take our free English-level quiz here to find out what your current English level is.  Do you love All Ears English?  Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featur…",
+     "tx": "bdb8e57e8ad92648"
+    },
     {
      "id": "allears:ae219a76-dd76-11f1-8c60-9b2699bf83a4",
      "title": "AEE: Phrases That Will Help Your English Vocabulary Take Off",
@@ -2600,24 +2621,6 @@
      "dur": 1111,
      "link": "https://www.allearsenglish.com/fluencyscore",
      "desc": "Want to know your English level? Take our free English-level quiz here to find out what your current English level is.  Do you love All Ears English?  Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featur…"
-    },
-    {
-     "id": "allears:511eb6a6-bb07-11f1-94a5-73c736c4e72f",
-     "title": "AEE 2705: Could Have, Should Have or Must Have?",
-     "date": "2026-10-16",
-     "audio": "https://traffic.megaphone.fm/ALLE5084205021.mp3",
-     "dur": 1083,
-     "link": "https://www.allearsenglish.com/fluencyscore",
-     "desc": "Want to know your English level? Take our free English-level quiz here to find out what your current English level is.  Do you love All Ears English?  Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featur…"
-    },
-    {
-     "id": "allears:0442d272-bb07-11f1-b28e-d3f11b441d1b",
-     "title": "AEE 2704: Are You Giving Fluency?",
-     "date": "2026-10-14",
-     "audio": "https://traffic.megaphone.fm/ALLE5548745138.mp3",
-     "dur": 1034,
-     "link": "https://www.allearsenglish.com/fluencyscore",
-     "desc": "Want to know your English level? Take our free English-level quiz here to find out what your current English level is.  Do you love All Ears English?  Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featur…"
     }
    ]
   },
@@ -2625,13 +2628,23 @@
    "name": "BBC The Archers",
    "items": [
     {
+     "id": "archers:urn:bbc:podcast:m003589m",
+     "title": "The Archers · 07/12/2026",
+     "date": "2026-12-07",
+     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0pr0dxn.mp3",
+     "dur": 784,
+     "link": "https://www.bbc.co.uk/programmes/m003589m",
+     "desc": "The pressure builds on Elizabeth, and Usha has some choice words.",
+     "tx": "927962ca9ba221d3"
+    },
+    {
      "id": "archers:urn:bbc:podcast:m003586x",
      "title": "The Archers · 06/12/2026",
      "date": "2026-12-06",
      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0pqnfb8.mp3",
      "dur": 773,
      "link": "https://www.bbc.co.uk/programmes/m003586x",
-     "desc": "Usha takes desperate measures, and Lynda offers the benefit of her experience.",
+     "desc": "At St Stephen’s, Anna tries to ask Neil if the rumours of Alan’s suspension are true. She leaves when Usha appears. Neil regrets his lack of support for Alan but Usha is just glad it’s him making the announcement. Back at The Vicarage, Alan tells Usha he’s frustrated about losing the trust of the village and how his suspension will be treated as proof. Usha promises Alan that they’ll get through t…",
      "tx": "ee06090aeaffb0e0"
     },
     {
@@ -2641,7 +2654,7 @@
      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0ppgtnt.mp3",
      "dur": 783,
      "link": "https://www.bbc.co.uk/programmes/m0034y94",
-     "desc": "Writer: Sarah Hehir Director: Dave Payne Editor: Jeremy Howe David Archer … Timothy Bentinck Josh Archer … Sam Wilkinson Kenton Archer … Richard Attlee Lilian Bellamy … Sunny Ormonde Neil Carter … Brian Hewlett Susan Carter … Charlotte Martin Vince Casey … Tony Turner Alan Franks … John Telfer Amber Gordon … Olivia Bernstone Joy Horville … Jackie Lye Kirsty Miller … Annabelle Dowler Esme Mulligan …",
+     "desc": "It’s the NFU Christmas lunch at Grey Gables and Brian is encouraging Josh to network. Over their meal, Josh lays out his ideas, the first of which is to invest in a broiler, for which he’d need a lot more land and investment. Brian reminds him that he’ll get local complaints – particularly about the smell. Josh’s other idea is to become a tenant farmer. He’s heard of one coming up he’d like to bid…",
      "tx": "a6436a02264be1d4"
     },
     {
@@ -2987,15 +3000,6 @@
      "dur": 785,
      "link": "https://www.bbc.co.uk/programmes/m00333cw",
      "desc": "Zainab thinks she’s seen Joy’s missing cat Ena on the roof of a neighbour’s house. She borrows a pet carrier from the vets while Harrison fetches a ladder, and they work together to get it down. Harrison is hesitant – not because he’s afraid of heights, but because he doesn’t like handling cats. Joy is delighted - she’ll get Ena fed and checked over and let the cat chat know she’s been found. Eliz…"
-    },
-    {
-     "id": "archers:urn:bbc:podcast:m00333bx",
-     "title": "The Archers · 21/10/2026",
-     "date": "2026-10-21",
-     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0pg8qjt.mp3",
-     "dur": 786,
-     "link": "https://www.bbc.co.uk/programmes/m00333bx",
-     "desc": "Keira and Eddie are surveying the damaged trees at the Community Orchard the day after the storm. Many trees have been destroyed and there are hundreds of apples to collect before they start to rot. Keira’s glad to have mild injuries, enough to allow her off school for the day. Eddie comments on how the storm is good for the tree surgery business. After half an hour of collecting apples they’ve st…"
     }
    ]
   },
