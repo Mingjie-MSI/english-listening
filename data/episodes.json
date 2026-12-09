@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T06:48:42Z",
+ "updated": "2026-12-09T04:56:40Z",
  "sources": {
   "bbc6": {
    "name": "BBC 6 Minute English",
@@ -414,6 +414,17 @@
    "name": "NPR Short Wave",
    "items": [
     {
+     "id": "shortwave:31553202-0c16-419f-8065-abc5c0e676e2",
+     "title": "Trouble hearing in a crowd? You might have ‘hidden’ hearing loss",
+     "date": "2026-12-08",
+     "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/68f57f58-c411-49f2-bcd7-fe5cc5227edd/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=68f57f58-c411-49f2-bcd7-fe5cc5227edd&feed=F0qJcgXZ&t=podcast&e=nx-s1-5958014&p=510351&d=789&size=12636205",
+     "dur": 789,
+     "link": "https://www.npr.org/2026/12/08/nx-s1-5958014/hidden-hearing-loss-ear-brain-noise",
+     "desc": "Do you struggle to hear someone in a noisy room even if they’re right next to you? If so, it could be a sign of hidden hearing loss. It doesn’t show up on a standard hearing test. Scientists now know it happens earlier than traditional hearing loss and warn that more than a billion young people are at risk – in part because of a surge in headphone use. In this episode, producer Berly McCoy reports…",
+     "transcript": "https://www.npr.org/transcripts/nx-s1-5958014",
+     "tx": "d99db906c119c361"
+    },
+    {
      "id": "shortwave:55ca847c-aa54-47bf-bb70-fc3a91b03289",
      "title": "Fluffy stars, space rainbows, and the origin of carbon",
      "date": "2026-12-07",
@@ -812,16 +823,6 @@
      "link": "https://www.npr.org/2026/10/02/nx-s1-5978037/blood-sugar-social-eating-alone",
      "desc": "Being more social has a ton of benefits: lower stress, decreased inflammation – even living a longer life! Recently, some scientists have added lowering your blood sugar to the list. To figure it out, researchers had people break bread both in duos and alone. And they think the results could tell us something about the roots of our social nature. Consider it another reason to prioritize our social…",
      "transcript": "https://www.npr.org/transcripts/nx-s1-5978037"
-    },
-    {
-     "id": "shortwave:4b5861b9-e7fa-4087-a20a-81c769a28334",
-     "title": "How much of Earth's life is still undiscovered?",
-     "date": "2026-09-30",
-     "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/5bc17927-1be6-4514-bc2c-308925959415/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=5bc17927-1be6-4514-bc2c-308925959415&feed=F0qJcgXZ&t=podcast&e=nx-s1-5978106&p=510351&d=829&size=13276100",
-     "dur": 829,
-     "link": "https://www.npr.org/2026/09/30/nx-s1-5978106/new-cat-penguin-species-discovery-biodiversity-genetics",
-     "desc": "If you, like us, clicked on the cute cat photos posted everywhere recently, announcing the discovery of the first new cat species in more than a century, you might have wondered how rare it is to find a new species. Turns out, it’s not! We live in an era of “unprecedented” discovery, says John Wiens , a professor of ecology and evolutionary biology at the University of Arizona. And scientists say …",
-     "transcript": "https://www.npr.org/transcripts/nx-s1-5978106"
     }
    ]
   },
@@ -1138,6 +1139,17 @@
   "ted": {
    "name": "TED Talks Daily",
    "items": [
+    {
+     "id": "ted:6b133dd0f39cbdd3228d5d22",
+     "title": "The 1-minute secret to forming a new habit | Christine Carter (re-release)",
+     "date": "2026-12-08",
+     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b133dd0f39cbdd3228d5d22/media.mp3",
+     "dur": 917,
+     "link": "https://go.ted.com/christinecarter",
+     "desc": "You know how resolutions often go: you set a goal and start strong ... then the motivation runs out and feelings of frustration and shame creep in. The struggle is real — but what if it doesn't have to be? Sociologist Christine Carter shares a simple step to shift your mindset and keep you on track to achieving your grandest ambitions. Get AI tools for work. Try Google Workspace with Gemini free f…",
+     "transcript": "https://www.ted.com/talks/christine_carter_the_1_minute_secret_to_forming_a_new_habit/transcript",
+     "tx": "5b96b79095d609e8"
+    },
     {
      "id": "ted:6b13167c10471f761a80409c",
      "title": "Ethereum's cofounder on the future of crypto and AI | Vitalik Buterin",
@@ -1546,16 +1558,6 @@
      "link": "https://go.ted.com/milarojas",
      "desc": "When was the last time you played, just for fun? Eleven-year-old Mila Rojas has noticed that adults — buried under schedules, expectations and the pressure to be serious — often see play as unproductive. In this delightful talk, she shows why having fun is key for families to connect and shares some simple ways to bring more joy into everyday life. Hosted on Acast. See acast.com/privacy for more i…",
      "transcript": "https://www.ted.com/talks/mila_rojas_what_kids_wish_their_parents_knew_about_fun/transcript"
-    },
-    {
-     "id": "ted:6ae258f70a9b7b8b95b17566",
-     "title": "The couples therapists who nearly got divorced | Harville Hendrix",
-     "date": "2026-11-02",
-     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6ae258f70a9b7b8b95b17566/media.mp3",
-     "dur": 1022,
-     "link": "https://go.ted.com/harvillehendrix",
-     "desc": "Couples therapists Harville Hendrix and Helen LaKelly Hunt spent decades teaching the world how to love well … even as their own marriage was falling apart. In this candid, funny talk, Hendrix recounts the yearlong experiment in listening that saved their relationship — and shows how any couple can break the cycle of criticism to rediscover joy. Hosted on Acast. See acast.com/privacy for more info…",
-     "transcript": "https://www.ted.com/talks/harville_hendrix_the_couples_therapists_who_nearly_got_divorced/transcript"
     }
    ]
   },
@@ -2628,13 +2630,23 @@
    "name": "BBC The Archers",
    "items": [
     {
+     "id": "archers:urn:bbc:podcast:m00358k3",
+     "title": "The Archers · 08/12/2026",
+     "date": "2026-12-08",
+     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0pr15hw.mp3",
+     "dur": 831,
+     "link": "https://www.bbc.co.uk/programmes/m00358k3",
+     "desc": "There’s cause for celebration at the Bull, and Kirsty makes plans.",
+     "tx": "ff084bfa5b5ee7ef"
+    },
+    {
      "id": "archers:urn:bbc:podcast:m003589m",
      "title": "The Archers · 07/12/2026",
      "date": "2026-12-07",
      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0pr0dxn.mp3",
      "dur": 784,
      "link": "https://www.bbc.co.uk/programmes/m003589m",
-     "desc": "The pressure builds on Elizabeth, and Usha has some choice words.",
+     "desc": "Outside the village shop, Usha tries to convince Josh to sign a letter of support for Alan. When she reveals that he would be the first to sign it, he says to leave it with him. Inside the shop, Anna tries to apologise for turning up at The Vicarage yesterday, but Usha doesn’t want to listen to her reasons for ruining Alan’s life. They start to argue until Anna leaves. Josh asks if Anna is okay an…",
      "tx": "927962ca9ba221d3"
     },
     {
@@ -2991,15 +3003,6 @@
      "dur": 773,
      "link": "https://www.bbc.co.uk/programmes/m00333sx",
      "desc": "Pip and Josh catch up on the way to visit Vince in hospital. Pip can’t believe Josh wound them all up, pretending he wouldn’t be coming back for the wedding. Josh doesn’t yet know if he’ll return to Patagonia. At Lower Loxley, Elizabeth admits to Lily that a long sleep and food have put her in a better place. She feels up to catching up with some work before visiting Vince. Lily admits that she re…"
-    },
-    {
-     "id": "archers:urn:bbc:podcast:m00333cw",
-     "title": "The Archers · 22/10/2026",
-     "date": "2026-10-22",
-     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0pg8r60.mp3",
-     "dur": 785,
-     "link": "https://www.bbc.co.uk/programmes/m00333cw",
-     "desc": "Zainab thinks she’s seen Joy’s missing cat Ena on the roof of a neighbour’s house. She borrows a pet carrier from the vets while Harrison fetches a ladder, and they work together to get it down. Harrison is hesitant – not because he’s afraid of heights, but because he doesn’t like handling cats. Joy is delighted - she’ll get Ena fed and checked over and let the cat chat know she’s been found. Eliz…"
     }
    ]
   },
