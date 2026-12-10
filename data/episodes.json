@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T04:56:40Z",
+ "updated": "2026-12-10T08:56:37Z",
  "sources": {
   "bbc6": {
    "name": "BBC 6 Minute English",
@@ -414,6 +414,17 @@
    "name": "NPR Short Wave",
    "items": [
     {
+     "id": "shortwave:44d3dc90-aed4-4f72-98f4-261a9f4b1d64",
+     "title": "The big problem with using AI in science",
+     "date": "2026-12-09",
+     "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/1175fd24-4562-4cf9-a587-bd7f412b973b/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=1175fd24-4562-4cf9-a587-bd7f412b973b&feed=F0qJcgXZ&t=podcast&e=nx-s1-6054167&p=510351&d=924&size=14789948",
+     "dur": 924,
+     "link": "https://www.npr.org/2026/12/09/nx-s1-6054167/ai-google-science-chess-chatgpt",
+     "desc": "In the past few years, we’ve seen modern AI systems – usually advanced neural networks – predict solutions to a number of problems that humans have spent decades on: protein folding , the Navier-Stokes problem , and most recently, the Riemann hypothesis . But we don’t always know how the neural networks got there… or whether they understand the principles behind the solutions in any similar way to…",
+     "transcript": "https://www.npr.org/transcripts/nx-s1-6054167",
+     "tx": "4c3e6b92cafe5d64"
+    },
+    {
      "id": "shortwave:31553202-0c16-419f-8065-abc5c0e676e2",
      "title": "Trouble hearing in a crowd? You might have ‘hidden’ hearing loss",
      "date": "2026-12-08",
@@ -813,22 +824,23 @@
      "link": "https://www.npr.org/2026/10/05/nx-s1-5825878/bat-adaptation-mutation-genetic-halloween",
      "desc": "We’re easing you into Halloween season with an episode about bats . There’s a silent serial killer decimating little brown bats as they hibernate. White nose syndrome has driven populations across the U.S. to almost the brink of extinction over the last decade. But recently, conservation biologist Giorgia Auteri and her team noticed several genetic mutations in the survivors. These mutations could…",
      "transcript": "https://www.npr.org/transcripts/nx-s1-5825878"
-    },
-    {
-     "id": "shortwave:cc3dd5d2-5e4f-4d47-83ca-5e3b9ea96a6d",
-     "title": "Eating alone may be secretly spiking your blood sugar",
-     "date": "2026-10-02",
-     "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/10b5b4d0-96df-4772-8f0f-1ca57f15c81d/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=10b5b4d0-96df-4772-8f0f-1ca57f15c81d&feed=F0qJcgXZ&t=podcast&e=nx-s1-5978037&p=510351&d=599&size=9593043",
-     "dur": 599,
-     "link": "https://www.npr.org/2026/10/02/nx-s1-5978037/blood-sugar-social-eating-alone",
-     "desc": "Being more social has a ton of benefits: lower stress, decreased inflammation – even living a longer life! Recently, some scientists have added lowering your blood sugar to the list. To figure it out, researchers had people break bread both in duos and alone. And they think the results could tell us something about the roots of our social nature. Consider it another reason to prioritize our social…",
-     "transcript": "https://www.npr.org/transcripts/nx-s1-5978037"
     }
    ]
   },
   "planetmoney": {
    "name": "NPR Planet Money",
    "items": [
+    {
+     "id": "planetmoney:c970b3bf-e1a9-4882-b9aa-ee689421c7ae",
+     "title": "The most important number in the economy is acting weird right now",
+     "date": "2026-12-09",
+     "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/a72c922e-c027-44a2-8109-11a0ae7e5ad9/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=a72c922e-c027-44a2-8109-11a0ae7e5ad9&feed=hvWWWzRv&t=podcast&e=nx-s1-6069798&p=510289&d=1297&size=20758427",
+     "dur": 1297,
+     "link": "https://www.npr.org/2026/12/09/nx-s1-6069798/10-year-treasury-interest-rates",
+     "desc": "There is a number that rules our economic lives, and it’s been acting very weird this year. It’s called the 10-year Treasury rate, and it’s essentially the benchmark interest rate for long term borrowing. (Think mortgages, car loans, student loans.) In October, this number reached levels we hadn’t seen in two decades. And that’s big news. Because this number is widely considered one of the single …",
+     "transcript": "https://www.npr.org/transcripts/nx-s1-6069798",
+     "tx": "16240e5cfc1df033"
+    },
     {
      "id": "planetmoney:2ab426e3-9157-494d-b6b7-8718ad0924b6",
      "title": "How Warren Buffett actually got rich",
@@ -1123,22 +1135,23 @@
      "link": "https://www.npr.org/2026/08/30/nx-s1-5948176/dolly-partons-9-to-5-the-true-story-behind-the-anthem-bonus",
      "desc": "The brilliance of \"9 to 5\" is that it is catchy even though it’s also kinda depressing. You will be dancing along. You're enjoying it. And, then when you really listen to the lyrics, you're like, Wait, this is messed up. This is real. This is a problem we need to fix. Like, why does it have to be this way? That is the spirit of the song, why it became an anthem, and the heart of the movie 9 to 5 .…",
      "transcript": "https://www.npr.org/transcripts/nx-s1-5948176"
-    },
-    {
-     "id": "planetmoney:9ac6cc5f-1327-48c1-8539-61e6fb1d39e4",
-     "title": "Branded fruit: How produce got “Honeycrisp-ified\"",
-     "date": "2026-08-28",
-     "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/fff38693-3604-44da-8dc9-ab7e184d7b6e/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=fff38693-3604-44da-8dc9-ab7e184d7b6e&feed=hvWWWzRv&t=podcast&e=nx-s1-5947931&p=510289&d=2023&size=32375623",
-     "dur": 2023,
-     "link": "https://www.npr.org/2026/08/28/nx-s1-5947931/tomato-varieties-nixon-apples",
-     "desc": "The produce aisle is changing. You’ve noticed this, I’m sure. It is now full of superstar fruits and vegetables: The Honeycrisp apple, The Cotton Candy grape, The Cuties mandarin orange. They stand out. They cost more. They have branding and sometimes trademarks and patent-ish kinds of protections. And now – it’s happening in the tomato bin too! Where once there were just plain old cherry or grape…",
-     "transcript": "https://www.npr.org/transcripts/nx-s1-5947931"
     }
    ]
   },
   "ted": {
    "name": "TED Talks Daily",
    "items": [
+    {
+     "id": "ted:6b16e7bd427ef08c9a51d6f4",
+     "title": "How AI agents could change online shopping | Tom Gruber",
+     "date": "2026-12-09",
+     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b16e7bd427ef08c9a51d6f4/media.mp3",
+     "dur": 1010,
+     "link": "https://go.ted.com/tomgruber26",
+     "desc": "The world of e-commerce is full of algorithms and advertisements designed to trick you into buying things you probably don’t need. What if there’s another way? Computer scientist Tom Gruber reimagines the personal shopper: a new kind of AI agent that works only for you. Hosted on Acast. See acast.com/privacy for more information.",
+     "transcript": "https://www.ted.com/talks/tom_gruber_how_ai_agents_could_change_online_shopping/transcript",
+     "tx": "47ee5014b27c0685"
+    },
     {
      "id": "ted:6b133dd0f39cbdd3228d5d22",
      "title": "The 1-minute secret to forming a new habit | Christine Carter (re-release)",
@@ -1548,16 +1561,6 @@
      "link": "https://go.ted.com/jeffmaurer",
      "desc": "Should the US Constitution protect your DNA? Your voice? Your data? Entrepreneur Jeff Maurer spent his youth fighting fires alongside World War II veterans, and he thinks the spirit that united them can power America's next 250 years. He proposes five new amendments to the US Constitution — from protecting privacy to holding politicians accountable — and shares what it would take to get them passe…",
      "transcript": "https://www.ted.com/talks/jeff_maurer_5_ideas_for_better_government_in_the_us/transcript"
-    },
-    {
-     "id": "ted:6ae8b9cd008b613dfe44544a",
-     "title": "What kids wish their parents knew about fun | Mila Rojas",
-     "date": "2026-11-03",
-     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6ae8b9cd008b613dfe44544a/media.mp3",
-     "dur": 514,
-     "link": "https://go.ted.com/milarojas",
-     "desc": "When was the last time you played, just for fun? Eleven-year-old Mila Rojas has noticed that adults — buried under schedules, expectations and the pressure to be serious — often see play as unproductive. In this delightful talk, she shows why having fun is key for families to connect and shares some simple ways to bring more joy into everyday life. Hosted on Acast. See acast.com/privacy for more i…",
-     "transcript": "https://www.ted.com/talks/mila_rojas_what_kids_wish_their_parents_knew_about_fun/transcript"
     }
    ]
   },
@@ -1840,13 +1843,24 @@
    "name": "NPR Life Kit",
    "items": [
     {
+     "id": "lifekit:65b9c178-c9e4-4b6c-965b-30a548a221c1",
+     "title": "Need to be more organized about…everything? Start here.",
+     "date": "2026-12-09",
+     "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510338/npr.simplecastaudio.com/8ae5a040-e346-4b89-ba6b-625f91f1fbd4/episodes/e082ec16-2f7f-4ad5-8d2b-86e8a50d01db/audio/128/default.mp3?awCollectionId=8ae5a040-e346-4b89-ba6b-625f91f1fbd4&awEpisodeId=e082ec16-2f7f-4ad5-8d2b-86e8a50d01db&feed=XkY2SBZJ&t=podcast&e=nx-s1-6069918&p=510338&d=1118&size=17898729",
+     "dur": 1118,
+     "link": "https://www.npr.org/2026/12/09/nx-s1-6069918/need-to-be-more-organized-about-everything-start-here",
+     "desc": "So often, sorting old paperwork or decluttering your closet falls to the bottom of our to-do lists. But actually accomplishing these tasks can help us move through life more easily. This episode, reporter Andee Tagle shares tips to tackle your mess and live a more streamlined life. Follow us on Instagram: @nprlifekit Sign up for our newsletter here. Have an episode idea or feedback you want to sha…",
+     "transcript": "https://www.npr.org/transcripts/nx-s1-6069918",
+     "tx": "3ba42346b96e692e"
+    },
+    {
      "id": "lifekit:4454f171-9be0-4427-833b-e0bfb3c40f8f",
      "title": "Hold the chips and seltzer. What to bring to a holiday party",
      "date": "2026-12-07",
      "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510338/npr.simplecastaudio.com/8ae5a040-e346-4b89-ba6b-625f91f1fbd4/episodes/648f827b-1e21-4a9f-b84b-71ffba1a0b84/audio/128/default.mp3?awCollectionId=8ae5a040-e346-4b89-ba6b-625f91f1fbd4&awEpisodeId=648f827b-1e21-4a9f-b84b-71ffba1a0b84&feed=XkY2SBZJ&t=podcast&e=nx-s1-6062421&p=510338&d=1270&size=20335012",
      "dur": 1270,
      "link": "https://www.npr.org/2026/12/07/nx-s1-6062421/hold-the-chips-and-seltzer-what-to-bring-to-a-holiday-party",
-     "desc": "In this episode of Life Kit, food writer Casey Elsass shares tips to help you navigate seasonal gatherings, from that office holiday party to your friend’s New Year’s brunch. His cookbook, What Should I Bring? has thoughtful, delicious recipes that ensure you’ll be invited back. Follow us on Instagram: @nprlifekit Sign up for our newsletter here. Have an episode idea or feedback you want to share?…",
+     "desc": "In this episode of Life Kit, food writer Casey Elsass shares tips to help you navigate seasonal gatherings, from that office holiday party to your friend’s New Year’s brunch. His cookbook, What Can I Bring? has thoughtful, delicious recipes that ensure you’ll be invited back. Follow us on Instagram: @nprlifekit Sign up for our newsletter here. Have an episode idea or feedback you want to share? Em…",
      "transcript": "https://www.npr.org/transcripts/nx-s1-6062421",
      "tx": "c5cb5031312b1c3e"
     },
@@ -2237,22 +2251,31 @@
      "link": "https://www.npr.org/2026/09/08/nx-s1-5958495/want-more-intimacy-in-your-relationships-conflict-could-help",
      "desc": "Conflict is not necessarily a bad thing. In fact, it’s necessary for close, authentic relationships, says Priya Parker, a conflict resolution facilitator and the author of a new book, The Art of Fighting . But sometimes it can be hard to know if it's worth getting in the weeds with someone. In this episode of Life Kit, Parker shares questions to ask yourself before you bring up an issue, how to ha…",
      "transcript": "https://www.npr.org/transcripts/nx-s1-5958495"
-    },
-    {
-     "id": "lifekit:2d001861-9e35-414e-aef6-d61ebc26f5f1",
-     "title": "Boost your mood in 15 minutes",
-     "date": "2026-09-07",
-     "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510338/npr.simplecastaudio.com/8ae5a040-e346-4b89-ba6b-625f91f1fbd4/episodes/8db5926e-902d-4f75-bd2f-a4910eefd61c/audio/128/default.mp3?awCollectionId=8ae5a040-e346-4b89-ba6b-625f91f1fbd4&awEpisodeId=8db5926e-902d-4f75-bd2f-a4910eefd61c&feed=XkY2SBZJ&t=podcast&e=nx-s1-5955675&p=510338&d=1382&size=22119740",
-     "dur": 1382,
-     "link": "https://www.npr.org/2026/09/07/nx-s1-5955675/boost-your-mood-in-15-minutes",
-     "desc": "Sometimes you're just feeling blah: maybe the weather's bad, you can't get out of bed and you're struggling to shake off that listlessness. In these moments, the solution is often simpler than we think. This episode, NPR's Science desk and Life Kit staff present research-backed mood boosters to instantly shake yourself out of a slump and turn your day around. This episode originally published Sept…",
-     "transcript": "https://www.npr.org/transcripts/nx-s1-5955675"
     }
    ]
   },
   "allears": {
    "name": "All Ears English",
    "items": [
+    {
+     "id": "allears:e7360a58-e2e5-11f1-bea6-5f3183e24c04",
+     "title": "AEE 2737: Making Friends in English Part 2: How to Move From Small Talk to Friendship",
+     "date": "2026-12-10",
+     "audio": "https://traffic.megaphone.fm/ALLE4650942868.mp3",
+     "dur": 1276,
+     "link": "https://www.allearsenglish.com/fluencyscore",
+     "desc": "Want to know your English level? Take our free English-level quiz here to find out what your current English level is.  Do you love All Ears English?  Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featur…",
+     "tx": "8103671ab78a1171"
+    },
+    {
+     "id": "allears:c6ee7ec4-e2e5-11f1-8c5b-4b700f8bde84",
+     "title": "AEE 2736: Are You Diving Into English or Just Scratching the Surface?",
+     "date": "2026-12-09",
+     "audio": "https://traffic.megaphone.fm/ALLE2400954359.mp3",
+     "dur": 1269,
+     "link": "https://www.allearsenglish.com/fluencyscore",
+     "desc": "Want to know your English level? Take our free English-level quiz here to find out what your current English level is.  Do you love All Ears English?  Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featur…"
+    },
     {
      "id": "allears:a48059d4-e2e5-11f1-98aa-575bc8c0b1d8",
      "title": "AEE 2735: Twist, Tear, Peel, or Pop?",
@@ -2605,24 +2628,6 @@
      "dur": 1159,
      "link": "https://www.allearsenglish.com/fluencyscore",
      "desc": "Want to know your English level? Take our free English-level quiz here to find out what your current English level is.  Do you love All Ears English?  Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featur…"
-    },
-    {
-     "id": "allears:eeef1a02-bbf6-11f1-b648-f3e42f94814c",
-     "title": "AEE 2706: When to Use \"That\" in English",
-     "date": "2026-10-19",
-     "audio": "https://traffic.megaphone.fm/ALLE1838463876.mp3",
-     "dur": 1288,
-     "link": "https://www.allearsenglish.com/fluencyscore",
-     "desc": "Want to know your English level? Take our free English-level quiz here to find out what your current English level is.  Do you love All Ears English?  Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featur…"
-    },
-    {
-     "id": "allears:7cac1b9c-bb07-11f1-b06e-4b45aff1f8f0",
-     "title": "AEE: Can Movies Make You More Excited to Read?",
-     "date": "2026-10-17",
-     "audio": "https://traffic.megaphone.fm/ALLE8466926854.mp3",
-     "dur": 1111,
-     "link": "https://www.allearsenglish.com/fluencyscore",
-     "desc": "Want to know your English level? Take our free English-level quiz here to find out what your current English level is.  Do you love All Ears English?  Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featur…"
     }
    ]
   },
@@ -2630,13 +2635,23 @@
    "name": "BBC The Archers",
    "items": [
     {
+     "id": "archers:urn:bbc:podcast:m00358h6",
+     "title": "The Archers · 09/12/2026",
+     "date": "2026-12-09",
+     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0pr2ft4.mp3",
+     "dur": 771,
+     "link": "https://www.bbc.co.uk/programmes/m00358h6",
+     "desc": "Alan feels he can’t do right for doing wrong, and Zainab has something to look forward to.",
+     "tx": "5b1fe5ee0c372710"
+    },
+    {
      "id": "archers:urn:bbc:podcast:m00358k3",
      "title": "The Archers · 08/12/2026",
      "date": "2026-12-08",
      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0pr15hw.mp3",
      "dur": 831,
      "link": "https://www.bbc.co.uk/programmes/m00358k3",
-     "desc": "There’s cause for celebration at the Bull, and Kirsty makes plans.",
+     "desc": "Waking from a nap, Kirsty is annoyed at everyone asking about the baby, who isn’t due for another twelve days. Helen phones saying she’s finished at the dairy so can come over to help write up the birth plan. Groggy from sleep, Kirsty asks if they can meet at The Bull. In The Bull, Jolene and Clarrie are talking Christmas. Jolene reckons the Grundy’s must be excited to have a new baby for the seas…",
      "tx": "ff084bfa5b5ee7ef"
     },
     {
@@ -2994,21 +3009,22 @@
      "dur": 786,
      "link": "https://www.bbc.co.uk/programmes/m0033dv1",
      "desc": "Eddie and George are trying to rescue a turkey. George refers to the turkey as Stormzy as they slowly catch him. When George says he and Amber will be coming to the community orchard later, Eddie doubts anyone will turn up. The Maliks are heading down to the orchard after Akram takes down his broken greenhouse at the allotment. Zainab offers to help but Akram is feeling sentimental. Elizabeth knoc…"
-    },
-    {
-     "id": "archers:urn:bbc:podcast:m00333sx",
-     "title": "The Archers · 23/10/2026",
-     "date": "2026-10-23",
-     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0pg8ryh.mp3",
-     "dur": 773,
-     "link": "https://www.bbc.co.uk/programmes/m00333sx",
-     "desc": "Pip and Josh catch up on the way to visit Vince in hospital. Pip can’t believe Josh wound them all up, pretending he wouldn’t be coming back for the wedding. Josh doesn’t yet know if he’ll return to Patagonia. At Lower Loxley, Elizabeth admits to Lily that a long sleep and food have put her in a better place. She feels up to catching up with some work before visiting Vince. Lily admits that she re…"
     }
    ]
   },
   "bep": {
    "name": "Business English Pod",
    "items": [
+    {
+     "id": "bep:https://www.businessenglishpod.com/?p=24940",
+     "title": "BEP 86c – Interview in English: Accomplishments (1)",
+     "date": "2026-12-09",
+     "audio": "https://traffic.libsyn.com/secure/bizpod/BEP086c-Interviews-Accomplishments-1.mp3",
+     "dur": 840,
+     "link": "https://www.businessenglishpod.com/2026/12/09/bep-86c-interview-in-english-accomplishments-1/",
+     "desc": "https://traffic.libsyn.com/secure/bizpod/BEP086c-Interviews-Accomplishments-1.mp3 Welcome back to Business English Pod for today’s lesson on talking about your accomplishments during a job interview in English . Everyone knows that in an interview in English you’ll be asked to talk about what you’ve done. First and foremost, that includes your education and work experience. And so you head into an…",
+     "tx": "873aa8d03c8d2e39"
+    },
     {
      "id": "bep:https://www.businessenglishpod.com/?p=24901",
      "title": "Business English News 63 – Elon Musk and SpaceX",
@@ -3099,7 +3115,7 @@
      "audio": "https://traffic.libsyn.com/secure/bizpod/BEP089c-Telephone-Arrangements.mp3",
      "dur": 1001,
      "link": "https://www.businessenglishpod.com/2026/07/12/bep-89c-telephone-english-arrangements/",
-     "desc": "https://traffic.libsyn.com/secure/bizpod/BEP089c-Telephone-Arrangements.mp3 Welcome back to Business English Pod for today’s lesson on making arrangements on the telephone . Communication can be hard enough with a person who’s right in front of you. It gets even harder when you’re on the telephone and you can’t see the person. And if it’s all in a language other than your native language, well let…"
+     "desc": "Learn telephone English for making arrangements on the phone. >>> The post BEP 89c – Telephone English: Making Arrangements first appeared on Business English Pod :: Learn Business English Online ."
     },
     {
      "id": "bep:https://www.businessenglishpod.com/?p=24656",
@@ -3541,15 +3557,6 @@
      "dur": 1459,
      "link": "https://www.businessenglishpod.com/2024/07/07/bep-409-quality-control-2-customer-service/",
      "desc": "Learn English collocations related to quality control, particularly the service aspect. >>> The post BEP 409 – Quality Control 2: Customer Service first appeared on Business English Pod :: Learn Business English Online ."
-    },
-    {
-     "id": "bep:https://www.businessenglishpod.com/?p=22386",
-     "title": "BEP 408 – Quality Control 1: Manufacturing",
-     "date": "2024-06-23",
-     "audio": "https://traffic.libsyn.com/secure/bizpod/BEP408-Quality-Control-1.mp3",
-     "dur": 1443,
-     "link": "https://www.businessenglishpod.com/2024/06/23/bep-408-quality-control-1-manufacturing/",
-     "desc": "Learn English collocations for discussing quality control in the manufacturing process. >>> The post BEP 408 – Quality Control 1: Manufacturing first appeared on Business English Pod :: Learn Business English Online ."
     }
    ]
   }
