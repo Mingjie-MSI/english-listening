@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-10T08:56:37Z",
+ "updated": "2026-12-11T10:28:53Z",
  "sources": {
   "bbc6": {
    "name": "BBC 6 Minute English",
    "items": [
+    {
+     "id": "bbc6:urn:bbc:podcast:p0psgn8p",
+     "title": "The future of Vietnam’s coffee",
+     "date": "2026-12-10",
+     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0psghlz.mp3",
+     "dur": 400,
+     "link": "https://www.bbc.co.uk/programmes/p0psgn8p",
+     "desc": "How many coffees have you had today? We do of course love a cup of tea in the UK, but many of us also like to drink coffee... in fact, some of us actually prefer it! But do you know where the coffee you drink is grown? Climate change is having an effect on all coffee growers, including those in Vietnam, and it may end up changing the type of coffee beans we make our coffee from. Neil and Georgie d…",
+     "transcript": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261210",
+     "tx": "a046da03f0eee130"
+    },
     {
      "id": "bbc6:urn:bbc:podcast:p0pr6jv8",
      "title": "Is ignoring someone ever OK?",
@@ -397,22 +408,23 @@
      "link": "https://www.bbc.co.uk/programmes/p0n63cwm",
      "desc": "How often do you eat chocolate? It's one of the most loved sweet treats in Europe, but a new EU law could make chocolate more expensive. A business owner, who has small cocoa farms in these places, shares their thoughts and concerns about the new law. We also hear from chocolate lovers about whether they would pay more for their favourite chocolate, and about whether they looked at where their cho…",
      "transcript": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-260312"
-    },
-    {
-     "id": "bbc6:urn:bbc:podcast:p0n4qt65",
-     "title": "Why are some animals black and white?",
-     "date": "2026-03-05",
-     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0n4qrq1.mp3",
-     "dur": 397,
-     "link": "https://www.bbc.co.uk/programmes/p0n4qt65",
-     "desc": "How many animals can you think of that are black and white? Zebras, penguins, orcas, snow leopards… there are loads! But have you ever wondered why these animals have developed such unique and striking appearances? Neil and Becca discuss this and teach you some new vocabulary. As always, find a free transcript, worksheet and quiz for this episode on our website: ✔️ https://www.bbc.co.uk/learningen…",
-     "transcript": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-260305"
     }
    ]
   },
   "shortwave": {
    "name": "NPR Short Wave",
    "items": [
+    {
+     "id": "shortwave:5c849d55-f139-4da3-9167-c1370a63c6b7",
+     "title": "Two surprising ways your sleep changes your health",
+     "date": "2026-12-11",
+     "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/8c5e6139-4723-4cbb-8a95-021dd1ce46df/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=8c5e6139-4723-4cbb-8a95-021dd1ce46df&feed=F0qJcgXZ&t=podcast&e=nx-s1-6069765&p=510351&d=496&size=7948792",
+     "dur": 496,
+     "link": "https://www.npr.org/2026/12/11/nx-s1-6069765/health-sleep-weight-loss",
+     "desc": "Most of us have heard that sleep is important. But it’s easy to let our sleep get derailed. Maybe we’re scrolling in bed, talking on the phone or dozing on the couch after dinner. Public health messaging about sleep has typically centered on how many hours a night you get. But new studies are increasingly shifting the focus toward sleep regularity. NPR health correspondent Will Stone shares more o…",
+     "transcript": "https://www.npr.org/transcripts/nx-s1-6069765",
+     "tx": "b90d32b8a11047ce"
+    },
     {
      "id": "shortwave:44d3dc90-aed4-4f72-98f4-261a9f4b1d64",
      "title": "The big problem with using AI in science",
@@ -814,16 +826,6 @@
      "link": "https://www.npr.org/2026/10/06/nx-s1-5954067/algorithm-screentime-socialmedia-wellness",
      "desc": "We’re all aware – and wary – of doomscrolling. Lots of screen time can be bad for us. But what if that’s not always the case? We spoke with the author of a study that found a positive relationship between screen time and brain development in young people. This episode, we sort through what to actually worry about when it comes to screen time – and what guidelines already exist that can empower you…",
      "transcript": "https://www.npr.org/transcripts/nx-s1-5954067"
-    },
-    {
-     "id": "shortwave:ad5dcbc2-dafe-4502-99fc-07ebf9d812b4",
-     "title": "The genetic secret helping bats survive a deadly epidemic",
-     "date": "2026-10-05",
-     "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/cbafe760-90f2-4241-b445-85b1e18f4311/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=cbafe760-90f2-4241-b445-85b1e18f4311&feed=F0qJcgXZ&t=podcast&e=nx-s1-5825878&p=510351&d=833&size=13330853",
-     "dur": 833,
-     "link": "https://www.npr.org/2026/10/05/nx-s1-5825878/bat-adaptation-mutation-genetic-halloween",
-     "desc": "We’re easing you into Halloween season with an episode about bats . There’s a silent serial killer decimating little brown bats as they hibernate. White nose syndrome has driven populations across the U.S. to almost the brink of extinction over the last decade. But recently, conservation biologist Giorgia Auteri and her team noticed several genetic mutations in the survivors. These mutations could…",
-     "transcript": "https://www.npr.org/transcripts/nx-s1-5825878"
     }
    ]
   },
@@ -1141,6 +1143,17 @@
   "ted": {
    "name": "TED Talks Daily",
    "items": [
+    {
+     "id": "ted:6b19ad42771376896dab2baf",
+     "title": "Clean energy got 99% cheaper. Why aren’t we using it more? | Tom Steyer, Amy Harder",
+     "date": "2026-12-10",
+     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b19ad42771376896dab2baf/media.mp3",
+     "dur": 948,
+     "link": "https://go.ted.com/steyerharder",
+     "desc": "Energy from solar, wind and batteries now undercuts fossil fuels on price across much of the world. So why is the US racing to build natural gas plants to power the AI boom? Investor and climate activist Tom Steyer sits down with energy journalist Amy Harder to talk about a fix to the grid that could keep data centers running without new gas. Steyer also shares why the best way to get people to ca…",
+     "transcript": "https://www.ted.com/talks/tom_steyer_amy_harder_clean_energy_got_99_cheaper_why_aren_t_we_using_it_more/transcript",
+     "tx": "cb0a73ccbe573368"
+    },
     {
      "id": "ted:6b16e7bd427ef08c9a51d6f4",
      "title": "How AI agents could change online shopping | Tom Gruber",
@@ -1551,22 +1564,21 @@
      "link": "https://go.ted.com/alexdavidrobert",
      "desc": "Alex Van Halen and David Lee Roth — two of the rock stars behind the legendary band Van Halen — sit down with visual artist Robert Vargas to reveal the two-step recipe for great art: do your homework, then break every rule. Along the way, they swap stories about heartbreak, good luck charms and why you should rehearse for what goes wrong. Hosted on Acast. See acast.com/privacy for more information…",
      "transcript": "https://www.ted.com/talks/alex_van_halen_david_lee_roth_robert_vargas_why_great_art_requires_risk/transcript"
-    },
-    {
-     "id": "ted:6ae8b9dc008b613dfe44544b",
-     "title": "5 ideas for better government in the US | Jeff Maurer",
-     "date": "2026-11-04",
-     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6ae8b9dc008b613dfe44544b/media.mp3",
-     "dur": 974,
-     "link": "https://go.ted.com/jeffmaurer",
-     "desc": "Should the US Constitution protect your DNA? Your voice? Your data? Entrepreneur Jeff Maurer spent his youth fighting fires alongside World War II veterans, and he thinks the spirit that united them can power America's next 250 years. He proposes five new amendments to the US Constitution — from protecting privacy to holding politicians accountable — and shares what it would take to get them passe…",
-     "transcript": "https://www.ted.com/talks/jeff_maurer_5_ideas_for_better_government_in_the_us/transcript"
     }
    ]
   },
   "inourtime": {
    "name": "BBC In Our Time",
    "items": [
+    {
+     "id": "inourtime:urn:bbc:podcast:m003417m",
+     "title": "Margaret Cavendish",
+     "date": "2026-12-10",
+     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0pmffqz.mp3",
+     "dur": 3082,
+     "link": "https://www.bbc.co.uk/programmes/m003417m",
+     "desc": "Margaret Cavendish was a prominent seventeenth century thinker and author, as well as the first woman to attend a meeting of the Royal Society. Cavendish was born into the aristocracy before the Civil War, and spent many of her early years in exile in Paris. Whilst there she married William Cavendish, Duke of Newcastle, and through him she mixed in the same circles as the likes of Thomas Hobbes an…"
+    },
     {
      "id": "inourtime:urn:bbc:podcast:p0plmh9b",
      "title": "Archive: Karma",
@@ -1827,21 +1839,23 @@
      "dur": 3209,
      "link": "https://www.bbc.co.uk/programmes/m002ybkj",
      "desc": "Misha Glenny and guests discuss a familiar feature of our beaches: seashells, from their astonishing shapes and patterns that teach us about Earth’s oceans, to the ways that humans have treasured shells throughout history. Seashells appear in the mythologies of countless cultures across the world - think of Botticelli’s Venus emerging from a giant scallop shell, Vishnu's sacred horn panchajanya, o…"
-    },
-    {
-     "id": "inourtime:urn:bbc:podcast:m002y1gt",
-     "title": "Vigée Le Brun",
-     "date": "2026-07-23",
-     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0ntls0h.mp3",
-     "dur": 3383,
-     "link": "https://www.bbc.co.uk/programmes/m002y1gt",
-     "desc": "Misha Glenny and guests discuss the French portrait painter Élisabeth Vigée Le Brun (1755 - 1842). From her teens she delighted her high society subjects in and around Paris, notably Marie Antoinette who she painted around 30 times, and she invariably found ways to show her sitters at their best. Some critics were affronted that she, a young woman, dared paint at all and, when they saw how good he…"
     }
    ]
   },
   "lifekit": {
    "name": "NPR Life Kit",
    "items": [
+    {
+     "id": "lifekit:ebea003d-4d8a-4fae-8cb3-b14cccab40a6",
+     "title": "How to cope if you’re struggling to find a job",
+     "date": "2026-12-11",
+     "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510338/npr.simplecastaudio.com/8ae5a040-e346-4b89-ba6b-625f91f1fbd4/episodes/be39d27e-c4c7-4874-9221-6eb9d2aeba74/audio/128/default.mp3?awCollectionId=8ae5a040-e346-4b89-ba6b-625f91f1fbd4&awEpisodeId=be39d27e-c4c7-4874-9221-6eb9d2aeba74&feed=XkY2SBZJ&t=podcast&e=nx-s1-6071742&p=510338&d=1224&size=19589373",
+     "dur": 1224,
+     "link": "https://www.npr.org/2026/12/11/nx-s1-6071742/how-to-cope-if-youre-struggling-to-find-a-job",
+     "desc": "Long-term unemployment can lead to more than just financial worries. It can weigh on relationships and affect your self-esteem and motivation. Financial therapist and licensed clinical social worker Dev Valdez shares advice to protect your mental health while you’re between jobs, especially if you’ve been out of work for an extended period. This episode was originally published on Dec. 15, 2025. F…",
+     "transcript": "https://www.npr.org/transcripts/nx-s1-6071742",
+     "tx": "1c0148750c091900"
+    },
     {
      "id": "lifekit:65b9c178-c9e4-4b6c-965b-30a548a221c1",
      "title": "Need to be more organized about…everything? Start here.",
@@ -2241,16 +2255,6 @@
      "link": "https://www.npr.org/2026/09/10/nx-s1-5963879/how-to-jumpstart-your-childs-financial-future",
      "desc": "If you're a new or soon-to-be parent, free time is at a premium. And sorting through different investment account options is confusing and time-consuming. On this episode, Life Kit reporter Andee Tagle walks you through different savings methods, from the new Trump accounts, to classic 529 plans, to custodial brokerage accounts, and will help you prioritize which method to use. Follow us on Instag…",
      "transcript": "https://www.npr.org/transcripts/nx-s1-5963879"
-    },
-    {
-     "id": "lifekit:af8f7a77-b237-4965-b8e9-3b07862498af",
-     "title": "Want more intimacy in your relationships? Conflict could help",
-     "date": "2026-09-08",
-     "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510338/npr.simplecastaudio.com/8ae5a040-e346-4b89-ba6b-625f91f1fbd4/episodes/d883dd42-ebca-4734-90ad-3aac1e9ecbda/audio/128/default.mp3?awCollectionId=8ae5a040-e346-4b89-ba6b-625f91f1fbd4&awEpisodeId=d883dd42-ebca-4734-90ad-3aac1e9ecbda&feed=XkY2SBZJ&t=podcast&e=nx-s1-5958495&p=510338&d=1276&size=20426127",
-     "dur": 1276,
-     "link": "https://www.npr.org/2026/09/08/nx-s1-5958495/want-more-intimacy-in-your-relationships-conflict-could-help",
-     "desc": "Conflict is not necessarily a bad thing. In fact, it’s necessary for close, authentic relationships, says Priya Parker, a conflict resolution facilitator and the author of a new book, The Art of Fighting . But sometimes it can be hard to know if it's worth getting in the weeds with someone. In this episode of Life Kit, Parker shares questions to ask yourself before you bring up an issue, how to ha…",
-     "transcript": "https://www.npr.org/transcripts/nx-s1-5958495"
     }
    ]
   },
@@ -2635,13 +2639,23 @@
    "name": "BBC The Archers",
    "items": [
     {
+     "id": "archers:urn:bbc:podcast:m00357g5",
+     "title": "The Archers · 10/12/2026",
+     "date": "2026-12-10",
+     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0pr7xgy.mp3",
+     "dur": 789,
+     "link": "https://www.bbc.co.uk/programmes/m00357g5",
+     "desc": "Erik offers his support, and The Bull is in need of some guinea pigs.",
+     "tx": "cda63d0040af6f13"
+    },
+    {
      "id": "archers:urn:bbc:podcast:m00358h6",
      "title": "The Archers · 09/12/2026",
      "date": "2026-12-09",
      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0pr2ft4.mp3",
      "dur": 771,
      "link": "https://www.bbc.co.uk/programmes/m00358h6",
-     "desc": "Alan feels he can’t do right for doing wrong, and Zainab has something to look forward to.",
+     "desc": "In the spinal unit, Chelsea is giving Vince a haircut and a shave. He says he feels more human now. Beth arrives to them both joking about the accident. Chelsea says how Vince saved her life. Beth and Chelsea chat away as Vince says they should bury the hatchet over a drink in The Bull. The girls say there’s no hatchet, but a drink together sounds nice. After physio, Vince says he’s got to let go …",
      "tx": "5b1fe5ee0c372710"
     },
     {
@@ -3000,15 +3014,6 @@
      "dur": 788,
      "link": "https://www.bbc.co.uk/programmes/m0033dmk",
      "desc": "There’s chaos in the kitchen at No. 1 The Green with baby things everywhere. Ed and Will discuss baby Storm’s name. Will says he’d be besotted even if the baby was called Donut. Akram proposes a family breakfast as Azra doesn’t have work until lunchtime, but Zainab says she wants to talk to them both. She has been thinking about her future, and she wants to help people for a career. Akram keeps in…"
-    },
-    {
-     "id": "archers:urn:bbc:podcast:m0033dv1",
-     "title": "The Archers · 25/10/2026",
-     "date": "2026-10-25",
-     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0pgt8nv.mp3",
-     "dur": 786,
-     "link": "https://www.bbc.co.uk/programmes/m0033dv1",
-     "desc": "Eddie and George are trying to rescue a turkey. George refers to the turkey as Stormzy as they slowly catch him. When George says he and Amber will be coming to the community orchard later, Eddie doubts anyone will turn up. The Maliks are heading down to the orchard after Akram takes down his broken greenhouse at the allotment. Zainab offers to help but Akram is feeling sentimental. Elizabeth knoc…"
     }
    ]
   },
