@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T10:28:53Z",
+ "updated": "2026-12-12T10:39:13Z",
  "sources": {
   "bbc6": {
    "name": "BBC 6 Minute English",
@@ -833,6 +833,17 @@
    "name": "NPR Planet Money",
    "items": [
     {
+     "id": "planetmoney:665ce454-5c59-4765-bec6-5ead5765610c",
+     "title": "Beach houses are falling into the ocean. And you’re paying for it",
+     "date": "2026-12-12",
+     "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/c6216096-981f-435e-b58a-2a2cb2596c3b/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=c6216096-981f-435e-b58a-2a2cb2596c3b&feed=hvWWWzRv&t=podcast&e=nx-s1-6076356&p=510289&d=1584&size=25347619",
+     "dur": 1584,
+     "link": "https://www.npr.org/2026/12/11/nx-s1-6076356/beach-houses-homes-collapse-sea-level-rise-fema-nfip",
+     "desc": "Over the past few years, beach houses on coastlines around the country have been falling into the sea, leaving behind floating debris fields and millions of dollars in clean up. So why are homeowners letting them simply be taken by the ocean? And why are they so often filled with stuff? On today’s show, NPR's Rebecca Hersher digs into the upside-down world of FEMA flood insurance to understand the…",
+     "transcript": "https://www.npr.org/transcripts/nx-s1-6076356",
+     "tx": "cd7c0e997b96da9b"
+    },
+    {
      "id": "planetmoney:c970b3bf-e1a9-4882-b9aa-ee689421c7ae",
      "title": "The most important number in the economy is acting weird right now",
      "date": "2026-12-09",
@@ -1127,22 +1138,23 @@
      "link": "https://www.npr.org/2026/09/02/nx-s1-5953112/palantir-software-data-surveillance",
      "desc": "To a lot of people, Palantir is a mystery — what does the company know, what data do they have, and (if they have it) what do they do with it all? We dig into that mystery and take you to a singles event to see if Big Data is good for Big Dating. That event, deep in the heart of Manhattan, is called: “Singles Dating Matching Using Palantir Data.” The evening promised: “Data analysis!” and “Pattern…",
      "transcript": "https://www.npr.org/transcripts/nx-s1-5953112"
-    },
-    {
-     "id": "planetmoney:532d6947-be95-4fff-981e-ff2bfdcc26f8",
-     "title": "Dolly Parton’s “9 to 5,” the true story behind the anthem (bonus)",
-     "date": "2026-08-30",
-     "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/15c8254d-eae7-4f9a-af7a-88c5b68b596e/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=15c8254d-eae7-4f9a-af7a-88c5b68b596e&feed=hvWWWzRv&t=podcast&e=nx-s1-5948176&p=510289&d=1374&size=21996860",
-     "dur": 1374,
-     "link": "https://www.npr.org/2026/08/30/nx-s1-5948176/dolly-partons-9-to-5-the-true-story-behind-the-anthem-bonus",
-     "desc": "The brilliance of \"9 to 5\" is that it is catchy even though it’s also kinda depressing. You will be dancing along. You're enjoying it. And, then when you really listen to the lyrics, you're like, Wait, this is messed up. This is real. This is a problem we need to fix. Like, why does it have to be this way? That is the spirit of the song, why it became an anthem, and the heart of the movie 9 to 5 .…",
-     "transcript": "https://www.npr.org/transcripts/nx-s1-5948176"
     }
    ]
   },
   "ted": {
    "name": "TED Talks Daily",
    "items": [
+    {
+     "id": "ted:6b19add2948562f8b2937323",
+     "title": "Want someone to change? Ask this question | Philip Jameson",
+     "date": "2026-12-11",
+     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b19add2948562f8b2937323/media.mp3",
+     "dur": 527,
+     "link": "https://go.ted.com/philipjameson",
+     "desc": "Why is it so hard to get someone to change? Leadership expert Philip Jameson has spent years watching people pitch smart ideas at work, only to be met with colleagues resistant to adjusting how things get done. He breaks down why people push back against change — and the one question that could help your next idea take flight. Hosted on Acast. See acast.com/privacy for more information.",
+     "transcript": "https://www.ted.com/talks/philip_jameson_want_someone_to_change_ask_this_question/transcript",
+     "tx": "472b61eb31bf244e"
+    },
     {
      "id": "ted:6b19ad42771376896dab2baf",
      "title": "Clean energy got 99% cheaper. Why aren’t we using it more? | Tom Steyer, Amy Harder",
@@ -1554,16 +1566,6 @@
      "link": "https://go.ted.com/felixhol",
      "desc": "Most people hate mosquitoes, but biotechnologist and TED Fellow Felix Hol thinks they're beautiful. He takes us inside his lab, where his team developed some unusual ways to study how these blood-sucking insects find us and feed so fast. He also explains why insecticides may send certain mosquitoes into overdrive — and how we can find smarter ways to curb the diseases they spread. (Following his s…",
      "transcript": "https://www.ted.com/talks/felix_hol_the_surprising_beauty_of_mosquitos/transcript"
-    },
-    {
-     "id": "ted:6aeb94a69f528791af8c1bc2",
-     "title": "Why great art requires risk | Alex Van Halen, David Lee Roth, Robert Vargas",
-     "date": "2026-11-05",
-     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6aeb94a69f528791af8c1bc2/media.mp3",
-     "dur": 1032,
-     "link": "https://go.ted.com/alexdavidrobert",
-     "desc": "Alex Van Halen and David Lee Roth — two of the rock stars behind the legendary band Van Halen — sit down with visual artist Robert Vargas to reveal the two-step recipe for great art: do your homework, then break every rule. Along the way, they swap stories about heartbreak, good luck charms and why you should rehearse for what goes wrong. Hosted on Acast. See acast.com/privacy for more information…",
-     "transcript": "https://www.ted.com/talks/alex_van_halen_david_lee_roth_robert_vargas_why_great_art_requires_risk/transcript"
     }
    ]
   },
@@ -2262,6 +2264,15 @@
    "name": "All Ears English",
    "items": [
     {
+     "id": "allears:0290f420-e2e6-11f1-80d9-77e7fbd3d62a",
+     "title": "AEE: Don't Have Common Interests? How to Save the Connection!",
+     "date": "2026-12-12",
+     "audio": "https://traffic.megaphone.fm/ALLE3692973871.mp3",
+     "dur": 1338,
+     "link": "https://www.allearsenglish.com/fluencyscore",
+     "desc": "Want to know your English level? Take our free English-level quiz here to find out what your current English level is.  Do you love All Ears English?  Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featur…"
+    },
+    {
      "id": "allears:e7360a58-e2e5-11f1-bea6-5f3183e24c04",
      "title": "AEE 2737: Making Friends in English Part 2: How to Move From Small Talk to Friendship",
      "date": "2026-12-10",
@@ -2623,15 +2634,6 @@
      "dur": 1010,
      "link": "https://www.allearsenglish.com/fluencyscore",
      "desc": "Want to know your English level? Take our free English-level quiz here to find out what your current English level is.  Do you love All Ears English?  Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featur…"
-    },
-    {
-     "id": "allears:0cd2282a-bbf7-11f1-8de3-33d4b3e96517",
-     "title": "AEE 2707: Worried, Nervous, or Anxious? What’s the Difference?",
-     "date": "2026-10-20",
-     "audio": "https://traffic.megaphone.fm/ALLE6731011294.mp3",
-     "dur": 1159,
-     "link": "https://www.allearsenglish.com/fluencyscore",
-     "desc": "Want to know your English level? Take our free English-level quiz here to find out what your current English level is.  Do you love All Ears English?  Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featur…"
     }
    ]
   },
@@ -2639,13 +2641,23 @@
    "name": "BBC The Archers",
    "items": [
     {
+     "id": "archers:urn:bbc:podcast:m00357gr",
+     "title": "The Archers · 11/12/2026",
+     "date": "2026-12-11",
+     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0prz2wr.mp3",
+     "dur": 780,
+     "link": "https://www.bbc.co.uk/programmes/m00357gr",
+     "desc": "Writer: Sarah Hehir Director: Pip Swallow Editor: Jeremy Howe Josh Archer … Sam Wilkinson Jolene Archer … Buffy Davis Kenton Archer … Richard Attlee Helen Archer … Louiza Patikas Neil Carter … Brian Hewlett Vince Casey … Tony Turner Alan Franks … John Telfer Usha Franks … Souad Faress Clarrie Grundy … Heather Bell Chelsea Horrobin … Madeleine Leslay Zainab Malik … Priyasasha Kumari Kirsty Miller ……",
+     "tx": "dd9b3e4dfc6c8ffb"
+    },
+    {
      "id": "archers:urn:bbc:podcast:m00357g5",
      "title": "The Archers · 10/12/2026",
      "date": "2026-12-10",
      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0pr7xgy.mp3",
      "dur": 789,
      "link": "https://www.bbc.co.uk/programmes/m00357g5",
-     "desc": "Erik offers his support, and The Bull is in need of some guinea pigs.",
+     "desc": "In the Bridge Farm shop, Mags thanks Helen for joining in the gravy tasting. Helen asks if Mags has considered selling the gravy. Erik arrives and praises the gravy woman; Mags offers to sort Kirsty a takeaway pot for her cravings. Helen apologies to Erik for the less than positive image of childbirth. In The Bull, Jolene worries over Fallon who’s had a fight with Harrison. Mags asks how Fallon is…",
      "tx": "cda63d0040af6f13"
     },
     {
@@ -3005,15 +3017,6 @@
      "dur": 788,
      "link": "https://www.bbc.co.uk/programmes/m0033dn0",
      "desc": "Ed calls Storm a “little bruiser” whilst George recounts some of Will’s storm puns. Keira pulls a face at having to go to catch-up classes during half term. Storm then needs changing, getting them off the topic of school. As Ed double checks Keira has everything, she becomes teary and begs not to go. Keira says she’s getting flashbacks and can’t be around people. She pleads for one more day at hom…"
-    },
-    {
-     "id": "archers:urn:bbc:podcast:m0033dmk",
-     "title": "The Archers · 26/10/2026",
-     "date": "2026-10-26",
-     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0pgt8t5.mp3",
-     "dur": 788,
-     "link": "https://www.bbc.co.uk/programmes/m0033dmk",
-     "desc": "There’s chaos in the kitchen at No. 1 The Green with baby things everywhere. Ed and Will discuss baby Storm’s name. Will says he’d be besotted even if the baby was called Donut. Akram proposes a family breakfast as Azra doesn’t have work until lunchtime, but Zainab says she wants to talk to them both. She has been thinking about her future, and she wants to help people for a career. Akram keeps in…"
     }
    ]
   },
