@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T08:47:39Z",
+ "updated": "2026-12-14T09:02:22Z",
  "sources": {
   "bbc6": {
    "name": "BBC 6 Minute English",
@@ -415,6 +415,17 @@
    "name": "NPR Short Wave",
    "items": [
     {
+     "id": "shortwave:590a8ef0-1319-4273-a51c-35955bc5699f",
+     "title": "What's wrong with the carbon cycle?",
+     "date": "2026-12-14",
+     "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/0a4dcc0b-70c2-4d58-886e-eddd658a79e4/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=0a4dcc0b-70c2-4d58-886e-eddd658a79e4&feed=F0qJcgXZ&t=podcast&e=nx-s1-6050979&p=510351&d=800&size=12805059",
+     "dur": 800,
+     "link": "https://www.npr.org/2026/12/14/nx-s1-6050979/carbon-earth-climate-change-fossil-fuel",
+     "desc": "Carbon is all around us – in the ground below us, the trees above us, and the air we breathe. But where does it go? In this episode, taped during Short Wave’s live event with Carnegie Science, biogeochemist Emily Zakem introduces us to the carbon cycle and its delicate balance on Earth. Plus, how we humans have been disrupting it, and what we could do to fix that. If you liked this episode, check …",
+     "transcript": "https://www.npr.org/transcripts/nx-s1-6050979",
+     "tx": "2b1039f33c1f66f1"
+    },
+    {
      "id": "shortwave:5c849d55-f139-4da3-9167-c1370a63c6b7",
      "title": "Two surprising ways your sleep changes your health",
      "date": "2026-12-11",
@@ -816,16 +827,6 @@
      "link": "https://www.npr.org/2026/10/07/nx-s1-5991797/christa-pike-execution-injection-alive-dead",
      "desc": "You might have seen the news that Christa Pike, a convicted murderer in Tennessee, did not die from the injections given to her as part of her death penalty sentence last week. After her failed execution, she was hospitalized, where she continues to receive critical medical care, according to her attorneys. Her survival is singular, but her mishandled execution is not. A review of executions carri…",
      "transcript": "https://www.npr.org/transcripts/nx-s1-5991797"
-    },
-    {
-     "id": "shortwave:92d02b9b-6031-408c-9b04-2bd4205eee79",
-     "title": "Science-backed guidance for healthy screen time",
-     "date": "2026-10-06",
-     "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/71f5f934-6833-415a-a4c0-65656d4ca5fb/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=71f5f934-6833-415a-a4c0-65656d4ca5fb&feed=F0qJcgXZ&t=podcast&e=nx-s1-5954067&p=510351&d=771&size=12339078",
-     "dur": 771,
-     "link": "https://www.npr.org/2026/10/06/nx-s1-5954067/algorithm-screentime-socialmedia-wellness",
-     "desc": "We’re all aware – and wary – of doomscrolling. Lots of screen time can be bad for us. But what if that’s not always the case? We spoke with the author of a study that found a positive relationship between screen time and brain development in young people. This episode, we sort through what to actually worry about when it comes to screen time – and what guidelines already exist that can empower you…",
-     "transcript": "https://www.npr.org/transcripts/nx-s1-5954067"
     }
    ]
   },
@@ -1849,6 +1850,17 @@
    "name": "NPR Life Kit",
    "items": [
     {
+     "id": "lifekit:c965574a-8ebb-4f8b-80a5-9468c04cd622",
+     "title": "How women can get a better deal at home and at work",
+     "date": "2026-12-14",
+     "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510338/npr.simplecastaudio.com/8ae5a040-e346-4b89-ba6b-625f91f1fbd4/episodes/b0966624-bf00-41bb-94d5-e4577c41504b/audio/128/default.mp3?awCollectionId=8ae5a040-e346-4b89-ba6b-625f91f1fbd4&awEpisodeId=b0966624-bf00-41bb-94d5-e4577c41504b&feed=XkY2SBZJ&t=podcast&e=nx-s1-6075931&p=510338&d=1115&size=17848156",
+     "dur": 1115,
+     "link": "https://www.npr.org/2026/12/14/nx-s1-6075931/how-women-can-get-a-better-deal-at-home-and-at-work",
+     "desc": "Trying to build your career and your family at the same time can feel impossible. In this episode of Life Kit, economist Corinne Low shares tips from her book, Having It All: What Data Tells Us About Women’s Lives and Getting the Most Out of Yours, to help women make data-driven decisions about their work and family lives. Follow us on Instagram: @nprlifekit Sign up for our newsletter here. Have a…",
+     "transcript": "https://www.npr.org/transcripts/nx-s1-6075931",
+     "tx": "5202b648b93a775d"
+    },
+    {
      "id": "lifekit:ebea003d-4d8a-4fae-8cb3-b14cccab40a6",
      "title": "How to cope if you’re struggling to find a job",
      "date": "2026-12-11",
@@ -2248,22 +2260,21 @@
      "link": "https://www.npr.org/2026/09/14/nx-s1-5965755/quitting-is-sometimes-the-right-decision-heres-how-to-know-when-to-walk-away",
      "desc": "Quitting is often associated with failure. But choosing to walk away from a goal can help you save time, identify what you truly want and create space for other pursuits. This episode, how to evaluate your goal, figure out its cost and know when it's time to throw in the towel. This episode was originally published on Aug. 18, 2025. Show notes: Read a comic version of this episode here . Follow us…",
      "transcript": "https://www.npr.org/transcripts/nx-s1-5965755"
-    },
-    {
-     "id": "lifekit:2217eceb-e4ef-47b0-80e2-bea9e6d402a9",
-     "title": "How to jumpstart your child's financial future",
-     "date": "2026-09-10",
-     "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510338/npr.simplecastaudio.com/8ae5a040-e346-4b89-ba6b-625f91f1fbd4/episodes/670629b2-d466-4435-9dee-661a0ff7b8a8/audio/128/default.mp3?awCollectionId=8ae5a040-e346-4b89-ba6b-625f91f1fbd4&awEpisodeId=670629b2-d466-4435-9dee-661a0ff7b8a8&feed=XkY2SBZJ&t=podcast&e=nx-s1-5963879&p=510338&d=1135&size=18176297",
-     "dur": 1135,
-     "link": "https://www.npr.org/2026/09/10/nx-s1-5963879/how-to-jumpstart-your-childs-financial-future",
-     "desc": "If you're a new or soon-to-be parent, free time is at a premium. And sorting through different investment account options is confusing and time-consuming. On this episode, Life Kit reporter Andee Tagle walks you through different savings methods, from the new Trump accounts, to classic 529 plans, to custodial brokerage accounts, and will help you prioritize which method to use. Follow us on Instag…",
-     "transcript": "https://www.npr.org/transcripts/nx-s1-5963879"
     }
    ]
   },
   "allears": {
    "name": "All Ears English",
    "items": [
+    {
+     "id": "allears:8ec4c346-e957-11f1-afee-93ebcc0e0930",
+     "title": "AEE 2738: Should You Say Speak or Speak Out?",
+     "date": "2026-12-14",
+     "audio": "https://traffic.megaphone.fm/ALLE1605240275.mp3",
+     "dur": 1418,
+     "link": "https://www.allearsenglish.com/fluencyscore",
+     "desc": "Want to know your English level? Take our free English-level quiz here to find out what your current English level is.  Do you love All Ears English?  Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featur…"
+    },
     {
      "id": "allears:0290f420-e2e6-11f1-80d9-77e7fbd3d62a",
      "title": "AEE: Don't Have Common Interests? How to Save the Connection!",
@@ -2626,15 +2637,6 @@
      "dur": 1111,
      "link": "https://www.allearsenglish.com/fluencyscore",
      "desc": "Want to know your English level? Take our free English-level quiz here to find out what your current English level is.  Do you love All Ears English?  Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featur…"
-    },
-    {
-     "id": "allears:2a44fdba-bbf7-11f1-a0af-db152e3a3e8b",
-     "title": "AEE 2708: Honestly, You’ll Be Happy About These Pronunciation Tips",
-     "date": "2026-10-21",
-     "audio": "https://traffic.megaphone.fm/ALLE2088457638.mp3",
-     "dur": 1010,
-     "link": "https://www.allearsenglish.com/fluencyscore",
-     "desc": "Want to know your English level? Take our free English-level quiz here to find out what your current English level is.  Do you love All Ears English?  Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featur…"
     }
    ]
   },
@@ -2642,13 +2644,23 @@
    "name": "BBC The Archers",
    "items": [
     {
+     "id": "archers:urn:bbc:podcast:m0035j78",
+     "title": "The Archers · 13/12/2026",
+     "date": "2026-12-13",
+     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0psj9ct.mp3",
+     "dur": 812,
+     "link": "https://www.bbc.co.uk/programmes/m0035j78",
+     "desc": "Elizabeth pleads her case, and Henry’s birthday ideas cause a stir.",
+     "tx": "81720fa1c641e581"
+    },
+    {
      "id": "archers:urn:bbc:podcast:m00357gr",
      "title": "The Archers · 11/12/2026",
      "date": "2026-12-11",
      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0prz2wr.mp3",
      "dur": 780,
      "link": "https://www.bbc.co.uk/programmes/m00357gr",
-     "desc": "Writer: Sarah Hehir Director: Pip Swallow Editor: Jeremy Howe Josh Archer … Sam Wilkinson Jolene Archer … Buffy Davis Kenton Archer … Richard Attlee Helen Archer … Louiza Patikas Neil Carter … Brian Hewlett Vince Casey … Tony Turner Alan Franks … John Telfer Usha Franks … Souad Faress Clarrie Grundy … Heather Bell Chelsea Horrobin … Madeleine Leslay Zainab Malik … Priyasasha Kumari Kirsty Miller ……",
+     "desc": "Vince is nervous as he waits to be put in his wheelchair. Beth says it's just small steps. He’s excited to go outside for some fresh air later. As they drive to the spinal centre, Kenton says they can’t live expecting tragedy around every corner when Elizabeth beats herself up. Beth and Vince meet them outside the gym. Kenton praises Vince’s progress. Annie, Vince’s physiotherapist, greets them an…",
      "tx": "dd9b3e4dfc6c8ffb"
     },
     {
@@ -3009,15 +3021,6 @@
      "dur": 789,
      "link": "https://www.bbc.co.uk/programmes/m0033g2k",
      "desc": "Zainab thinks her dad is avoiding her. Azra says he’s just on a plumbing job in Penny Hassett. Zainab says she can protect herself and that she’s already dealt with racism, recently from Lawrence at the golf club. Azra says she might have to arrest people she’s sympathetic to, but Zainab says she’s hardly the first Muslim woman to join the police. Azra says she would be the first in the family, to…"
-    },
-    {
-     "id": "archers:urn:bbc:podcast:m0033dn0",
-     "title": "The Archers · 27/10/2026",
-     "date": "2026-10-27",
-     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0pgt8wh.mp3",
-     "dur": 788,
-     "link": "https://www.bbc.co.uk/programmes/m0033dn0",
-     "desc": "Ed calls Storm a “little bruiser” whilst George recounts some of Will’s storm puns. Keira pulls a face at having to go to catch-up classes during half term. Storm then needs changing, getting them off the topic of school. As Ed double checks Keira has everything, she becomes teary and begs not to go. Keira says she’s getting flashbacks and can’t be around people. She pleads for one more day at hom…"
     }
    ]
   },
