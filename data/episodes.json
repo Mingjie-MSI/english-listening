@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T09:02:22Z",
+ "updated": "2026-12-15T15:00:37Z",
  "sources": {
   "bbc6": {
    "name": "BBC 6 Minute English",
@@ -415,6 +415,17 @@
    "name": "NPR Short Wave",
    "items": [
     {
+     "id": "shortwave:c8feda8a-f233-40c8-a580-eb565f473e9e",
+     "title": "They tried psychedelics. The complications lingered",
+     "date": "2026-12-15",
+     "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/92276ac1-996a-4911-bf60-12e4af53cfeb/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=92276ac1-996a-4911-bf60-12e4af53cfeb&feed=F0qJcgXZ&t=podcast&e=nx-s1-6078605&p=510351&d=609&size=9749777",
+     "dur": 609,
+     "link": "https://www.npr.org/2026/12/15/nx-s1-6078605/health-medicine-depression-psychedelics-bloating",
+     "desc": "Some people are looking outside traditional medicine for treatment options. Psychedelics, for example, have been touted for their potential to help people with depression or PTSD. But as NPR's Will Stone reports, some experts worry there's not enough attention to how people fare in the aftermath of that treatment. Then, we take a journey to the gut to hear about the science behind bloating – and w…",
+     "transcript": "https://www.npr.org/transcripts/nx-s1-6078605",
+     "tx": "076162db3246edc5"
+    },
+    {
      "id": "shortwave:590a8ef0-1319-4273-a51c-35955bc5699f",
      "title": "What's wrong with the carbon cycle?",
      "date": "2026-12-14",
@@ -817,16 +828,6 @@
      "link": "https://www.npr.org/2026/10/09/nx-s1-5978061/rejection-sensitive-dysphoria-adhd",
      "desc": "ADHD diagnoses are on the rise in the United States, but what if professionals are missing a key part of the disorder? In the 1970s, some clinicians recognized a lot of their ADHD patients had trouble with emotional regulation. But because it was easier to measure behavior rather than emotions, the criteria eventually fell off the radar. Today in the U.S., emotional dysregulation is not a part of …",
      "transcript": "https://www.npr.org/transcripts/nx-s1-5978061"
-    },
-    {
-     "id": "shortwave:926ca7a2-c6b6-47c4-9a3e-579656508af3",
-     "title": "What's missing from the lethal injection conversation",
-     "date": "2026-10-07",
-     "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/e9fc1098-721b-4467-94ac-a5db479e0598/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=e9fc1098-721b-4467-94ac-a5db479e0598&feed=F0qJcgXZ&t=podcast&e=nx-s1-5991797&p=510351&d=878&size=14058102",
-     "dur": 878,
-     "link": "https://www.npr.org/2026/10/07/nx-s1-5991797/christa-pike-execution-injection-alive-dead",
-     "desc": "You might have seen the news that Christa Pike, a convicted murderer in Tennessee, did not die from the injections given to her as part of her death penalty sentence last week. After her failed execution, she was hospitalized, where she continues to receive critical medical care, according to her attorneys. Her survival is singular, but her mishandled execution is not. A review of executions carri…",
-     "transcript": "https://www.npr.org/transcripts/nx-s1-5991797"
     }
    ]
   },
@@ -1145,6 +1146,17 @@
   "ted": {
    "name": "TED Talks Daily",
    "items": [
+    {
+     "id": "ted:6b1c2318cfc38d60f4abd0ee",
+     "title": "What we can learn from parents with disabilities | Marjorie Aunos",
+     "date": "2026-12-14",
+     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1c2318cfc38d60f4abd0ee/media.mp3",
+     "dur": 1064,
+     "link": "https://go.ted.com/marjorieaunos",
+     "desc": "Many parents turn to best-selling books and popular blogs for advice on raising kids, but every expert seems to say something different. Disability researcher Marjorie Aunos believes that’s because they’re offering the right answers to the wrong questions. After years studying parents with disabilities (and then becoming one herself), she shares an approach to finding creative solutions that every…",
+     "transcript": "https://www.ted.com/talks/marjorie_aunos_what_we_can_learn_from_parents_with_disabilities/transcript",
+     "tx": "147e06883e53b23a"
+    },
     {
      "id": "ted:6b187ed833a25be5382e3484",
      "title": "Sunday Pick: How to host a great dinner party (w/ Phoebe Lapine) | from How to Be a Better Human",
@@ -1557,23 +1569,21 @@
      "link": "https://go.ted.com/heatherberlin",
      "desc": "When life gets uncertain, do you grip a little tighter? Neuroscientist Heather Berlin explores a surprising paradox: the harder you try to control everything, the more likely you are to get in your own way. Drawing on brain research and her own struggles with uncertainty, she shares practical ways to let go and make room for creativity, calm and flow. Hosted on Acast. See acast.com/privacy for mor…",
      "transcript": "https://www.ted.com/talks/heather_berlin_how_to_rewire_your_brain_and_find_your_flow/transcript"
-    },
-    {
-     "id": "ted:6aee46b760a59de70fef4385",
-     "title": "Sunday Pick: The science on improving your brain health with Dr. Ayesha and Dean Sherzai",
-     "date": "2026-11-08",
-     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6aee46b760a59de70fef4385/media.mp3",
-     "dur": 2052,
-     "link": "https://audiocollective.ted.com/",
-     "desc": "When does normal aging end and something more concerning begins? In this episode Shoshana invites neurologist Drs. Ayesha and Dean Sherzai to discuss their studies on Alzheimer’s and Dementia. They debunk myths around Alzheimer, discuss what a brain-healthy way of eating looks like, and share why good sleep hygiene is more crucial for brain health than you think Learn more about TED Health at http…",
-     "skip": true,
-     "transcript": null
     }
    ]
   },
   "inourtime": {
    "name": "BBC In Our Time",
    "items": [
+    {
+     "id": "inourtime:urn:bbc:podcast:p0pmwqt8",
+     "title": "Archive: The Restoration",
+     "date": "2026-12-14",
+     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0pmws14.mp3",
+     "dur": 1795,
+     "link": "https://www.bbc.co.uk/programmes/p0pmwqt8",
+     "desc": "On 29th May 1660, on his thirtieth birthday, Charles II rode into London on horseback and was restored to the thrones of England and Wales, of Scotland and of Ireland. In this archive episode, first released in February 2001, Melvyn Bragg and guests discuss the Restoration, a ‘golden age’ which descended on a people that had been ravaged by civil war, religious division, Cromwellian tyranny and pu…"
+    },
     {
      "id": "inourtime:urn:bbc:podcast:m003417m",
      "title": "Margaret Cavendish",
@@ -1834,15 +1844,6 @@
      "dur": 3131,
      "link": "https://www.bbc.co.uk/programmes/p0nwwkjc",
      "desc": "Widely regarded as the first professional woman writer in English literature, Aphra Behn (1640-1689) is best known for her plays and her novel Oroonoko, she's been an inspiration to countless writers across the ages. This archive episode, first released in October 2017, was selected as part of a ten-episode series by Misha Glenny. In the episode, Melvyn Bragg and guests discuss the life and times …"
-    },
-    {
-     "id": "inourtime:urn:bbc:podcast:m002ybkj",
-     "title": "Seashells",
-     "date": "2026-07-30",
-     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0nw62hn.mp3",
-     "dur": 3209,
-     "link": "https://www.bbc.co.uk/programmes/m002ybkj",
-     "desc": "Misha Glenny and guests discuss a familiar feature of our beaches: seashells, from their astonishing shapes and patterns that teach us about Earth’s oceans, to the ways that humans have treasured shells throughout history. Seashells appear in the mythologies of countless cultures across the world - think of Botticelli’s Venus emerging from a giant scallop shell, Vishnu's sacred horn panchajanya, o…"
     }
    ]
   },
@@ -2267,6 +2268,15 @@
    "name": "All Ears English",
    "items": [
     {
+     "id": "allears:ab860f62-e957-11f1-a865-b74ce6f71ca8",
+     "title": "AEE 2739: Is Being an Influencer a Real Job?",
+     "date": "2026-12-15",
+     "audio": "https://traffic.megaphone.fm/ALLE4556252393.mp3",
+     "dur": 1375,
+     "link": "https://www.allearsenglish.com/fluencyscore",
+     "desc": "Want to know your English level? Take our free English-level quiz here to find out what your current English level is.  Do you love All Ears English?  Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featur…"
+    },
+    {
      "id": "allears:8ec4c346-e957-11f1-afee-93ebcc0e0930",
      "title": "AEE 2738: Should You Say Speak or Speak Out?",
      "date": "2026-12-14",
@@ -2628,15 +2638,6 @@
      "dur": 1187,
      "link": "https://www.allearsenglish.com/fluencyscore",
      "desc": "Want to know your English level? Take our free English-level quiz here to find out what your current English level is.  Do you love All Ears English?  Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featur…"
-    },
-    {
-     "id": "allears:48dbee0a-bbf7-11f1-a38b-ff41c7f1bc6c",
-     "title": "AEE 2709: When Ugly Doesn’t Mean What You Think it Means",
-     "date": "2026-10-22",
-     "audio": "https://traffic.megaphone.fm/ALLE1487441236.mp3",
-     "dur": 1111,
-     "link": "https://www.allearsenglish.com/fluencyscore",
-     "desc": "Want to know your English level? Take our free English-level quiz here to find out what your current English level is.  Do you love All Ears English?  Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featur…"
     }
    ]
   },
@@ -2644,13 +2645,23 @@
    "name": "BBC The Archers",
    "items": [
     {
+     "id": "archers:urn:bbc:podcast:m0035gwt",
+     "title": "The Archers · 14/12/2026",
+     "date": "2026-12-14",
+     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0psj9mk.mp3",
+     "dur": 776,
+     "link": "https://www.bbc.co.uk/programmes/m0035gwt",
+     "desc": "Kate barges into Willow Farm looking for her speaker for her yoga classes. She ignores the whispering Kirsty and asks if she wants anymore lights on as it’s very dark. Kirsty says Kate can turn on the main light, enjoying Kate’s ignorance. Kate turns on the light to look for the speaker, only to see a newborn baby in Kirsty’s arms. She did it, she had her baby. Kate asks questions whilst holding t…",
+     "tx": "92f068dbb88ea53f"
+    },
+    {
      "id": "archers:urn:bbc:podcast:m0035j78",
      "title": "The Archers · 13/12/2026",
      "date": "2026-12-13",
      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0psj9ct.mp3",
      "dur": 812,
      "link": "https://www.bbc.co.uk/programmes/m0035j78",
-     "desc": "Elizabeth pleads her case, and Henry’s birthday ideas cause a stir.",
+     "desc": "Tom and Natasha bring a Christmas tree to No.8 The Green to an excited Helen. Henry is revising for exams so Helen will be decorating it alone. Helen offers them a hot drink and mince pies. Natasha admires how the tree looks by the window, and is shocked by the amount of decorations Helen has in boxes. As Henry’s 16th birthday is coming up, Tom suggests they throw him a party in the barn with a DJ…",
      "tx": "81720fa1c641e581"
     },
     {
@@ -3012,15 +3023,6 @@
      "dur": 780,
      "link": "https://www.bbc.co.uk/programmes/m0033f33",
      "desc": "George arrives at Little Grange to check if Keira has gone to school. He offers to give her a lift, but Keira says the bus is fine. George says it is if she was actually going to school. Keira says all that time in A&E tired her out, and George points out they couldn’t find anything actually wrong with her. George makes her a cup of tea and forces her to talk. She says he’s being horrible. He argu…"
-    },
-    {
-     "id": "archers:urn:bbc:podcast:m0033g2k",
-     "title": "The Archers · 28/10/2026",
-     "date": "2026-10-28",
-     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0pgt8zn.mp3",
-     "dur": 789,
-     "link": "https://www.bbc.co.uk/programmes/m0033g2k",
-     "desc": "Zainab thinks her dad is avoiding her. Azra says he’s just on a plumbing job in Penny Hassett. Zainab says she can protect herself and that she’s already dealt with racism, recently from Lawrence at the golf club. Azra says she might have to arrest people she’s sympathetic to, but Zainab says she’s hardly the first Muslim woman to join the police. Azra says she would be the first in the family, to…"
     }
    ]
   },
