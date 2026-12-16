@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T15:00:37Z",
+ "updated": "2026-12-16T09:15:36Z",
  "sources": {
   "bbc6": {
    "name": "BBC 6 Minute English",
@@ -415,6 +415,17 @@
    "name": "NPR Short Wave",
    "items": [
     {
+     "id": "shortwave:86dc15b8-2b84-4fa3-94d9-a49486d7d4f5",
+     "title": "2027 science to watch, plus 2026's biggest stories",
+     "date": "2026-12-16",
+     "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/2e6a43a3-007e-4608-a13d-5253582e5a4f/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=2e6a43a3-007e-4608-a13d-5253582e5a4f&feed=F0qJcgXZ&t=podcast&e=nx-s1-6069919&p=510351&d=887&size=14193520",
+     "dur": 887,
+     "link": "https://www.npr.org/2026/12/16/nx-s1-6069919/science-stories-2026-ai-el-nino-outbreak",
+     "desc": "What are NPR’s science reporters keeping an eye on for 2027? Host Regina G. Barber chats with a few of them about what’s on the horizon. Plus, they look back at the biggest stories of 2026: from AI and super El Niño to hantavirus and cyclosporiasis. And they’ll share some science you may have missed this year. For more, check out Pien Huang , Nate Rott and Geoff Brumfiel ’s stories. Interested in …",
+     "transcript": "https://www.npr.org/transcripts/nx-s1-6069919",
+     "tx": "ac36a95571ea65c2"
+    },
+    {
      "id": "shortwave:c8feda8a-f233-40c8-a580-eb565f473e9e",
      "title": "They tried psychedelics. The complications lingered",
      "date": "2026-12-15",
@@ -818,22 +829,23 @@
      "link": "https://www.npr.org/2026/10/13/nx-s1-5999956/the-sound-of-fear-why-so-many-animals-scream",
      "desc": "It's Halloween season — and what better way to celebrate October 13th than to explore the haunting sound of fear? That's exactly what we do in this episode, where host Regina G. Barber and NPR science correspondent Nate Rott dive into the science behind the sound of fear. Along the way, they find out what marmot shrieks, baby cries and horror movie soundtracks have in common — and what all of this…",
      "transcript": "https://www.npr.org/transcripts/nx-s1-5999956"
-    },
-    {
-     "id": "shortwave:7301e268-8d8e-4329-993d-a1da3108d8b9",
-     "title": "One of the toughest parts of ADHD is left out of the diagnosis",
-     "date": "2026-10-09",
-     "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/60ac9a5d-7083-4c69-b86b-fb316b73c8d6/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=60ac9a5d-7083-4c69-b86b-fb316b73c8d6&feed=F0qJcgXZ&t=podcast&e=nx-s1-5978061&p=510351&d=729&size=11665745",
-     "dur": 729,
-     "link": "https://www.npr.org/2026/10/09/nx-s1-5978061/rejection-sensitive-dysphoria-adhd",
-     "desc": "ADHD diagnoses are on the rise in the United States, but what if professionals are missing a key part of the disorder? In the 1970s, some clinicians recognized a lot of their ADHD patients had trouble with emotional regulation. But because it was easier to measure behavior rather than emotions, the criteria eventually fell off the radar. Today in the U.S., emotional dysregulation is not a part of …",
-     "transcript": "https://www.npr.org/transcripts/nx-s1-5978061"
     }
    ]
   },
   "planetmoney": {
    "name": "NPR Planet Money",
    "items": [
+    {
+     "id": "planetmoney:a167f2e9-a775-4190-b2c6-06fc39884eca",
+     "title": "The rise of gift guides and the shop slop industrial complex",
+     "date": "2026-12-16",
+     "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/fefe5975-f78a-4bec-9973-d1a5a6e265f3/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=fefe5975-f78a-4bec-9973-d1a5a6e265f3&feed=hvWWWzRv&t=podcast&e=nx-s1-6080388&p=510289&d=1822&size=29165676",
+     "dur": 1822,
+     "link": "https://www.npr.org/2026/12/16/nx-s1-6080388/gift-guides-holiday-shopping-affiliate-links-slop",
+     "desc": "‘Tis the season … of gift guides! Why are so many publications now spamming us with articles like “The 26 Best Gifts For Your Guinea Pig” or “18 Things For Your Uncle’s Brother’s Cousin’s Father?” The answer lies in the fine print. Many gift guides will tell you that they may earn a commission if you buy one of their recommended products. In fact, publications can often get a 20% to 30% cut of you…",
+     "transcript": "https://www.npr.org/transcripts/nx-s1-6080388",
+     "tx": "443753768cb10b2e"
+    },
     {
      "id": "planetmoney:665ce454-5c59-4765-bec6-5ead5765610c",
      "title": "Beach houses are falling into the ocean. And you’re paying for it",
@@ -1130,22 +1142,22 @@
      "link": "https://www.npr.org/2026/09/04/nx-s1-5958648/us-venezuela-oil-deal-reserves-trump",
      "desc": "One week ago, President Trump announced a deal that would give the “U.S. control of more than 65 BILLION BARRELS of proven Oil Reserves in Venezuela, at no cost to the American Taxpayer.” The exact nature of this deal has been … obscure, to say the least. But today, we wanted to know, from someone who’s been through this before, what does this mean for Venezuela? José Ángel Pereira Ruimwyk is both…",
      "transcript": "https://www.npr.org/transcripts/nx-s1-5958648"
-    },
-    {
-     "id": "planetmoney:43627a93-796f-4805-89ae-76c7bed4997d",
-     "title": "Love in the time of Palantir",
-     "date": "2026-09-02",
-     "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/b8cf0fa3-7712-414c-aa58-0aa77d1ee465/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=b8cf0fa3-7712-414c-aa58-0aa77d1ee465&feed=hvWWWzRv&t=podcast&e=nx-s1-5953112&p=510289&d=1547&size=24758318",
-     "dur": 1547,
-     "link": "https://www.npr.org/2026/09/02/nx-s1-5953112/palantir-software-data-surveillance",
-     "desc": "To a lot of people, Palantir is a mystery — what does the company know, what data do they have, and (if they have it) what do they do with it all? We dig into that mystery and take you to a singles event to see if Big Data is good for Big Dating. That event, deep in the heart of Manhattan, is called: “Singles Dating Matching Using Palantir Data.” The evening promised: “Data analysis!” and “Pattern…",
-     "transcript": "https://www.npr.org/transcripts/nx-s1-5953112"
     }
    ]
   },
   "ted": {
    "name": "TED Talks Daily",
    "items": [
+    {
+     "id": "ted:6b1c2595cfc38d60f4abd0ef",
+     "title": "The 4-billion-year history of sound on Earth | David George Haskell and Matthew Mikkelsen",
+     "date": "2026-12-15",
+     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1c2595cfc38d60f4abd0ef/media.mp3",
+     "dur": 2905,
+     "link": "https://go.ted.com/davidandmatt",
+     "desc": "What did Earth sound like before life emerged? Biologist David George Haskell and field recordist Matthew Mikkelsen tell the four-billion-year story of sound on our planet, from the wilds of the Amazon rainforest to the depths of the Pacific Ocean. Tune in to see what we can learn about our world — and ourselves — when we stop to listen. Hosted on Acast. See acast.com/privacy for more information.",
+     "transcript": "https://www.ted.com/talks/david_george_haskell_matthew_mikkelsen_the_4_billion_year_history_of_sound_on_earth/transcript"
+    },
     {
      "id": "ted:6b1c2318cfc38d60f4abd0ee",
      "title": "What we can learn from parents with disabilities | Marjorie Aunos",
@@ -1559,16 +1571,6 @@
      "link": "https://go.ted.com/lottitajouri",
      "desc": "What’s dirtier: your phone or your hands? Molecular biologist Lotti Tajouri says there’s a gaping hole in our hygiene routine. We scrub our hands clean, then reach right for the phone — a warm, humid and mobile home for bacteria and viruses. He explores the unnervingly vibrant microbial world living on your phone and shows how you can keep this “third hand” clean. Hosted on Acast. See acast.com/pr…",
      "transcript": "https://www.ted.com/talks/lotti_tajouri_your_phone_is_disgusting_here_s_how_to_clean_it/transcript"
-    },
-    {
-     "id": "ted:6af1eb82e0d89bd85412a56b",
-     "title": "How to rewire your brain — and find your flow | Heather Berlin",
-     "date": "2026-11-09",
-     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6af1eb82e0d89bd85412a56b/media.mp3",
-     "dur": 1000,
-     "link": "https://go.ted.com/heatherberlin",
-     "desc": "When life gets uncertain, do you grip a little tighter? Neuroscientist Heather Berlin explores a surprising paradox: the harder you try to control everything, the more likely you are to get in your own way. Drawing on brain research and her own struggles with uncertainty, she shares practical ways to let go and make room for creativity, calm and flow. Hosted on Acast. See acast.com/privacy for mor…",
-     "transcript": "https://www.ted.com/talks/heather_berlin_how_to_rewire_your_brain_and_find_your_flow/transcript"
     }
    ]
   },
@@ -1850,6 +1852,17 @@
   "lifekit": {
    "name": "NPR Life Kit",
    "items": [
+    {
+     "id": "lifekit:2938e6d8-f8cb-4c9d-8b8e-8393f164e113",
+     "title": "A cardiologist’s advice on caring for your heart",
+     "date": "2026-12-16",
+     "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510338/npr.simplecastaudio.com/8ae5a040-e346-4b89-ba6b-625f91f1fbd4/episodes/f0dabadd-1468-4e94-b182-4d77b62d961c/audio/128/default.mp3?awCollectionId=8ae5a040-e346-4b89-ba6b-625f91f1fbd4&awEpisodeId=f0dabadd-1468-4e94-b182-4d77b62d961c&feed=XkY2SBZJ&t=podcast&e=nx-s1-6079967&p=510338&d=878&size=14053086",
+     "dur": 878,
+     "link": "https://www.npr.org/2026/12/16/nx-s1-6079967/a-cardiologists-advice-on-caring-for-your-heart",
+     "desc": "We think we know the basics of heart health: do cardio and don’t eat the bad kinds of fatty food. But is that really it? Dr. Sandeep Jauhar, cardiologist and author of the book, Heart: A History , shares surprising advice on caring for our hearts, from the importance of sleep regularity to the toll that emotional stress can take on our tickers. Follow us on Instagram: @nprlifekit Sign up for our n…",
+     "transcript": "https://www.npr.org/transcripts/nx-s1-6079967",
+     "tx": "8dbb0f1a618acae3"
+    },
     {
      "id": "lifekit:c965574a-8ebb-4f8b-80a5-9468c04cd622",
      "title": "How women can get a better deal at home and at work",
@@ -2251,22 +2264,22 @@
      "link": "https://www.npr.org/2026/09/15/nx-s1-5968658/feeling-insecure-try-this-memory-update-exercise",
      "desc": "Memories from your past can affect your self worth in the present. Marisa Franco, psychologist and author of the book Worth: The New Science of Self-Esteem and Secure Attachment , shares a memory-updating technique you can use daily to boost your self-esteem and feel more secure. Follow us on Instagram: @nprlifekit Sign up for our newsletter here. Have an episode idea or feedback you want to share…",
      "transcript": "https://www.npr.org/transcripts/nx-s1-5968658"
-    },
-    {
-     "id": "lifekit:93bfc646-b992-4daa-9aff-a40cc37357b2",
-     "title": "Quitting is sometimes the right decision. Here's how to know when to walk away",
-     "date": "2026-09-14",
-     "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510338/npr.simplecastaudio.com/8ae5a040-e346-4b89-ba6b-625f91f1fbd4/episodes/8730cacb-1102-4870-ae9f-004bae5a4374/audio/128/default.mp3?awCollectionId=8ae5a040-e346-4b89-ba6b-625f91f1fbd4&awEpisodeId=8730cacb-1102-4870-ae9f-004bae5a4374&feed=XkY2SBZJ&t=podcast&e=nx-s1-5965755&p=510338&d=1045&size=16727189",
-     "dur": 1045,
-     "link": "https://www.npr.org/2026/09/14/nx-s1-5965755/quitting-is-sometimes-the-right-decision-heres-how-to-know-when-to-walk-away",
-     "desc": "Quitting is often associated with failure. But choosing to walk away from a goal can help you save time, identify what you truly want and create space for other pursuits. This episode, how to evaluate your goal, figure out its cost and know when it's time to throw in the towel. This episode was originally published on Aug. 18, 2025. Show notes: Read a comic version of this episode here . Follow us…",
-     "transcript": "https://www.npr.org/transcripts/nx-s1-5965755"
     }
    ]
   },
   "allears": {
    "name": "All Ears English",
    "items": [
+    {
+     "id": "allears:c2c30900-e957-11f1-b252-531d08e6c701",
+     "title": "AEE 2740: You'll REALLY Get Into This Episode",
+     "date": "2026-12-16",
+     "audio": "https://traffic.megaphone.fm/ALLE3766682154.mp3",
+     "dur": 1234,
+     "link": "https://www.allearsenglish.com/fluencyscore",
+     "desc": "Want to know your English level? Take our free English-level quiz here to find out what your current English level is.  Do you love All Ears English?  Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featur…",
+     "tx": "4671db898ae7e378"
+    },
     {
      "id": "allears:ab860f62-e957-11f1-a865-b74ce6f71ca8",
      "title": "AEE 2739: Is Being an Influencer a Real Job?",
@@ -2629,21 +2642,22 @@
      "dur": 1571,
      "link": "https://www.allearsenglish.com/business",
      "desc": "The Business English Course is available for a special price this week only! Speak up with confidence in meetings, impress your colleagues on your next conference call, and build real connections at the office in English. For a limited time, get the course for $199 (regularly $249), or choose Personal Coach for $299 (regularly $399) to get teacher feedback on 12 exercises plus our Live Weekly Q+A.…"
-    },
-    {
-     "id": "allears:6b8a94f6-bbf7-11f1-b94c-939c8b8544f5",
-     "title": "AEE: Can You Use “Yet” With Past Simple Tense?",
-     "date": "2026-10-24",
-     "audio": "https://traffic.megaphone.fm/ALLE4579081506.mp3",
-     "dur": 1187,
-     "link": "https://www.allearsenglish.com/fluencyscore",
-     "desc": "Want to know your English level? Take our free English-level quiz here to find out what your current English level is.  Do you love All Ears English?  Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featur…"
     }
    ]
   },
   "archers": {
    "name": "BBC The Archers",
    "items": [
+    {
+     "id": "archers:urn:bbc:podcast:m0035gqb",
+     "title": "The Archers · 15/12/2026",
+     "date": "2026-12-15",
+     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0psj9rt.mp3",
+     "dur": 813,
+     "link": "https://www.bbc.co.uk/programmes/m0035gqb",
+     "desc": "Vince puts his foot down, and Jazzer has a bone to pick with a fellow villager.",
+     "tx": "761a40df92609ce5"
+    },
     {
      "id": "archers:urn:bbc:podcast:m0035gwt",
      "title": "The Archers · 14/12/2026",
@@ -3014,15 +3028,6 @@
      "dur": 779,
      "link": "https://www.bbc.co.uk/programmes/m0033f3r",
      "desc": "Returning to Ambridge, Jazzer and Tracy look at all the damage the storm has caused. Tracy becomes emotional at the spot where the tree nearly injured Chelsea. At least Pip and Stella were able to go on their honeymoon. They’re unloading their suitcases when Helen approaches. She asks how their holiday was, before pointing out that a couple of fence panels have blown across the garden damaging som…"
-    },
-    {
-     "id": "archers:urn:bbc:podcast:m0033f33",
-     "title": "The Archers · 29/10/2026",
-     "date": "2026-10-29",
-     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0pgt9f2.mp3",
-     "dur": 780,
-     "link": "https://www.bbc.co.uk/programmes/m0033f33",
-     "desc": "George arrives at Little Grange to check if Keira has gone to school. He offers to give her a lift, but Keira says the bus is fine. George says it is if she was actually going to school. Keira says all that time in A&E tired her out, and George points out they couldn’t find anything actually wrong with her. George makes her a cup of tea and forces her to talk. She says he’s being horrible. He argu…"
     }
    ]
   },
