@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-17T01:29:35Z",
+ "updated": "2026-12-17T23:43:37Z",
  "sources": {
   "bbc6": {
    "name": "BBC 6 Minute English",
    "items": [
+    {
+     "id": "bbc6:urn:bbc:podcast:p0ptq39n",
+     "title": "How to enjoy winter",
+     "date": "2026-12-17",
+     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0ptq316.mp3",
+     "dur": 411,
+     "link": "https://www.bbc.co.uk/programmes/p0ptq39n",
+     "desc": "What is your favourite season? Do you prefer it when it's hot, cold, dry or wet? Or perhaps you don't have a winter season where you live! Many people in the UK find the winter months hard, as they don't get as much sunlight as they do in the summer, but there are things we can do to cheer ourselves up. Neil and Beth discuss this and teach you some new vocabulary. 6 Minute English now has a VIDEO …",
+     "transcript": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261217",
+     "tx": "f858eafe52ebda15"
+    },
     {
      "id": "bbc6:urn:bbc:podcast:p0psgn8p",
      "title": "The future of Vietnam’s coffee",
@@ -398,16 +409,6 @@
      "link": "https://www.bbc.co.uk/programmes/p0n7j4vf",
      "desc": "Where is the coldest place you have ever been? Did you enjoy the experience? Some people don't seem to mind the cold, whereas other people seem to feel it much more strongly and keep themselves wrapped up in as many layers as possible. But why do we feel it in different ways? Phil and Becca discuss this and teach you some new vocabulary. Read along with this podcast with the free transcript, and p…",
      "transcript": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-260319"
-    },
-    {
-     "id": "bbc6:urn:bbc:podcast:p0n63cwm",
-     "title": "Should we pay more for chocolate?",
-     "date": "2026-03-12",
-     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0n63bjf.mp3",
-     "dur": 381,
-     "link": "https://www.bbc.co.uk/programmes/p0n63cwm",
-     "desc": "How often do you eat chocolate? It's one of the most loved sweet treats in Europe, but a new EU law could make chocolate more expensive. A business owner, who has small cocoa farms in these places, shares their thoughts and concerns about the new law. We also hear from chocolate lovers about whether they would pay more for their favourite chocolate, and about whether they looked at where their cho…",
-     "transcript": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-260312"
     }
    ]
   },
@@ -1149,6 +1150,17 @@
    "name": "TED Talks Daily",
    "items": [
     {
+     "id": "ted:6b21863de217532856ae66ae",
+     "title": "What countries with young democracies can teach the world | Janelle A.N. Persaud",
+     "date": "2026-12-17",
+     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b21863de217532856ae66ae/media.mp3",
+     "dur": 918,
+     "link": "https://go.ted.com/janelleanpersaud",
+     "desc": "Journalist Janelle A.N. Persaud comes from Guyana, where freedom has always felt fragile — and she thinks that’s exactly why the world’s most established democracies should listen to countries like hers. She explores what it takes for young democracies to thrive, offering insights on where democracy bends, where it breaks and how to shape it. (Followed by a short Q&A with TED’s Kelly Stoetzel) Hos…",
+     "transcript": "https://www.ted.com/talks/janelle_a_n_persaud_what_countries_with_young_democracies_can_teach_the_world/transcript",
+     "tx": "d78f01db7f50f92a"
+    },
+    {
      "id": "ted:6b1c2e4dcfc38d60f4abd0f0",
      "title": "Meet the chemists saving endangered animals | Tim Cernak",
      "date": "2026-12-16",
@@ -1561,23 +1573,21 @@
      "desc": "Have you heard the clean energy transition is failing? Energy analyst Michael Liebreich says to look again. Using a four-line spreadsheet model of the global energy system, he shows why fossil fuels will inevitably get squeezed out over time — with no bans required. The shift is well underway, he explains: it just looks different than many of us expected. Hosted on Acast. See acast.com/privacy for…",
      "transcript": "https://www.ted.com/talks/michael_liebreich_how_we_ll_actually_ditch_fossil_fuels_by_the_numbers/transcript",
      "tx": "8799af5ec0e77ef0"
-    },
-    {
-     "id": "ted:6af38974ac84158342c9ed3d",
-     "title": "How to repair harm — in relationships and nations | Aria Florant",
-     "date": "2026-11-11",
-     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6af38974ac84158342c9ed3d/media.mp3",
-     "dur": 1041,
-     "link": "https://go.ted.com/ariaflorant",
-     "desc": "Aria Florant cofounded a nonprofit to help accelerate the reparations movement in the US … but less than a year in, her partnership with her own cofounder fell apart. Drawing on what brought the two of them back together — plus lessons from South Africa, Germany and Colombia — she lays out a four-step process for repairing harm between two people or across an entire nation. Most people think repar…",
-     "transcript": "https://www.ted.com/talks/aria_florant_how_to_repair_harm_in_relationships_and_nations/transcript",
-     "tx": "11a8c1b728fae3cc"
     }
    ]
   },
   "inourtime": {
    "name": "BBC In Our Time",
    "items": [
+    {
+     "id": "inourtime:urn:bbc:podcast:m00349s6",
+     "title": "The Pre-Raphaelites",
+     "date": "2026-12-17",
+     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0pnlmn4.mp3",
+     "dur": 3029,
+     "link": "https://www.bbc.co.uk/programmes/m00349s6",
+     "desc": "Often known for cascades of glowing red hair, critical controversy, and complicated interpersonal relationships, the Pre-Raphaelites have also been called Britain's first modern art movement. In 1849, paintings were exhibited at London's Royal Academy with cryptic initials hidden within the images: PRB. At first, the secret society of radical young artists and poets responsible refused to explain …"
+    },
     {
      "id": "inourtime:urn:bbc:podcast:p0pmwqt8",
      "title": "Archive: The Restoration",
@@ -1838,15 +1848,6 @@
      "dur": 3412,
      "link": "https://www.bbc.co.uk/programmes/p0nx0z4j",
      "desc": "Misha Glenny delves in to the In Our Time archive to select ten episodes for listeners to revisit. His second choice, first released in December 2019, is the history and social impact of coffee. From its origins in Ethiopia, coffea arabica spread through the Ottoman Empire before reaching Western Europe where, in the 17th century, coffee houses were becoming established. There, caffeinated custome…"
-    },
-    {
-     "id": "inourtime:urn:bbc:podcast:p0nwwkjc",
-     "title": "Archive: Aphra Behn",
-     "date": "2026-08-06",
-     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0nxf51w.mp3",
-     "dur": 3131,
-     "link": "https://www.bbc.co.uk/programmes/p0nwwkjc",
-     "desc": "Widely regarded as the first professional woman writer in English literature, Aphra Behn (1640-1689) is best known for her plays and her novel Oroonoko, she's been an inspiration to countless writers across the ages. This archive episode, first released in October 2017, was selected as part of a ten-episode series by Misha Glenny. In the episode, Melvyn Bragg and guests discuss the life and times …"
     }
    ]
   },
@@ -2272,6 +2273,16 @@
    "name": "All Ears English",
    "items": [
     {
+     "id": "allears:daef4872-e957-11f1-a52e-3bac7fe33cf8",
+     "title": "AEE 2741: Want to Get More Bang For Your Buck?",
+     "date": "2026-12-17",
+     "audio": "https://traffic.megaphone.fm/ALLE6076547369.mp3",
+     "dur": 1314,
+     "link": "https://www.allearsenglish.com/fluencyscore",
+     "desc": "Want to know your English level? Take our free English-level quiz here to find out what your current English level is.  Do you love All Ears English?  Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featur…",
+     "tx": "d9230eeb2f2b81c7"
+    },
+    {
      "id": "allears:c2c30900-e957-11f1-b252-531d08e6c701",
      "title": "AEE 2740: You'll REALLY Get Into This Episode",
      "date": "2026-12-16",
@@ -2634,15 +2645,6 @@
      "dur": 1280,
      "link": "https://www.allearsenglish.com/business",
      "desc": "The Business English Course is available for a special price this week only! Speak up with confidence in meetings, impress your colleagues on your next conference call, and build real connections at the office in English. For a limited time, get the course for $199 (regularly $249), or choose Personal Coach for $299 (regularly $399) to get teacher feedback on 12 exercises plus our Live Weekly Q+A.…"
-    },
-    {
-     "id": "allears:babe5014-c5e1-11f1-9467-638c814ad3b9",
-     "title": "AEE 2710: Should You Tell Someone They're Aging Like a Fine Wine?",
-     "date": "2026-10-26",
-     "audio": "https://traffic.megaphone.fm/ALLE6050537930.mp3",
-     "dur": 1571,
-     "link": "https://www.allearsenglish.com/business",
-     "desc": "The Business English Course is available for a special price this week only! Speak up with confidence in meetings, impress your colleagues on your next conference call, and build real connections at the office in English. For a limited time, get the course for $199 (regularly $249), or choose Personal Coach for $299 (regularly $399) to get teacher feedback on 12 exercises plus our Live Weekly Q+A.…"
     }
    ]
   },
@@ -2650,13 +2652,23 @@
    "name": "BBC The Archers",
    "items": [
     {
+     "id": "archers:urn:bbc:podcast:m0035h76",
+     "title": "The Archers · 17/12/2026",
+     "date": "2026-12-17",
+     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0psj9xl.mp3",
+     "dur": 817,
+     "link": "https://www.bbc.co.uk/programmes/m0035h76",
+     "desc": "Kirsty faces a complication, and Jazzer spots a golden opportunity.",
+     "tx": "68b6e5ff70000573"
+    },
+    {
      "id": "archers:urn:bbc:podcast:m0035gqv",
      "title": "The Archers · 16/12/2026",
      "date": "2026-12-16",
      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0psj9tt.mp3",
      "dur": 786,
      "link": "https://www.bbc.co.uk/programmes/m0035gqv",
-     "desc": "Kenton receives short shrift, and it’s an emotional day for Tom.",
+     "desc": "Helen and Natasha are delighted to see Kirsty and baby Rowan. Kirsty tells her how they’ve fallen into a routine. They report the pre-Christmas buzz at Bridge farm. Natasha gifts Kirsty a care package with self-care treatments but says she forgot Rowan’s gift so Tom will bring it over. Kirsty says he doesn’t need to, but Natasha reveals Tom is the one who chose the gift. Tom arrives as Kirsty is c…",
      "tx": "22bf3741343cfeae"
     },
     {
@@ -3021,15 +3033,6 @@
      "dur": 785,
      "link": "https://www.bbc.co.uk/programmes/m0033p8s",
      "desc": "Lily catches her mum leaving to visit the hospital. Lily says she’s coming, everything is under control with Lower Loxley. At the hospital, Vince is upbeat and starts praising Lily for all the work she’s done to help Elizabeth. He asks about how all the repairs are going. Lily is hopeful they will reopen soon, but Elizabeth has her doubts. Vince suddenly has a twinge and suggests Elizabeth goes an…"
-    },
-    {
-     "id": "archers:urn:bbc:podcast:m0033p85",
-     "title": "The Archers · 01/11/2026",
-     "date": "2026-11-01",
-     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0phlwny.mp3",
-     "dur": 772,
-     "link": "https://www.bbc.co.uk/programmes/m0033p85",
-     "desc": "Alan is just trying to get through his Sunday duties. Usha laments how much of people’s time will be wasted before the formal complaint against Alan is dismissed. Alan says he hopes it will be dismissed, but talking about it won’t speed it up. He’s just grateful he can still do his job. As Alan gets into his cassock, he chats to Neil who has arrived to chaperone him. Alan knows Neil has been given…"
     }
    ]
   },
