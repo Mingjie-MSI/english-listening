@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T09:15:36Z",
+ "updated": "2026-12-17T01:29:35Z",
  "sources": {
   "bbc6": {
    "name": "BBC 6 Minute English",
@@ -1149,6 +1149,17 @@
    "name": "TED Talks Daily",
    "items": [
     {
+     "id": "ted:6b1c2e4dcfc38d60f4abd0f0",
+     "title": "Meet the chemists saving endangered animals | Tim Cernak",
+     "date": "2026-12-16",
+     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1c2e4dcfc38d60f4abd0f0/media.mp3",
+     "dur": 535,
+     "link": "https://go.ted.com/timcernak",
+     "desc": "We’re living in a golden age of science, so why are so many animal species still going extinct? After a career spent inventing medicines for people, chemist Tim Cernak introduces conservation chemistry: a new field that aims to make life-saving drugs for sea turtles, Panamanian golden frogs and other species facing extinction. Hosted on Acast. See acast.com/privacy for more information.",
+     "transcript": "https://www.ted.com/talks/tim_cernak_meet_the_chemists_saving_endangered_animals/transcript",
+     "tx": "deb00d090bf78283"
+    },
+    {
      "id": "ted:6b1c2595cfc38d60f4abd0ef",
      "title": "The 4-billion-year history of sound on Earth | David George Haskell and Matthew Mikkelsen",
      "date": "2026-12-15",
@@ -1561,16 +1572,6 @@
      "desc": "Aria Florant cofounded a nonprofit to help accelerate the reparations movement in the US … but less than a year in, her partnership with her own cofounder fell apart. Drawing on what brought the two of them back together — plus lessons from South Africa, Germany and Colombia — she lays out a four-step process for repairing harm between two people or across an entire nation. Most people think repar…",
      "transcript": "https://www.ted.com/talks/aria_florant_how_to_repair_harm_in_relationships_and_nations/transcript",
      "tx": "11a8c1b728fae3cc"
-    },
-    {
-     "id": "ted:6af23934e1219d878fcb3b47",
-     "title": "Your phone is disgusting. Here's how to clean it | Lotti Tajouri",
-     "date": "2026-11-10",
-     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6af23934e1219d878fcb3b47/media.mp3",
-     "dur": 1031,
-     "link": "https://go.ted.com/lottitajouri",
-     "desc": "What’s dirtier: your phone or your hands? Molecular biologist Lotti Tajouri says there’s a gaping hole in our hygiene routine. We scrub our hands clean, then reach right for the phone — a warm, humid and mobile home for bacteria and viruses. He explores the unnervingly vibrant microbial world living on your phone and shows how you can keep this “third hand” clean. Hosted on Acast. See acast.com/pr…",
-     "transcript": "https://www.ted.com/talks/lotti_tajouri_your_phone_is_disgusting_here_s_how_to_clean_it/transcript"
     }
    ]
   },
@@ -2649,13 +2650,23 @@
    "name": "BBC The Archers",
    "items": [
     {
+     "id": "archers:urn:bbc:podcast:m0035gqv",
+     "title": "The Archers · 16/12/2026",
+     "date": "2026-12-16",
+     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0psj9tt.mp3",
+     "dur": 786,
+     "link": "https://www.bbc.co.uk/programmes/m0035gqv",
+     "desc": "Kenton receives short shrift, and it’s an emotional day for Tom.",
+     "tx": "22bf3741343cfeae"
+    },
+    {
      "id": "archers:urn:bbc:podcast:m0035gqb",
      "title": "The Archers · 15/12/2026",
      "date": "2026-12-15",
      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0psj9rt.mp3",
      "dur": 813,
      "link": "https://www.bbc.co.uk/programmes/m0035gqb",
-     "desc": "Vince puts his foot down, and Jazzer has a bone to pick with a fellow villager.",
+     "desc": "Neil and Jazzer are measuring up for the broken fence panels. Neil says he’s happy to help with the installation. Jazzer is hopeful the panels will stop Helen bothering them. Lynda is handing out Christmas cards. When she asks for a moment, they both worry it’s about the petition for Alan. When she brings up the art exhibition, Jazzer says he’s planning on entering. Lynda confesses she’s looking f…",
      "tx": "761a40df92609ce5"
     },
     {
@@ -3019,15 +3030,6 @@
      "dur": 772,
      "link": "https://www.bbc.co.uk/programmes/m0033p85",
      "desc": "Alan is just trying to get through his Sunday duties. Usha laments how much of people’s time will be wasted before the formal complaint against Alan is dismissed. Alan says he hopes it will be dismissed, but talking about it won’t speed it up. He’s just grateful he can still do his job. As Alan gets into his cassock, he chats to Neil who has arrived to chaperone him. Alan knows Neil has been given…"
-    },
-    {
-     "id": "archers:urn:bbc:podcast:m0033f3r",
-     "title": "The Archers · 30/10/2026",
-     "date": "2026-10-30",
-     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0pgt9nr.mp3",
-     "dur": 779,
-     "link": "https://www.bbc.co.uk/programmes/m0033f3r",
-     "desc": "Returning to Ambridge, Jazzer and Tracy look at all the damage the storm has caused. Tracy becomes emotional at the spot where the tree nearly injured Chelsea. At least Pip and Stella were able to go on their honeymoon. They’re unloading their suitcases when Helen approaches. She asks how their holiday was, before pointing out that a couple of fence panels have blown across the garden damaging som…"
     }
    ]
   },
