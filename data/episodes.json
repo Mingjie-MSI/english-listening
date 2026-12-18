@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:43:37Z",
+ "updated": "2026-12-18T23:47:05Z",
  "sources": {
   "bbc6": {
    "name": "BBC 6 Minute English",
@@ -416,6 +416,17 @@
    "name": "NPR Short Wave",
    "items": [
     {
+     "id": "shortwave:c5ba9c2d-ddb6-4401-a1ce-eb2f8ed55eb0",
+     "title": "How realistic is Dune? Scientists weigh in",
+     "date": "2026-12-18",
+     "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/8fd2eba5-c63e-47c3-a170-850cd902794e/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=8fd2eba5-c63e-47c3-a170-850cd902794e&feed=F0qJcgXZ&t=podcast&e=nx-s1-6080216&p=510351&d=721&size=11548697",
+     "dur": 721,
+     "link": "https://www.npr.org/2026/12/18/nx-s1-6080216/dune-three-planet-aliens",
+     "desc": "Dune: Part Three is out in theaters now. The movie takes place on the desert planet, Arrakis, where water is scarce and giant, killer sandworms lurk beneath the surface. But what about the science of Dune? What kind of animals could survive on a desert planet? How would you collect water in such a harsh environment? Two scientists take us through the many ways science fiction mirrors reality (or a…",
+     "transcript": "https://www.npr.org/transcripts/nx-s1-6080216",
+     "tx": "bb96ec3af0b6efcb"
+    },
+    {
      "id": "shortwave:86dc15b8-2b84-4fa3-94d9-a49486d7d4f5",
      "title": "2027 science to watch, plus 2026's biggest stories",
      "date": "2026-12-16",
@@ -820,16 +831,6 @@
      "link": "https://www.npr.org/2026/10/14/nx-s1-5984956/flock-camera-ring-police-ice-video",
      "desc": "Police departments across the U.S. are installing Flock cameras, saying the surveillance devices help deter theft and solve crimes, like helping find stolen property and missing people. But as the technology and its use by federal agencies expands, a handful of people have taken matters into their own hands . A hacker collective ripped down a Flock camera and made a copy of the software inside for…",
      "transcript": "https://www.npr.org/transcripts/nx-s1-5984956"
-    },
-    {
-     "id": "shortwave:7a22960b-5109-498f-8bb3-26cae630c57e",
-     "title": "The sound of fear: Why so many animals scream",
-     "date": "2026-10-13",
-     "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/48714ab6-e8c4-47b4-9c26-a4f4795bd8f4/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=48714ab6-e8c4-47b4-9c26-a4f4795bd8f4&feed=F0qJcgXZ&t=podcast&e=nx-s1-5999956&p=510351&d=800&size=12812582",
-     "dur": 800,
-     "link": "https://www.npr.org/2026/10/13/nx-s1-5999956/the-sound-of-fear-why-so-many-animals-scream",
-     "desc": "It's Halloween season — and what better way to celebrate October 13th than to explore the haunting sound of fear? That's exactly what we do in this episode, where host Regina G. Barber and NPR science correspondent Nate Rott dive into the science behind the sound of fear. Along the way, they find out what marmot shrieks, baby cries and horror movie soundtracks have in common — and what all of this…",
-     "transcript": "https://www.npr.org/transcripts/nx-s1-5999956"
     }
    ]
   },
@@ -1149,6 +1150,17 @@
   "ted": {
    "name": "TED Talks Daily",
    "items": [
+    {
+     "id": "ted:6b218d83e217532856ae66af",
+     "title": "Why your best investment choice is to go clean | Emmanuel Lagarrigue",
+     "date": "2026-12-18",
+     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b218d83e217532856ae66af/media.mp3",
+     "dur": 768,
+     "link": "https://go.ted.com/emmanuellagarrigue",
+     "desc": "Climate investor Emmanuel Lagarrigue says there’s one idea he can’t accept: that solving climate change has to come at a cost. As the leader of a multibillion-dollar global fund that invests in climate solutions, he busts the myth of the “green premium” and shows how going green can be better, faster, cheaper and profitable too. Hosted on Acast. See acast.com/privacy for more information.",
+     "transcript": "https://www.ted.com/talks/emmanuel_lagarrigue_why_your_best_investment_choice_is_to_go_clean/transcript",
+     "tx": "d0d9c159adffb10e"
+    },
     {
      "id": "ted:6b21863de217532856ae66ae",
      "title": "What countries with young democracies can teach the world | Janelle A.N. Persaud",
@@ -1562,17 +1574,6 @@
      "link": "https://go.ted.com/ScottReich",
      "desc": "More than 2,000 years ago in ancient Athens, young citizens were required to complete “ephebeia,” a two-year civic service program that taught them the laws of the city and how to defend their democracy. Author and historian Scott Reich believes this practice reflects something crucial we often forget: citizens aren’t born — they’re trained. In a hopeful talk, he shares his plan to bring a modern …",
      "transcript": null
-    },
-    {
-     "id": "ted:6af5e8e843d8776fbbb21b34",
-     "title": "Why clean energy is an unstoppable force | Michael Liebreich",
-     "date": "2026-11-12",
-     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6af5e8e843d8776fbbb21b34/media.mp3",
-     "dur": 875,
-     "link": "https://go.ted.com/michaelliebreich",
-     "desc": "Have you heard the clean energy transition is failing? Energy analyst Michael Liebreich says to look again. Using a four-line spreadsheet model of the global energy system, he shows why fossil fuels will inevitably get squeezed out over time — with no bans required. The shift is well underway, he explains: it just looks different than many of us expected. Hosted on Acast. See acast.com/privacy for…",
-     "transcript": "https://www.ted.com/talks/michael_liebreich_how_we_ll_actually_ditch_fossil_fuels_by_the_numbers/transcript",
-     "tx": "8799af5ec0e77ef0"
     }
    ]
   },
@@ -1854,6 +1855,17 @@
   "lifekit": {
    "name": "NPR Life Kit",
    "items": [
+    {
+     "id": "lifekit:56211958-04ef-4e1d-a968-c2245a976656",
+     "title": "Bring more joy into your home (and life)",
+     "date": "2026-12-18",
+     "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510338/npr.simplecastaudio.com/8ae5a040-e346-4b89-ba6b-625f91f1fbd4/episodes/8e14da29-ddbd-4314-be67-4e1ee2e242e1/audio/128/default.mp3?awCollectionId=8ae5a040-e346-4b89-ba6b-625f91f1fbd4&awEpisodeId=8e14da29-ddbd-4314-be67-4e1ee2e242e1&feed=XkY2SBZJ&t=podcast&e=nx-s1-6081663&p=510338&d=1211&size=19379139",
+     "dur": 1211,
+     "link": "https://www.npr.org/2026/12/18/nx-s1-6081663/bring-more-joy-into-your-home-and-life",
+     "desc": "When’s the last time you purposely tried to bring more joy into your surroundings? Designer Ingrid Fetell Lee, author of Joyful: The Surprising Power of Ordinary Things to Create Extraordinary Happiness , argues that doing so might be easier than you think. This episode, Lee shares tips on creating environments and routines that truly light us up — surrounding ourselves with color, seeking out nat…",
+     "transcript": "https://www.npr.org/transcripts/nx-s1-6081663",
+     "tx": "8775cd219040caeb"
+    },
     {
      "id": "lifekit:2938e6d8-f8cb-4c9d-8b8e-8393f164e113",
      "title": "A cardiologist’s advice on caring for your heart",
@@ -2256,16 +2268,6 @@
      "link": "https://www.npr.org/2026/09/17/nx-s1-5971269/no-its-not-too-early-to-start-saving-for-the-holidays",
      "desc": "Holiday spending can sneak up on you. From endless gift shopping to expensive flights home, it's easy to lose track of your long-term goals in this season of financial obligations. This episode, Life Kit experts share tips on making a holiday spending plan so you can enjoy the winter festivities guilt-free. Follow us on Instagram: @nprlifekit Sign up for our newsletter here. Have an episode idea o…",
      "transcript": "https://www.npr.org/transcripts/nx-s1-5971269"
-    },
-    {
-     "id": "lifekit:b43d9495-e780-4433-bb7f-795f34b72443",
-     "title": "Feeling insecure? Try this memory-update exercise",
-     "date": "2026-09-15",
-     "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510338/npr.simplecastaudio.com/8ae5a040-e346-4b89-ba6b-625f91f1fbd4/episodes/9d325fc9-f6a4-4460-ba6b-31237c1b01dc/audio/128/default.mp3?awCollectionId=8ae5a040-e346-4b89-ba6b-625f91f1fbd4&awEpisodeId=9d325fc9-f6a4-4460-ba6b-31237c1b01dc&feed=XkY2SBZJ&t=podcast&e=nx-s1-5968658&p=510338&d=1055&size=16891865",
-     "dur": 1055,
-     "link": "https://www.npr.org/2026/09/15/nx-s1-5968658/feeling-insecure-try-this-memory-update-exercise",
-     "desc": "Memories from your past can affect your self worth in the present. Marisa Franco, psychologist and author of the book Worth: The New Science of Self-Esteem and Secure Attachment , shares a memory-updating technique you can use daily to boost your self-esteem and feel more secure. Follow us on Instagram: @nprlifekit Sign up for our newsletter here. Have an episode idea or feedback you want to share…",
-     "transcript": "https://www.npr.org/transcripts/nx-s1-5968658"
     }
    ]
   },
@@ -2652,13 +2654,23 @@
    "name": "BBC The Archers",
    "items": [
     {
+     "id": "archers:urn:bbc:podcast:m0035h7t",
+     "title": "The Archers · 18/12/2026",
+     "date": "2026-12-18",
+     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0psj9zv.mp3",
+     "dur": 820,
+     "link": "https://www.bbc.co.uk/programmes/m0035h7t",
+     "desc": "Writer: Jessica Mitic Director: Kim Greengrass Editor: Jeremy Howe Kenton Archer … Richard Attlee Helen Archer … Louiza Patikas Henry Archer … Blayke Darby Natasha Archer … Mali Harries Tom Archer … William Troughton Lilian Bellamy … Sunny Ormonde Neil Carter … Brian Hewlett Vince Casey … Tony Turner Jakob Hakansson … Paul Venables Kate Madikane … Perdita Avery Jazzer McCreary … Ryan Kelly Kirsty …",
+     "tx": "98d630b35638ee91"
+    },
+    {
      "id": "archers:urn:bbc:podcast:m0035h76",
      "title": "The Archers · 17/12/2026",
      "date": "2026-12-17",
      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0psj9xl.mp3",
      "dur": 817,
      "link": "https://www.bbc.co.uk/programmes/m0035h76",
-     "desc": "Kirsty faces a complication, and Jazzer spots a golden opportunity.",
+     "desc": "Kenton checks if Jazzer will be coming to The Bull’s 90s party in the new year. Jazzer asks Lynda if she’s found a model yet. When Lynda admits she hasn’t, Jazzer offers to help her find one. Later, when Jakob comes to order, Kenton mentions that Jim’s in Florence. Jakob confesses he loves the art there. Jazzer says Lynda is looking for help with the Art Exhibition and Jakob’s happy to help. Jazze…",
      "tx": "68b6e5ff70000573"
     },
     {
@@ -3024,15 +3036,6 @@
      "dur": 775,
      "link": "https://www.bbc.co.uk/programmes/m0033r7z",
      "desc": "Alistair and Denise are inspecting a wounded cow. Esme says they got injured in the storm. She confesses the cost of a call out put her off but the cow started lying down a lot. Alistair calmly explains unfortunately it’s too late, the kindest option is to put her down. Esme apologies for not staying till the end. Alistair says the cow felt nothing. Esme laments about the costs, she should have ca…"
-    },
-    {
-     "id": "archers:urn:bbc:podcast:m0033p8s",
-     "title": "The Archers · 02/11/2026",
-     "date": "2026-11-02",
-     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0phlwvw.mp3",
-     "dur": 785,
-     "link": "https://www.bbc.co.uk/programmes/m0033p8s",
-     "desc": "Lily catches her mum leaving to visit the hospital. Lily says she’s coming, everything is under control with Lower Loxley. At the hospital, Vince is upbeat and starts praising Lily for all the work she’s done to help Elizabeth. He asks about how all the repairs are going. Lily is hopeful they will reopen soon, but Elizabeth has her doubts. Vince suddenly has a twinge and suggests Elizabeth goes an…"
     }
    ]
   },
