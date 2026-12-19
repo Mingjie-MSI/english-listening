@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T23:47:05Z",
+ "updated": "2026-12-19T23:14:27Z",
  "sources": {
   "bbc6": {
    "name": "BBC 6 Minute English",
@@ -838,6 +838,17 @@
    "name": "NPR Planet Money",
    "items": [
     {
+     "id": "planetmoney:b7ca109a-9b2b-47ae-9a73-9b892641dd75",
+     "title": "Beware: the skincare sales trap",
+     "date": "2026-12-19",
+     "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/41104c44-6d26-42df-abfd-20b167d9c215/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=41104c44-6d26-42df-abfd-20b167d9c215&feed=hvWWWzRv&t=podcast&e=nx-s1-6084341&p=510289&d=2152&size=34433236",
+     "dur": 2152,
+     "link": "https://www.npr.org/2026/12/18/nx-s1-6084341/voupre-skincare-predatory-salespeople-warning",
+     "desc": "This episode is a warning for holiday shoppers. If your parents or grandparents are approached in the mall by an extremely nice salesperson offering samples of hand cream with a fake French name (Voupre! Pearl de Flore!), you may want to tell them to walk the other way, says NPR’s investigative team. NPR reporters Caley Fox Shannon and Monika Evstatieva have uncovered a disturbing pattern: skincar…",
+     "transcript": "https://www.npr.org/transcripts/nx-s1-6084341",
+     "tx": "ed0e7f354aed895b"
+    },
+    {
      "id": "planetmoney:a167f2e9-a775-4190-b2c6-06fc39884eca",
      "title": "The rise of gift guides and the shop slop industrial complex",
      "date": "2026-12-16",
@@ -1134,22 +1145,23 @@
      "link": "https://www.npr.org/2026/09/09/nx-s1-5961504/economy-coupon-inflation-retirement-wages",
      "desc": "In this economy it is boom times and doom times all at once. The statistics aren’t really capturing it. K-shaped only goes so far as a metaphor. So … we asked you to help. And you delivered! One one hand, the stock market is on a prolonged, upward trajectory. Unemployment is low and inflation has come down from its peak. But on the other hand, inflation is frustratingly sticky and higher than we w…",
      "transcript": "https://www.npr.org/transcripts/nx-s1-5961504"
-    },
-    {
-     "id": "planetmoney:70775d03-ff2f-4143-9d1b-df6bd2cb60b3",
-     "title": "Trump drinks Venezuela’s milkshake",
-     "date": "2026-09-05",
-     "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/13353767-60fa-4915-a877-c703920f817f/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=13353767-60fa-4915-a877-c703920f817f&feed=hvWWWzRv&t=podcast&e=nx-s1-5958648&p=510289&d=1527&size=24435234",
-     "dur": 1527,
-     "link": "https://www.npr.org/2026/09/04/nx-s1-5958648/us-venezuela-oil-deal-reserves-trump",
-     "desc": "One week ago, President Trump announced a deal that would give the “U.S. control of more than 65 BILLION BARRELS of proven Oil Reserves in Venezuela, at no cost to the American Taxpayer.” The exact nature of this deal has been … obscure, to say the least. But today, we wanted to know, from someone who’s been through this before, what does this mean for Venezuela? José Ángel Pereira Ruimwyk is both…",
-     "transcript": "https://www.npr.org/transcripts/nx-s1-5958648"
     }
    ]
   },
   "ted": {
    "name": "TED Talks Daily",
    "items": [
+    {
+     "id": "ted:6b219e2ee217532856ae66b0",
+     "title": "The science behind dramatically better conversations | Charles Duhigg (re-release)",
+     "date": "2026-12-19",
+     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b219e2ee217532856ae66b0/media.mp3",
+     "dur": 919,
+     "link": "https://go.ted.com/charlesduhigg",
+     "desc": "The key to deeply connecting with others is about more than just talking — it's about asking the right kinds of questions, says journalist and author Charles Duhigg. He explores research-backed tools to have more meaningful conversations, sharing a simple yet powerful approach to transform how you communicate. This episode originally aired in 2025. Hosted on Acast. See acast.com/privacy for more i…",
+     "transcript": "https://www.ted.com/talks/charles_duhigg_the_science_behind_dramatically_better_conversations_oct_2025/transcript",
+     "tx": "89c891774785a56c"
+    },
     {
      "id": "ted:6b218d83e217532856ae66af",
      "title": "Why your best investment choice is to go clean | Emmanuel Lagarrigue",
@@ -1564,16 +1576,6 @@
      "link": "https://go.ted.com/hadialkhatib",
      "desc": "A lot of today’s war footage is shot on phones and posted to platforms that were never meant to permanently store it. Digital archivist and TED Fellow Hadi Al Khatib founded Mnemonic to save these photos and videos before they vanish. Learn how his team is turning people’s social media posts into evidence of crimes that holds up in court — and building an archive that ensures the truth outlasts th…",
      "transcript": "https://www.ted.com/talks/hadi_al_khatib_the_digital_detectives_preserving_the_truth_of_war/transcript"
-    },
-    {
-     "id": "ted:6af5f82c43d8776fbbb21b35",
-     "title": "Could this ancient Greek idea make us better citizens? | Scott Reich",
-     "date": "2026-11-13",
-     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6af5f82c43d8776fbbb21b35/media.mp3",
-     "dur": 729,
-     "link": "https://go.ted.com/ScottReich",
-     "desc": "More than 2,000 years ago in ancient Athens, young citizens were required to complete “ephebeia,” a two-year civic service program that taught them the laws of the city and how to defend their democracy. Author and historian Scott Reich believes this practice reflects something crucial we often forget: citizens aren’t born — they’re trained. In a hopeful talk, he shares his plan to bring a modern …",
-     "transcript": null
     }
    ]
   },
@@ -2275,6 +2277,15 @@
    "name": "All Ears English",
    "items": [
     {
+     "id": "allears:ef32748a-e957-11f1-81a7-33ea4e3f2549",
+     "title": "AEE: Which or Where? Let's Make Relative Clauses Simple!",
+     "date": "2026-12-19",
+     "audio": "https://traffic.megaphone.fm/ALLE3894430877.mp3",
+     "dur": 1349,
+     "link": "https://www.allearsenglish.com/fluencyscore",
+     "desc": "Want to know your English level? Take our free English-level quiz here to find out what your current English level is.  Do you love All Ears English?  Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featur…"
+    },
+    {
      "id": "allears:daef4872-e957-11f1-a52e-3bac7fe33cf8",
      "title": "AEE 2741: Want to Get More Bang For Your Buck?",
      "date": "2026-12-17",
@@ -2636,15 +2647,6 @@
      "date": "2026-10-27",
      "audio": "https://traffic.megaphone.fm/ALLE3729011241.mp3",
      "dur": 1466,
-     "link": "https://www.allearsenglish.com/business",
-     "desc": "The Business English Course is available for a special price this week only! Speak up with confidence in meetings, impress your colleagues on your next conference call, and build real connections at the office in English. For a limited time, get the course for $199 (regularly $249), or choose Personal Coach for $299 (regularly $399) to get teacher feedback on 12 exercises plus our Live Weekly Q+A.…"
-    },
-    {
-     "id": "allears:d636879c-cd6d-11f1-97d9-0333dab23c89",
-     "title": "AEE: Working Async? How to Set Yourself Up for Success",
-     "date": "2026-10-27",
-     "audio": "https://traffic.megaphone.fm/ALLE6420944141.mp3",
-     "dur": 1280,
      "link": "https://www.allearsenglish.com/business",
      "desc": "The Business English Course is available for a special price this week only! Speak up with confidence in meetings, impress your colleagues on your next conference call, and build real connections at the office in English. For a limited time, get the course for $199 (regularly $249), or choose Personal Coach for $299 (regularly $399) to get teacher feedback on 12 exercises plus our Live Weekly Q+A.…"
     }
