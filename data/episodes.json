@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:14:27Z",
+ "updated": "2026-12-20T23:44:32Z",
  "sources": {
   "bbc6": {
    "name": "BBC 6 Minute English",
@@ -1152,6 +1152,17 @@
    "name": "TED Talks Daily",
    "items": [
     {
+     "id": "ted:6b219e78e217532856ae66b1",
+     "title": "Sunday Pick: Creative collaboration with Jon Batiste and Suleika Jaouad | from ReThinking with Adam Grant",
+     "date": "2026-12-20",
+     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b219e78e217532856ae66b1/media.mp3",
+     "dur": 1726,
+     "link": "https://ted.com/podcasts",
+     "desc": "Grammy-winning musician Jon Batiste and Emmy-winning writer Suleika Jaouad have a unique creative partnership, and it’s not just because they’re married. In this episode, Adam sits down with the dynamic duo at the World Economic Forum in Davos to discuss the lessons they’ve learned from watching each other live and work. Suleika gives advice on overcoming writer’s block, Jon reframes music as a re…",
+     "skip": true,
+     "transcript": null
+    },
+    {
      "id": "ted:6b219e2ee217532856ae66b0",
      "title": "The science behind dramatically better conversations | Charles Duhigg (re-release)",
      "date": "2026-12-19",
@@ -1566,16 +1577,6 @@
      "desc": "Your beliefs about yourself and the world have a big impact on your mental health, relationships, and success. As a positive psychology evangelist, Shawn Achor has spent his career studying how to challenge and change the core beliefs that might be holding you back, and shares his insights in his new book, The Power of Beliefs . In this episode, Shawn and Adam dive into the surprising connections …",
      "skip": true,
      "transcript": null
-    },
-    {
-     "id": "ted:6af5f8aa43d8776fbbb21b36",
-     "title": "The digital detectives preserving the truth of war | Hadi Al Khatib",
-     "date": "2026-11-14",
-     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6af5f8aa43d8776fbbb21b36/media.mp3",
-     "dur": 2548,
-     "link": "https://go.ted.com/hadialkhatib",
-     "desc": "A lot of today’s war footage is shot on phones and posted to platforms that were never meant to permanently store it. Digital archivist and TED Fellow Hadi Al Khatib founded Mnemonic to save these photos and videos before they vanish. Learn how his team is turning people’s social media posts into evidence of crimes that holds up in court — and building an archive that ensures the truth outlasts th…",
-     "transcript": "https://www.ted.com/talks/hadi_al_khatib_the_digital_detectives_preserving_the_truth_of_war/transcript"
     }
    ]
   },
@@ -2656,6 +2657,16 @@
    "name": "BBC The Archers",
    "items": [
     {
+     "id": "archers:urn:bbc:podcast:m0035s7g",
+     "title": "The Archers · 20/12/2026",
+     "date": "2026-12-20",
+     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0prhqgt.mp3",
+     "dur": 773,
+     "link": "https://www.bbc.co.uk/programmes/m0035s7g",
+     "desc": "The Snells come to the rescue, and Justin is left disappointed.",
+     "tx": "4d92a452217a4adb"
+    },
+    {
      "id": "archers:urn:bbc:podcast:m0035h7t",
      "title": "The Archers · 18/12/2026",
      "date": "2026-12-18",
@@ -3029,15 +3040,6 @@
      "dur": 791,
      "link": "https://www.bbc.co.uk/programmes/m0033pdr",
      "desc": "Anna is meeting Helen at the Tearoom. The auction valuer came round to Glebe cottage and her Dad’s Georgian furniture isn’t worth much as no one wants brown furniture. They move onto the complaint against Alan. Anna says there wasn’t enough evidence to prosecute so the complaint was all she could do. Fallon interrupts the conversation saying she doesn’t believe Alan is taking advantage of anyone v…"
-    },
-    {
-     "id": "archers:urn:bbc:podcast:m0033r7z",
-     "title": "The Archers · 03/11/2026",
-     "date": "2026-11-03",
-     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0phlwzf.mp3",
-     "dur": 775,
-     "link": "https://www.bbc.co.uk/programmes/m0033r7z",
-     "desc": "Alistair and Denise are inspecting a wounded cow. Esme says they got injured in the storm. She confesses the cost of a call out put her off but the cow started lying down a lot. Alistair calmly explains unfortunately it’s too late, the kindest option is to put her down. Esme apologies for not staying till the end. Alistair says the cow felt nothing. Esme laments about the costs, she should have ca…"
     }
    ]
   },
