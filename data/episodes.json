@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T23:44:32Z",
+ "updated": "2026-12-22T02:15:51Z",
  "sources": {
   "bbc6": {
    "name": "BBC 6 Minute English",
@@ -416,6 +416,17 @@
    "name": "NPR Short Wave",
    "items": [
     {
+     "id": "shortwave:15223259-480f-4b3a-94cd-15e5dcd66f46",
+     "title": "We need carbon for life on earth. Do aliens need it too?",
+     "date": "2026-12-21",
+     "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/ec1682dd-c05a-4540-a760-40efcc576c4b/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=ec1682dd-c05a-4540-a760-40efcc576c4b&feed=F0qJcgXZ&t=podcast&e=nx-s1-6050985&p=510351&d=857&size=13729167",
+     "dur": 857,
+     "link": "https://www.npr.org/2026/12/21/nx-s1-6050985/life-earth-alien-space-nasa",
+     "desc": "How does the chemistry of life on earth influence how scientists look for signs of life on other planets? That’s the question we’re tackling in this final episode of our series on carbon, taped during Short Wave’s live event with Carnegie Science. Astrobiologist and planetary scientist Mike Wong walks us through carbon-based life forms – and whether NON-carbon-based aliens could exist. If you like…",
+     "transcript": "https://www.npr.org/transcripts/nx-s1-6050985",
+     "tx": "6aa85646bd7eedc8"
+    },
+    {
      "id": "shortwave:c5ba9c2d-ddb6-4401-a1ce-eb2f8ed55eb0",
      "title": "How realistic is Dune? Scientists weigh in",
      "date": "2026-12-18",
@@ -821,16 +832,6 @@
      "link": "https://www.npr.org/2026/10/15/nx-s1-5983821/reforestation-seed-bombing-drones-trees",
      "desc": "In 2022, parachutist Luigi Cani dropped 100 million seeds over the Amazon rainforest while skydiving. He did it to raise awareness about deforestation and help regrow the forest. But there has been little scientific follow up to see whether it worked. So, today, we talk to restoration ecologist Pedro Brancalion about the surprising complexity involved in regrowing a forest, and when dropping seeds…",
      "transcript": "https://www.npr.org/transcripts/nx-s1-5983821"
-    },
-    {
-     "id": "shortwave:683e5330-7dac-4e3d-a764-25e5636551f0",
-     "title": "What Flock cameras really see – and how",
-     "date": "2026-10-14",
-     "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/b3ca7f8b-a12d-4e9e-b005-342705c0c001/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=b3ca7f8b-a12d-4e9e-b005-342705c0c001&feed=F0qJcgXZ&t=podcast&e=nx-s1-5984956&p=510351&d=936&size=14982209",
-     "dur": 936,
-     "link": "https://www.npr.org/2026/10/14/nx-s1-5984956/flock-camera-ring-police-ice-video",
-     "desc": "Police departments across the U.S. are installing Flock cameras, saying the surveillance devices help deter theft and solve crimes, like helping find stolen property and missing people. But as the technology and its use by federal agencies expands, a handful of people have taken matters into their own hands . A hacker collective ripped down a Flock camera and made a copy of the software inside for…",
-     "transcript": "https://www.npr.org/transcripts/nx-s1-5984956"
     }
    ]
   },
@@ -841,8 +842,8 @@
      "id": "planetmoney:b7ca109a-9b2b-47ae-9a73-9b892641dd75",
      "title": "Beware: the skincare sales trap",
      "date": "2026-12-19",
-     "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/41104c44-6d26-42df-abfd-20b167d9c215/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=41104c44-6d26-42df-abfd-20b167d9c215&feed=hvWWWzRv&t=podcast&e=nx-s1-6084341&p=510289&d=2152&size=34433236",
-     "dur": 2152,
+     "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/41104c44-6d26-42df-abfd-20b167d9c215/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=41104c44-6d26-42df-abfd-20b167d9c215&feed=hvWWWzRv&t=podcast&e=nx-s1-6084341&p=510289&d=2149&size=34395599",
+     "dur": 2149,
      "link": "https://www.npr.org/2026/12/18/nx-s1-6084341/voupre-skincare-predatory-salespeople-warning",
      "desc": "This episode is a warning for holiday shoppers. If your parents or grandparents are approached in the mall by an extremely nice salesperson offering samples of hand cream with a fake French name (Voupre! Pearl de Flore!), you may want to tell them to walk the other way, says NPR’s investigative team. NPR reporters Caley Fox Shannon and Monika Evstatieva have uncovered a disturbing pattern: skincar…",
      "transcript": "https://www.npr.org/transcripts/nx-s1-6084341",
@@ -1151,6 +1152,17 @@
   "ted": {
    "name": "TED Talks Daily",
    "items": [
+    {
+     "id": "ted:6b240b5f1ed3387c9fe53026",
+     "title": "4 relationship traps that lead to burnout | Eric Quintane (re-release)",
+     "date": "2026-12-21",
+     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b240b5f1ed3387c9fe53026/media.mp3",
+     "dur": 1106,
+     "link": "https://go.ted.com/ericquintane",
+     "desc": "Are your workplace relationships quietly burning you out? Drawing on large-scale research across industries, organizational behavior researcher Eric Quintane reveals four hidden relational traps woven into the fabric of work — and explores how connection shapes resilience, vulnerability and burnout. (This episode originally aired on March 3, 2026) Hosted on Acast. See acast.com/privacy for more in…",
+     "transcript": "https://www.ted.com/talks/eric_quintane_4_relationship_traps_that_lead_to_burnout/transcript",
+     "tx": "28901cdfc98a11d1"
+    },
     {
      "id": "ted:6b219e78e217532856ae66b1",
      "title": "Sunday Pick: Creative collaboration with Jon Batiste and Suleika Jaouad | from ReThinking with Adam Grant",
@@ -1566,23 +1578,21 @@
      "link": "https://go.ted.com/JohnLloyd",
      "desc": "Scientists have estimated how many colors we can see and how many scents we can smell … but director John Lloyd can’t find anyone who has counted how many sounds we can hear. Drawing on a legendary career in radio, film and TV, he makes a funny case for paying closer attention to sound — and for listening more than you talk. (Plus: find out why almost every frog noise you hear in movies sounds the…",
      "transcript": null
-    },
-    {
-     "id": "ted:6aee1ada1ad1a30ae5d0bb39",
-     "title": "Sunday Pick: How to challenge your self-limiting beliefs with Shawn Achor | from ReThinking with Adam Grant",
-     "date": "2026-11-15",
-     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6aee1ada1ad1a30ae5d0bb39/media.mp3",
-     "dur": 2447,
-     "link": "https://audiocollective.ted.com/",
-     "desc": "Your beliefs about yourself and the world have a big impact on your mental health, relationships, and success. As a positive psychology evangelist, Shawn Achor has spent his career studying how to challenge and change the core beliefs that might be holding you back, and shares his insights in his new book, The Power of Beliefs . In this episode, Shawn and Adam dive into the surprising connections …",
-     "skip": true,
-     "transcript": null
     }
    ]
   },
   "inourtime": {
    "name": "BBC In Our Time",
    "items": [
+    {
+     "id": "inourtime:urn:bbc:podcast:p0pnlrj8",
+     "title": "Archive: Christina Rossetti",
+     "date": "2026-12-21",
+     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0pnlxlc.mp3",
+     "dur": 2574,
+     "link": "https://www.bbc.co.uk/programmes/p0pnlrj8",
+     "desc": "Best known for works such as ‘Goblin Market’ and for writing the words of the Christmas carol ‘In the Bleak Midwinter’, the poet Christina Rossetti (1830-1894) has influenced writers from Virginia Woolf (1882-1941) to Gerard Manley Hopkins (1844-1889). In this archive episode, first released in December 2011, Melvyn Bragg and his guests discuss Christina Rossetti’s life and work. Rossetti was born…"
+    },
     {
      "id": "inourtime:urn:bbc:podcast:m00349s6",
      "title": "The Pre-Raphaelites",
@@ -1843,21 +1853,23 @@
      "dur": 2878,
      "link": "https://www.bbc.co.uk/programmes/p0nx109x",
      "desc": "Misha Glenny delves in to the In Our Time archive to select ten episodes for listeners to revisit. His third choice, first released in November 2014, is the Egyptian pharaoh Hatshepsut, whose name means 'foremost of noble ladies'. She ruled Egypt from about 1479 - 1458 BC and some scholars argue that she was one of the most successful and influential pharaohs. When she came to the throne, Egypt wa…"
-    },
-    {
-     "id": "inourtime:urn:bbc:podcast:p0nx0z4j",
-     "title": "Archive: Coffee",
-     "date": "2026-08-13",
-     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0ny4m97.mp3",
-     "dur": 3412,
-     "link": "https://www.bbc.co.uk/programmes/p0nx0z4j",
-     "desc": "Misha Glenny delves in to the In Our Time archive to select ten episodes for listeners to revisit. His second choice, first released in December 2019, is the history and social impact of coffee. From its origins in Ethiopia, coffea arabica spread through the Ottoman Empire before reaching Western Europe where, in the 17th century, coffee houses were becoming established. There, caffeinated custome…"
     }
    ]
   },
   "lifekit": {
    "name": "NPR Life Kit",
    "items": [
+    {
+     "id": "lifekit:23421499-4d7f-451f-a824-3909c7dfc6bf",
+     "title": "How to survive (and thrive) this holiday season",
+     "date": "2026-12-21",
+     "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510338/npr.simplecastaudio.com/8ae5a040-e346-4b89-ba6b-625f91f1fbd4/episodes/f7b1bed8-2b4a-4d6a-87af-bde4a024c6f4/audio/128/default.mp3?awCollectionId=8ae5a040-e346-4b89-ba6b-625f91f1fbd4&awEpisodeId=f7b1bed8-2b4a-4d6a-87af-bde4a024c6f4&feed=XkY2SBZJ&t=podcast&e=nx-s1-6085756&p=510338&d=1157&size=18513964",
+     "dur": 1157,
+     "link": "https://www.npr.org/2026/12/21/nx-s1-6085756/how-to-survive-and-thrive-this-holiday-season",
+     "desc": "The holidays aren’t always the joyous season we expect them to be: family conflict, travel fatigue, social isolation and more can make this period surprisingly difficult. This episode, Life Kit reporter Andee Tagle shares tips on getting into the holiday spirit your own way, no matter your seasonal stressor. Follow us on Instagram: @nprlifekit Sign up for our four-week newsletter series: Life Kit’…",
+     "transcript": "https://www.npr.org/transcripts/nx-s1-6085756",
+     "tx": "4d33ca3c61072359"
+    },
     {
      "id": "lifekit:56211958-04ef-4e1d-a968-c2245a976656",
      "title": "Bring more joy into your home (and life)",
@@ -2261,22 +2273,21 @@
      "link": "https://www.npr.org/2026/09/21/nx-s1-5973311/dear-life-kit-how-much-advice-is-too-much-advice",
      "desc": "In this edition of Dear Life Kit, more wisdom from our vast archives to help you figure out: -Can you bug your friends to do something they're avoiding? -If your partner has a boundary, do you need to go along with it? -Do you need to be on the same page with your partner about junk food? Follow us on Instagram: @nprlifekit Sign up for our newsletter here. Have an episode idea or feedback you want…",
      "transcript": "https://www.npr.org/transcripts/nx-s1-5973311"
-    },
-    {
-     "id": "lifekit:8d8f5051-3ca7-4270-99c9-a074a42e078c",
-     "title": "No, it's not too early to start saving for the holidays",
-     "date": "2026-09-17",
-     "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510338/npr.simplecastaudio.com/8ae5a040-e346-4b89-ba6b-625f91f1fbd4/episodes/f2a1a587-680e-417b-85c0-dd8c79a696fb/audio/128/default.mp3?awCollectionId=8ae5a040-e346-4b89-ba6b-625f91f1fbd4&awEpisodeId=f2a1a587-680e-417b-85c0-dd8c79a696fb&feed=XkY2SBZJ&t=podcast&e=nx-s1-5971269&p=510338&d=1019&size=16315081",
-     "dur": 1019,
-     "link": "https://www.npr.org/2026/09/17/nx-s1-5971269/no-its-not-too-early-to-start-saving-for-the-holidays",
-     "desc": "Holiday spending can sneak up on you. From endless gift shopping to expensive flights home, it's easy to lose track of your long-term goals in this season of financial obligations. This episode, Life Kit experts share tips on making a holiday spending plan so you can enjoy the winter festivities guilt-free. Follow us on Instagram: @nprlifekit Sign up for our newsletter here. Have an episode idea o…",
-     "transcript": "https://www.npr.org/transcripts/nx-s1-5971269"
     }
    ]
   },
   "allears": {
    "name": "All Ears English",
    "items": [
+    {
+     "id": "allears:10828f66-eed6-11f1-aeb6-b7e8fec1732c",
+     "title": "AEE 2742: As Long As You Listen Today, You'll Learn These Phrases",
+     "date": "2026-12-21",
+     "audio": "https://traffic.megaphone.fm/ALLE5634102063.mp3",
+     "dur": 1484,
+     "link": "https://www.allearsenglish.com/fluencyscore",
+     "desc": "Want to know your English level? Take our free English-level quiz here to find out what your current English level is.  Do you love All Ears English?  Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featur…"
+    },
     {
      "id": "allears:ef32748a-e957-11f1-81a7-33ea4e3f2549",
      "title": "AEE: Which or Where? Let's Make Relative Clauses Simple!",
@@ -2641,15 +2652,6 @@
      "dur": 1300,
      "link": "https://www.allearsenglish.com/business",
      "desc": "The Business English Course is available for a special price this week only! Speak up with confidence in meetings, impress your colleagues on your next conference call, and build real connections at the office in English. For a limited time, get the course for $199 (regularly $249), or choose Personal Coach for $299 (regularly $399) to get teacher feedback on 12 exercises plus our Live Weekly Q+A.…"
-    },
-    {
-     "id": "allears:daf68d4c-c5e1-11f1-9dda-43a961b9fef9",
-     "title": "AEE 2711: Should You Say “B as in Bravo” or “B as in Boy?”",
-     "date": "2026-10-27",
-     "audio": "https://traffic.megaphone.fm/ALLE3729011241.mp3",
-     "dur": 1466,
-     "link": "https://www.allearsenglish.com/business",
-     "desc": "The Business English Course is available for a special price this week only! Speak up with confidence in meetings, impress your colleagues on your next conference call, and build real connections at the office in English. For a limited time, get the course for $199 (regularly $249), or choose Personal Coach for $299 (regularly $399) to get teacher feedback on 12 exercises plus our Live Weekly Q+A.…"
     }
    ]
   },
@@ -2657,13 +2659,23 @@
    "name": "BBC The Archers",
    "items": [
     {
+     "id": "archers:urn:bbc:podcast:m0035sk9",
+     "title": "The Archers · 21/12/2026",
+     "date": "2026-12-21",
+     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0prhqqm.mp3",
+     "dur": 789,
+     "link": "https://www.bbc.co.uk/programmes/m0035sk9",
+     "desc": "Lynda attempts to help, and there’s an unexpected guest at the Dower House.",
+     "tx": "ec675f30d9d442b8"
+    },
+    {
      "id": "archers:urn:bbc:podcast:m0035s7g",
      "title": "The Archers · 20/12/2026",
      "date": "2026-12-20",
      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0prhqgt.mp3",
      "dur": 773,
      "link": "https://www.bbc.co.uk/programmes/m0035s7g",
-     "desc": "The Snells come to the rescue, and Justin is left disappointed.",
+     "desc": "Justin and Lilian are packing for their trip to Italy tomorrow, a Christmas gift from Justin. Lilian’s not impressed by the tickets to go to La Scala. Opera bores her and she’d rather see Cinderella at Felpersham, whereas Justin finds it to be the pinnacle of all art forms. Justin needs his dinner jacket for the opera, but is bereft when Lilian reminds him that it’s at the dry cleaners and he’s lo…",
      "tx": "4d92a452217a4adb"
     },
     {
@@ -2673,7 +2685,7 @@
      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0psj9zv.mp3",
      "dur": 820,
      "link": "https://www.bbc.co.uk/programmes/m0035h7t",
-     "desc": "Writer: Jessica Mitic Director: Kim Greengrass Editor: Jeremy Howe Kenton Archer … Richard Attlee Helen Archer … Louiza Patikas Henry Archer … Blayke Darby Natasha Archer … Mali Harries Tom Archer … William Troughton Lilian Bellamy … Sunny Ormonde Neil Carter … Brian Hewlett Vince Casey … Tony Turner Jakob Hakansson … Paul Venables Kate Madikane … Perdita Avery Jazzer McCreary … Ryan Kelly Kirsty …",
+     "desc": "Lynda swings by the vet's to check if Jakob is still happy for their lunchtime session. Lilian is bringing Ruby in with a cut paw. She promises to not make a fuss about the prices, and Jakob is grateful. They drift onto Christmas plans and baby Rowan’s first Christmas. Lilian says she and Justin are going to Milan. She asks if Jakob has any kennel recommendations, or would he be interested in help…",
      "tx": "98d630b35638ee91"
     },
     {
@@ -3031,15 +3043,6 @@
      "dur": 780,
      "link": "https://www.bbc.co.uk/programmes/m0033pf7",
      "desc": "The celebration at the Orchard is getting into the swing as Alistair helps clear space for Susan’s Malvern pudding. He asks where Neil and Alan are and Denise says she doesn’t blame Alan staying away. They start to question Susan until she’s saved by Esme who wants to thank the vets for their kindness. Later, Josh is telling anecdotes from Patagonia and watching the World Cup. Esme is disappointed…"
-    },
-    {
-     "id": "archers:urn:bbc:podcast:m0033pdr",
-     "title": "The Archers · 04/11/2026",
-     "date": "2026-11-04",
-     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0phlxty.mp3",
-     "dur": 791,
-     "link": "https://www.bbc.co.uk/programmes/m0033pdr",
-     "desc": "Anna is meeting Helen at the Tearoom. The auction valuer came round to Glebe cottage and her Dad’s Georgian furniture isn’t worth much as no one wants brown furniture. They move onto the complaint against Alan. Anna says there wasn’t enough evidence to prosecute so the complaint was all she could do. Fallon interrupts the conversation saying she doesn’t believe Alan is taking advantage of anyone v…"
     }
    ]
   },
