@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T02:15:51Z",
+ "updated": "2026-12-23T00:36:40Z",
  "sources": {
   "bbc6": {
    "name": "BBC 6 Minute English",
@@ -416,6 +416,17 @@
    "name": "NPR Short Wave",
    "items": [
     {
+     "id": "shortwave:fc5ae07f-1988-4e8d-8f6a-4493864897c9",
+     "title": "Why NASA’s Roman telescope is a massive leap forward",
+     "date": "2026-12-22",
+     "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/8aa2dd62-39da-44c3-b99a-4dd9b4abed4c/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=8aa2dd62-39da-44c3-b99a-4dd9b4abed4c&feed=F0qJcgXZ&t=podcast&e=nx-s1-6081642&p=510351&d=540&size=8645969",
+     "dur": 540,
+     "link": "https://www.npr.org/2026/12/22/nx-s1-6081642/hubble-roman-telescope-exoplanets",
+     "desc": "30 years ago, the Hubble space telescope changed the way astronomers saw and understood the universe. Today, the new Nancy Grace Roman Space Telescope will collect the equivalent of Hubble's 30-year archive in just a few weeks. We explore how it could discover exoplanets and even solve the mystery of dark energy. Interested in more space science archives? Email us your question at shortwave@npr.or…",
+     "transcript": "https://www.npr.org/transcripts/nx-s1-6081642",
+     "tx": "bf8e524d58f557a4"
+    },
+    {
      "id": "shortwave:15223259-480f-4b3a-94cd-15e5dcd66f46",
      "title": "We need carbon for life on earth. Do aliens need it too?",
      "date": "2026-12-21",
@@ -822,16 +833,6 @@
      "link": "https://www.npr.org/2026/10/16/nx-s1-5994381/dinosaur-predator-mosasaur-physics-ocean",
      "desc": "While dinosaurs roamed the earth, giant monsters roamed the sea. Mosasaurs were like the deadly T-rexes of the ocean: They grew up to the size of a bus and chased down their smaller prey. A recent study in the journal Current Biology details just how exactly they might have done that. And the answer is fast – way faster than humans can swim – and sneakily . Interested in more animal or paleontolog…",
      "transcript": "https://www.npr.org/transcripts/nx-s1-5994381"
-    },
-    {
-     "id": "shortwave:b5f3f8f7-7848-423e-a853-1830e3625ffa",
-     "title": "What's at stake if we can't regrow our forests",
-     "date": "2026-10-15",
-     "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/336a9530-e802-4e39-a713-f6181cd4d6a0/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=336a9530-e802-4e39-a713-f6181cd4d6a0&feed=F0qJcgXZ&t=podcast&e=nx-s1-5983821&p=510351&d=815&size=13048355",
-     "dur": 815,
-     "link": "https://www.npr.org/2026/10/15/nx-s1-5983821/reforestation-seed-bombing-drones-trees",
-     "desc": "In 2022, parachutist Luigi Cani dropped 100 million seeds over the Amazon rainforest while skydiving. He did it to raise awareness about deforestation and help regrow the forest. But there has been little scientific follow up to see whether it worked. So, today, we talk to restoration ecologist Pedro Brancalion about the surprising complexity involved in regrowing a forest, and when dropping seeds…",
-     "transcript": "https://www.npr.org/transcripts/nx-s1-5983821"
     }
    ]
   },
@@ -1152,6 +1153,17 @@
   "ted": {
    "name": "TED Talks Daily",
    "items": [
+    {
+     "id": "ted:6b240c98da3f9ce27dbb7206",
+     "title": "My $60 million science experiment | Mark Rober (re-release)",
+     "date": "2026-12-22",
+     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b240c98da3f9ce27dbb7206/media.mp3",
+     "dur": 951,
+     "link": "https://go.ted.com/markrober",
+     "desc": "Mark Rober spent years trying to land a rover on Mars. Now, the former NASA engineer turned science YouTuber with millions of subscribers is launching a new mission: to teach the next generation of big problem solvers. That's why he's spending 60 million dollars to build a STEM curriculum kids actually want. With squirrel obstacle courses, giant lasers and elephant toothpaste explosions, who would…",
+     "transcript": "https://www.ted.com/talks/mark_rober_my_60_million_science_experiment/transcript",
+     "tx": "7546341c55523a4d"
+    },
     {
      "id": "ted:6b240b5f1ed3387c9fe53026",
      "title": "4 relationship traps that lead to burnout | Eric Quintane (re-release)",
@@ -1567,16 +1579,6 @@
      "dur": 1293,
      "link": "https://go.ted.com/AviLoeb",
      "desc": "Why have we not yet found proof of alien life? According to astrophysicist Avi Loeb, we simply haven't dedicated the proper resources. Diving into unidentified phenomena such as the Oumuamua asteroid, he explores his scientific search for extraterrestrial technology, envisioning a future where a higher interstellar intelligence helps us improve life here on Earth. Hosted on Acast. See acast.com/pr…",
-     "transcript": null
-    },
-    {
-     "id": "ted:6af7358772c084b0516a29b5",
-     "title": "What you hear when you stop talking | John Lloyd",
-     "date": "2026-11-16",
-     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6af7358772c084b0516a29b5/media.mp3",
-     "dur": 765,
-     "link": "https://go.ted.com/JohnLloyd",
-     "desc": "Scientists have estimated how many colors we can see and how many scents we can smell … but director John Lloyd can’t find anyone who has counted how many sounds we can hear. Drawing on a legendary career in radio, film and TV, he makes a funny case for paying closer attention to sound — and for listening more than you talk. (Plus: find out why almost every frog noise you hear in movies sounds the…",
      "transcript": null
     }
    ]
@@ -2280,6 +2282,16 @@
    "name": "All Ears English",
    "items": [
     {
+     "id": "allears:b9d0fbac-eed6-11f1-a10b-efbbfe7d34ae",
+     "title": "AEE 2743: Just a Sec! 4 Ways Native Speakers Use \"Just\"",
+     "date": "2026-12-22",
+     "audio": "https://traffic.megaphone.fm/ALLE6090443648.mp3",
+     "dur": 1185,
+     "link": "https://www.allearsenglish.com/fluencyscore",
+     "desc": "Want to know your English level? Take our free English-level quiz here to find out what your current English level is.  Do you love All Ears English?  Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featur…",
+     "tx": "ffe05abd898180ab"
+    },
+    {
      "id": "allears:10828f66-eed6-11f1-aeb6-b7e8fec1732c",
      "title": "AEE 2742: As Long As You Listen Today, You'll Learn These Phrases",
      "date": "2026-12-21",
@@ -2643,15 +2655,6 @@
      "dur": 992,
      "link": "https://www.allearsenglish.com/business",
      "desc": "The Business English Course is available for a special price this week only! Speak up with confidence in meetings, impress your colleagues on your next conference call, and build real connections at the office in English. For a limited time, get the course for $199 (regularly $249), or choose Personal Coach for $299 (regularly $399) to get teacher feedback on 12 exercises plus our Live Weekly Q+A.…"
-    },
-    {
-     "id": "allears:05ae3a58-c5e2-11f1-9cc0-37cb5e415e3f",
-     "title": "AEE 2712: Confused By English Vocabulary? What Now?",
-     "date": "2026-10-28",
-     "audio": "https://traffic.megaphone.fm/ALLE7429305941.mp3",
-     "dur": 1300,
-     "link": "https://www.allearsenglish.com/business",
-     "desc": "The Business English Course is available for a special price this week only! Speak up with confidence in meetings, impress your colleagues on your next conference call, and build real connections at the office in English. For a limited time, get the course for $199 (regularly $249), or choose Personal Coach for $299 (regularly $399) to get teacher feedback on 12 exercises plus our Live Weekly Q+A.…"
     }
    ]
   },
@@ -2659,13 +2662,23 @@
    "name": "BBC The Archers",
    "items": [
     {
+     "id": "archers:urn:bbc:podcast:m0035ss3",
+     "title": "The Archers · 22/12/2026",
+     "date": "2026-12-22",
+     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0prhqsy.mp3",
+     "dur": 790,
+     "link": "https://www.bbc.co.uk/programmes/m0035ss3",
+     "desc": "Robert’s Christmas cheer is sorely tested, and will a ceasefire be called at the Dower House?",
+     "tx": "53f795848510bd34"
+    },
+    {
      "id": "archers:urn:bbc:podcast:m0035sk9",
      "title": "The Archers · 21/12/2026",
      "date": "2026-12-21",
      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0prhqqm.mp3",
      "dur": 789,
      "link": "https://www.bbc.co.uk/programmes/m0035sk9",
-     "desc": "Lynda attempts to help, and there’s an unexpected guest at the Dower House.",
+     "desc": "Lilian can’t get out of bed and declares she has flu. Sceptical and keen to get on holiday, Justin feels she needs perspective – it’s just a cold, and she can surely be cared for in Milan. Robert serves breakfast and greets Martyn through gritted teeth. Lynda is sure he’ll be gone by lunch. But Martyn has news – the flood damage is not a quick job and he won’t be back home this side of Christmas. …",
      "tx": "ec675f30d9d442b8"
     },
     {
@@ -3034,15 +3047,6 @@
      "dur": 780,
      "link": "https://www.bbc.co.uk/programmes/m0033s7y",
      "desc": "Elizabeth is visiting her dad’s grave when she bumps into Alan, who asks after Vince. In the hospital, Vince won’t stop messaging Freddie, but Elizabeth says he can’t run the abattoir from his hospital bed. She asks if he’s heard more about the rehabilitation centre. Vince is tired and asks her about Lower Loxley. When Vince shifts uncomfortably, he snaps at her questions asking for her to get a n…"
-    },
-    {
-     "id": "archers:urn:bbc:podcast:m0033pf7",
-     "title": "The Archers · 05/11/2026",
-     "date": "2026-11-05",
-     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0phly7z.mp3",
-     "dur": 780,
-     "link": "https://www.bbc.co.uk/programmes/m0033pf7",
-     "desc": "The celebration at the Orchard is getting into the swing as Alistair helps clear space for Susan’s Malvern pudding. He asks where Neil and Alan are and Denise says she doesn’t blame Alan staying away. They start to question Susan until she’s saved by Esme who wants to thank the vets for their kindness. Later, Josh is telling anecdotes from Patagonia and watching the World Cup. Esme is disappointed…"
     }
    ]
   },
