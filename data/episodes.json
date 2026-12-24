@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T00:36:40Z",
+ "updated": "2026-12-24T00:34:23Z",
  "sources": {
   "bbc6": {
    "name": "BBC 6 Minute English",
@@ -416,6 +416,17 @@
    "name": "NPR Short Wave",
    "items": [
     {
+     "id": "shortwave:6179a63a-bb44-43b8-8bf1-96ef87f24851",
+     "title": "How to say goodbye (with science!)",
+     "date": "2026-12-23",
+     "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/41320aaf-133a-4e19-b1be-4b626e16ef2b/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=41320aaf-133a-4e19-b1be-4b626e16ef2b&feed=F0qJcgXZ&t=podcast&e=nx-s1-6071631&p=510351&d=715&size=11446693",
+     "dur": 715,
+     "link": "https://www.npr.org/2026/12/23/nx-s1-6071631/brain-science-leaving-goodbye",
+     "desc": "At a time of year when many people are processing change and endings, the Short Wave team shares some news. (Don’t worry, we’ll still be in your feed four times a week!) To do it, Emily Kwong and showrunner Rebecca Ramirez enlist the help of psychologists and neuroscientists. They help us tackle a difficult task the best way we know how: with scientific research. We get into the science of goodbye…",
+     "transcript": "https://www.npr.org/transcripts/nx-s1-6071631",
+     "tx": "4851ee584a3bbe28"
+    },
+    {
      "id": "shortwave:fc5ae07f-1988-4e8d-8f6a-4493864897c9",
      "title": "Why NASA’s Roman telescope is a massive leap forward",
      "date": "2026-12-22",
@@ -823,22 +834,23 @@
      "link": "https://www.npr.org/2026/10/19/nx-s1-5995406/saunas-health-wellness-thermal",
      "desc": "Saunas have gone from a Scandinavian tradition to a global wellness phenomenon. But how long should a person endure heat? Do saunas actually work? And if so, what are their benefits? NPR health reporter Will Stone goes as deep as the science will let him to explore the sauna hype waves and find out what happens to our bodies when we step in them. Interested in more about thermal physiology? Email …",
      "transcript": "https://www.npr.org/transcripts/nx-s1-5995406"
-    },
-    {
-     "id": "shortwave:d8c1af25-0b11-4233-90e6-e06e4e7a7e15",
-     "title": "The terrifying physics of prehistoric sea monsters",
-     "date": "2026-10-16",
-     "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/09bed82e-04a2-420b-8de9-17db2b9dd0e3/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=09bed82e-04a2-420b-8de9-17db2b9dd0e3&feed=F0qJcgXZ&t=podcast&e=nx-s1-5994381&p=510351&d=560&size=8975299",
-     "dur": 560,
-     "link": "https://www.npr.org/2026/10/16/nx-s1-5994381/dinosaur-predator-mosasaur-physics-ocean",
-     "desc": "While dinosaurs roamed the earth, giant monsters roamed the sea. Mosasaurs were like the deadly T-rexes of the ocean: They grew up to the size of a bus and chased down their smaller prey. A recent study in the journal Current Biology details just how exactly they might have done that. And the answer is fast – way faster than humans can swim – and sneakily . Interested in more animal or paleontolog…",
-     "transcript": "https://www.npr.org/transcripts/nx-s1-5994381"
     }
    ]
   },
   "planetmoney": {
    "name": "NPR Planet Money",
    "items": [
+    {
+     "id": "planetmoney:06fed2ca-9c53-491e-9848-bd9b2e4f80a9",
+     "title": "The Santa Suit (update)",
+     "date": "2026-12-23",
+     "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/664a28e8-dc81-483c-91c4-0106d718423f/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=664a28e8-dc81-483c-91c4-0106d718423f&feed=hvWWWzRv&t=podcast&e=nx-s1-6089160&p=510289&d=1151&size=18418712",
+     "dur": 1151,
+     "link": "https://www.npr.org/2026/12/23/nx-s1-6089160/the-santa-suit-update",
+     "desc": "This old lawsuit turned out to predict a lot about how business would behave in 2026. The fight was over the following: Are Santa suits clothing? This is a serious question that affects all kinds of businesses. Yes, really. We did a show in 2015 about this case. Back then, tariffs were the forgotten distant cousin of the economy. The fight sounded almost quaint. But a lot has changed in a decade. …",
+     "transcript": "https://www.npr.org/transcripts/nx-s1-6089160",
+     "tx": "e46502a263f75523"
+    },
     {
      "id": "planetmoney:b7ca109a-9b2b-47ae-9a73-9b892641dd75",
      "title": "Beware: the skincare sales trap",
@@ -1137,22 +1149,23 @@
      "link": "https://www.npr.org/2026/09/11/nx-s1-5966574/baltimore-foreclosure-crisis-dscr-loan",
      "desc": "There is a new type of loan that is sweeping through the country right now. It’s advertised as a super quick and super easy way to get a mortgage to buy a home. In recent years, Wall Street has been funneling billions of dollars into these loans. But these loans are also raising questions. Are they a financial innovation that’s helping the housing market? Or ... a sign that Wall Street might be fo…",
      "transcript": "https://www.npr.org/transcripts/nx-s1-5966574"
-    },
-    {
-     "id": "planetmoney:9e77d9d8-97df-4750-a7c6-503e3ed2da9f",
-     "title": "Cost-cutting, quiet guilt and the inflation generation",
-     "date": "2026-09-09",
-     "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/b0257234-fdc8-4233-a540-e65914b56e46/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=b0257234-fdc8-4233-a540-e65914b56e46&feed=hvWWWzRv&t=podcast&e=nx-s1-5961504&p=510289&d=1446&size=23142487",
-     "dur": 1446,
-     "link": "https://www.npr.org/2026/09/09/nx-s1-5961504/economy-coupon-inflation-retirement-wages",
-     "desc": "In this economy it is boom times and doom times all at once. The statistics aren’t really capturing it. K-shaped only goes so far as a metaphor. So … we asked you to help. And you delivered! One one hand, the stock market is on a prolonged, upward trajectory. Unemployment is low and inflation has come down from its peak. But on the other hand, inflation is frustratingly sticky and higher than we w…",
-     "transcript": "https://www.npr.org/transcripts/nx-s1-5961504"
     }
    ]
   },
   "ted": {
    "name": "TED Talks Daily",
    "items": [
+    {
+     "id": "ted:6b2413e91ed3387c9fe53027",
+     "title": "The wildlife sanctuary you can visit from anywhere | Maya Higa (re-release)",
+     "date": "2026-12-23",
+     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b2413e91ed3387c9fe53027/media.mp3",
+     "dur": 744,
+     "link": "https://go.ted.com/mayahiga",
+     "desc": "Creator Maya Higa is on a mission to use the internet to build the next generation of conservationists. Her virtual education center, Alveus Sanctuary, is one of the most-watched sanctuaries on Earth, with dozens of rescued animals and cameras livestreaming to a community of millions inspired to help protect the wildlife. Visit with Bean the Hawk, Winnie the Moo and more — and see what the future …",
+     "transcript": "https://www.ted.com/talks/maya_higa_the_wildlife_sanctuary_you_can_visit_from_anywhere/transcript",
+     "tx": "dc26ed5a9126fbfe"
+    },
     {
      "id": "ted:6b240c98da3f9ce27dbb7206",
      "title": "My $60 million science experiment | Mark Rober (re-release)",
@@ -1570,16 +1583,6 @@
      "link": "https://go.ted.com/GeoffreyHinton",
      "desc": "Geoffrey Hinton helped create the neural networks behind today’s AI, won a Nobel Prize for it — and has spent the years since warning about where it’s headed. In conversation with journalist Nicholas Thompson, Hinton shares the AI risks he’s worried about, sketches out a best-case future for the technology and explores whether or not chatbots have subjective experience. Plus: hear his thoughts on …",
      "transcript": null
-    },
-    {
-     "id": "ted:6afb5767f1fb73f380bc6633",
-     "title": "My search for proof aliens exist | Avi Loeb (re-release)",
-     "date": "2026-11-17",
-     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6afb5767f1fb73f380bc6633/media.mp3",
-     "dur": 1293,
-     "link": "https://go.ted.com/AviLoeb",
-     "desc": "Why have we not yet found proof of alien life? According to astrophysicist Avi Loeb, we simply haven't dedicated the proper resources. Diving into unidentified phenomena such as the Oumuamua asteroid, he explores his scientific search for extraterrestrial technology, envisioning a future where a higher interstellar intelligence helps us improve life here on Earth. Hosted on Acast. See acast.com/pr…",
-     "transcript": null
     }
    ]
   },
@@ -1861,6 +1864,17 @@
   "lifekit": {
    "name": "NPR Life Kit",
    "items": [
+    {
+     "id": "lifekit:fa2b81b7-9c21-4e95-82c8-15453b467b66",
+     "title": "We all die. How to talk about it",
+     "date": "2026-12-23",
+     "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510338/npr.simplecastaudio.com/8ae5a040-e346-4b89-ba6b-625f91f1fbd4/episodes/afeff097-7e23-49f3-a028-0bcdbf43bce1/audio/128/default.mp3?awCollectionId=8ae5a040-e346-4b89-ba6b-625f91f1fbd4&awEpisodeId=afeff097-7e23-49f3-a028-0bcdbf43bce1&feed=XkY2SBZJ&t=podcast&e=nx-s1-6081666&p=510338&d=1426&size=22825630",
+     "dur": 1426,
+     "link": "https://www.npr.org/2026/12/23/nx-s1-6081666/we-all-die-how-to-talk-about-it",
+     "desc": "Death can be an uncomfortable and scary topic. But J.S. Park, a hospital chaplain and author of As Long as You Need: Permission to Grieve , says talking about it can help us prepare for and process death — our own and the deaths of those we love. In this episode of Life Kit, Park shares how to support someone who’s dying, what death can look like, and how to consider death without obsession or fea…",
+     "transcript": "https://www.npr.org/transcripts/nx-s1-6081666",
+     "tx": "96a1c5f75bf471f5"
+    },
     {
      "id": "lifekit:23421499-4d7f-451f-a824-3909c7dfc6bf",
      "title": "How to survive (and thrive) this holiday season",
@@ -2265,22 +2279,22 @@
      "link": "https://www.npr.org/2026/09/22/nx-s1-5977062/is-ivf-actually-right-for-you",
      "desc": "Interested in having a baby outside of the bedroom? In vitro fertilization is just one of many options on the reproductive technology table. This episode, Life Kit reporter Andee Tagle shares how to choose the right conception method for you -- from planning out your timeline to the financial and legal questions you should ask. Follow us on Instagram: @nprlifekit Sign up for our newsletter here. H…",
      "transcript": "https://www.npr.org/transcripts/nx-s1-5977062"
-    },
-    {
-     "id": "lifekit:e5198063-a32e-4fbd-94c9-2c73e3dcd81b",
-     "title": "Dear Life Kit: How much advice is too much advice?",
-     "date": "2026-09-21",
-     "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510338/npr.simplecastaudio.com/8ae5a040-e346-4b89-ba6b-625f91f1fbd4/episodes/1c5e9a84-8d04-49e1-b834-055e056dc5e7/audio/128/default.mp3?awCollectionId=8ae5a040-e346-4b89-ba6b-625f91f1fbd4&awEpisodeId=1c5e9a84-8d04-49e1-b834-055e056dc5e7&feed=XkY2SBZJ&t=podcast&e=nx-s1-5973311&p=510338&d=833&size=13338837",
-     "dur": 833,
-     "link": "https://www.npr.org/2026/09/21/nx-s1-5973311/dear-life-kit-how-much-advice-is-too-much-advice",
-     "desc": "In this edition of Dear Life Kit, more wisdom from our vast archives to help you figure out: -Can you bug your friends to do something they're avoiding? -If your partner has a boundary, do you need to go along with it? -Do you need to be on the same page with your partner about junk food? Follow us on Instagram: @nprlifekit Sign up for our newsletter here. Have an episode idea or feedback you want…",
-     "transcript": "https://www.npr.org/transcripts/nx-s1-5973311"
     }
    ]
   },
   "allears": {
    "name": "All Ears English",
    "items": [
+    {
+     "id": "allears:d97f5714-eed6-11f1-814b-0701021d2c84",
+     "title": "AEE 2744: Are You a Day Late and a Dollar Short?",
+     "date": "2026-12-23",
+     "audio": "https://traffic.megaphone.fm/ALLE6519748774.mp3",
+     "dur": 875,
+     "link": "https://www.allearsenglish.com/fluencyscore",
+     "desc": "Want to know your English level? Take our free English-level quiz here to find out what your current English level is.  Do you love All Ears English?  Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featur…",
+     "tx": "9c5cf76df6e153c3"
+    },
     {
      "id": "allears:b9d0fbac-eed6-11f1-a10b-efbbfe7d34ae",
      "title": "AEE 2743: Just a Sec! 4 Ways Native Speakers Use \"Just\"",
@@ -2646,15 +2660,6 @@
      "dur": 1526,
      "link": "https://www.allearsenglish.com/business",
      "desc": "The Business English Course is available for a special price this week only! Speak up with confidence in meetings, impress your colleagues on your next conference call, and build real connections at the office in English. For a limited time, get the course for $199 (regularly $249), or choose Personal Coach for $299 (regularly $399) to get teacher feedback on 12 exercises plus our Live Weekly Q+A.…"
-    },
-    {
-     "id": "allears:235c6c50-c5e2-11f1-8f87-73710dd9efb4",
-     "title": "AEE 2713: Take a Crack at These English Phrases",
-     "date": "2026-10-29",
-     "audio": "https://traffic.megaphone.fm/ALLE4384641420.mp3",
-     "dur": 992,
-     "link": "https://www.allearsenglish.com/business",
-     "desc": "The Business English Course is available for a special price this week only! Speak up with confidence in meetings, impress your colleagues on your next conference call, and build real connections at the office in English. For a limited time, get the course for $199 (regularly $249), or choose Personal Coach for $299 (regularly $399) to get teacher feedback on 12 exercises plus our Live Weekly Q+A.…"
     }
    ]
   },
@@ -2662,13 +2667,23 @@
    "name": "BBC The Archers",
    "items": [
     {
+     "id": "archers:urn:bbc:podcast:m0035ssn",
+     "title": "The Archers · 23/12/2026",
+     "date": "2026-12-23",
+     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0prj2rc.mp3",
+     "dur": 784,
+     "link": "https://www.bbc.co.uk/programmes/m0035ssn",
+     "desc": "Martyn has a festive trick up his sleeve, and the Snells are fast reaching the end of their tether.",
+     "tx": "488447faafa4076c"
+    },
+    {
      "id": "archers:urn:bbc:podcast:m0035ss3",
      "title": "The Archers · 22/12/2026",
      "date": "2026-12-22",
      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0prhqsy.mp3",
      "dur": 790,
      "link": "https://www.bbc.co.uk/programmes/m0035ss3",
-     "desc": "Robert’s Christmas cheer is sorely tested, and will a ceasefire be called at the Dower House?",
+     "desc": "Eddie is hoping to get The Snells’ driveway and gates done today, so that he can get some money to put into Storm’s savings account. Clarrie reminds him that no one expects him to match the thousand pounds that Amber’s parents have given. Amber and George would be happy with a small present. But she’s proud of Eddie’s determination. Leonie is being very demanding and specific with her breakfast sm…",
      "tx": "53f795848510bd34"
     },
     {
@@ -3038,15 +3053,6 @@
      "dur": 791,
      "link": "https://www.bbc.co.uk/programmes/m0033yv2",
      "desc": "At Lower Loxley, the staff prepare for the two-minute silence as Lily says everyone is really excited about the reopening. When Elizabeth says she’s not visiting Vince today, Lily becomes concerned. Freddie swings by the office to ask if there’s anything he could do to help. Lily starts talking about all the insurance paperwork, losing Freddie. He moves onto his ideas for the abattoir and how he w…"
-    },
-    {
-     "id": "archers:urn:bbc:podcast:m0033s7y",
-     "title": "The Archers · 06/11/2026",
-     "date": "2026-11-06",
-     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0phlyjk.mp3",
-     "dur": 780,
-     "link": "https://www.bbc.co.uk/programmes/m0033s7y",
-     "desc": "Elizabeth is visiting her dad’s grave when she bumps into Alan, who asks after Vince. In the hospital, Vince won’t stop messaging Freddie, but Elizabeth says he can’t run the abattoir from his hospital bed. She asks if he’s heard more about the rehabilitation centre. Vince is tired and asks her about Lower Loxley. When Vince shifts uncomfortably, he snaps at her questions asking for her to get a n…"
     }
    ]
   },
