@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-24T00:34:23Z",
+ "updated": "2026-12-25T00:28:07Z",
  "sources": {
   "bbc6": {
    "name": "BBC 6 Minute English",
    "items": [
+    {
+     "id": "bbc6:urn:bbc:podcast:p0pvfs6d",
+     "title": "What makes a good gift?",
+     "date": "2026-12-24",
+     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0pvfnw7.mp3",
+     "dur": 400,
+     "link": "https://www.bbc.co.uk/programmes/p0pvfs6d",
+     "desc": "Do you prefer to get a present you've asked for, or a surprise? Find out why a surprise gift might not be the best idea and learn some useful vocabulary. Becca and Phil talk about giving and receiving gifts for Christmas or any other special event. 6 Minute English now has a VIDEO VERSION! It's the same programme that you know and love, but now you can see us! Watch this podcast here (and find a f…",
+     "transcript": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261224",
+     "tx": "0a7777323a6d2d98"
+    },
     {
      "id": "bbc6:urn:bbc:podcast:p0ptq39n",
      "title": "How to enjoy winter",
@@ -399,16 +410,6 @@
      "link": "https://www.bbc.co.uk/programmes/p0n8vl35",
      "desc": "Weight loss drugs like Ozempic and Mounjaro are modified versions of natural hormones which make us feel full when released into the body. Prof Giles Yeo explains how the drugs, which were originally used to treat diabetes, are now being used for weight loss. Georgie and Neil teach you some useful vocabulary. Read along with this podcast with the free transcript, and practise the vocabulary using …",
      "transcript": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-260326"
-    },
-    {
-     "id": "bbc6:urn:bbc:podcast:p0n7j4vf",
-     "title": "How do we adapt to the cold?",
-     "date": "2026-03-19",
-     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-low/proto/https/vpid/p0n7j0wx.mp3",
-     "dur": 406,
-     "link": "https://www.bbc.co.uk/programmes/p0n7j4vf",
-     "desc": "Where is the coldest place you have ever been? Did you enjoy the experience? Some people don't seem to mind the cold, whereas other people seem to feel it much more strongly and keep themselves wrapped up in as many layers as possible. But why do we feel it in different ways? Phil and Becca discuss this and teach you some new vocabulary. Read along with this podcast with the free transcript, and p…",
-     "transcript": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-260319"
     }
    ]
   },
@@ -1156,6 +1157,17 @@
    "name": "TED Talks Daily",
    "items": [
     {
+     "id": "ted:6b241498da3f9ce27dbb7207",
+     "title": "Is luck random — or can you cultivate it? | Christian Busch (re-release)",
+     "date": "2026-12-24",
+     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b241498da3f9ce27dbb7207/media.mp3",
+     "dur": 945,
+     "link": "https://go.ted.com/christianbusch",
+     "desc": "When the 2025 Los Angeles wildfires destroyed his home and neighborhood, scientist Christian Busch encountered the opposite of serendipity: \"zemblanity,\" or bad luck by design. Drawing on more than a decade of scientific research, he explores how people can navigate unpredictability by adopting a serendipity mindset that transforms setbacks into unexpected new beginnings. He asks: What if good luc…",
+     "transcript": "https://www.ted.com/talks/christian_busch_is_luck_random_or_can_you_cultivate_it/transcript",
+     "tx": "4feed79bda5e2648"
+    },
+    {
      "id": "ted:6b2413e91ed3387c9fe53027",
      "title": "The wildlife sanctuary you can visit from anywhere | Maya Higa (re-release)",
      "date": "2026-12-23",
@@ -1573,22 +1585,21 @@
      "desc": "Composer Lau Noah has a wish for you: someday you'll look back on your life and feel at peace. In a soulful performance that’s part concert, part story hour, she weaves together songs and short fables that celebrate love, friendship and the natural world. Hosted on Acast. See acast.com/privacy for more information.",
      "skip": true,
      "transcript": "https://www.ted.com/talks/lau_noah_a_letter_to_the_end_of_time/transcript"
-    },
-    {
-     "id": "ted:6afc7f5d22c8b5ded545df81",
-     "title": "The “godfather of AI” on the risks that worry him most | Geoffrey Hinton",
-     "date": "2026-11-18",
-     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6afc7f5d22c8b5ded545df81/media.mp3",
-     "dur": 1759,
-     "link": "https://go.ted.com/GeoffreyHinton",
-     "desc": "Geoffrey Hinton helped create the neural networks behind today’s AI, won a Nobel Prize for it — and has spent the years since warning about where it’s headed. In conversation with journalist Nicholas Thompson, Hinton shares the AI risks he’s worried about, sketches out a best-case future for the technology and explores whether or not chatbots have subjective experience. Plus: hear his thoughts on …",
-     "transcript": null
     }
    ]
   },
   "inourtime": {
    "name": "BBC In Our Time",
    "items": [
+    {
+     "id": "inourtime:urn:bbc:podcast:m0034mg5",
+     "title": "Rare Earth Elements",
+     "date": "2026-12-24",
+     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0ppttrr.mp3",
+     "dur": 3412,
+     "link": "https://www.bbc.co.uk/programmes/m0034mg5",
+     "desc": "The group of 17 metals that are vital to our modern world. At the end of the 18th century, a Swedish miner near the village of Ytterby uncovered an unusual rock. The rock contained a substance later known as Yttrium, the first of the ‘rare earth elements’ to be isolated. Rare Earth Elements have become the ‘spice’ of modern industry, and their properties have become essential in the production of …"
+    },
     {
      "id": "inourtime:urn:bbc:podcast:p0pnlrj8",
      "title": "Archive: Christina Rossetti",
@@ -1849,15 +1860,6 @@
      "dur": 2667,
      "link": "https://www.bbc.co.uk/programmes/p0nxf46w",
      "desc": "Misha Glenny delves in to the In Our Time archive to select ten episodes for listeners to revisit. His fourth choice, first released in January 2008, explores how the science of plate tectonics revolutionised our understanding of the planet on which we live. America is getting further away from Europe. This is not a political statement but a geological fact. Just as the Pacific is getting smaller,…"
-    },
-    {
-     "id": "inourtime:urn:bbc:podcast:p0nx109x",
-     "title": "Archive: Hatshepsut",
-     "date": "2026-08-20",
-     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0p07nv6.mp3",
-     "dur": 2878,
-     "link": "https://www.bbc.co.uk/programmes/p0nx109x",
-     "desc": "Misha Glenny delves in to the In Our Time archive to select ten episodes for listeners to revisit. His third choice, first released in November 2014, is the Egyptian pharaoh Hatshepsut, whose name means 'foremost of noble ladies'. She ruled Egypt from about 1479 - 1458 BC and some scholars argue that she was one of the most successful and influential pharaohs. When she came to the throne, Egypt wa…"
     }
    ]
   },
@@ -2286,6 +2288,16 @@
    "name": "All Ears English",
    "items": [
     {
+     "id": "allears:0364eac6-eed7-11f1-aa04-336b1d5310a9",
+     "title": "AEE 2745: Are You Toast? Six Ways to Describe Disaster",
+     "date": "2026-12-24",
+     "audio": "https://traffic.megaphone.fm/ALLE1039797156.mp3",
+     "dur": 1148,
+     "link": "https://www.allearsenglish.com/fluencyscore",
+     "desc": "Want to know your English level? Take our free English-level quiz here to find out what your current English level is.  Do you love All Ears English?  Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featur…",
+     "tx": "1a7b8518f951cac4"
+    },
+    {
      "id": "allears:d97f5714-eed6-11f1-814b-0701021d2c84",
      "title": "AEE 2744: Are You a Day Late and a Dollar Short?",
      "date": "2026-12-23",
@@ -2651,21 +2663,22 @@
      "dur": 1156,
      "link": "https://www.allearsenglish.com/fluencyscore",
      "desc": "Want to know your English level? Take our free English-level quiz here to find out what your current English level is.  Do you love All Ears English?  Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featur…"
-    },
-    {
-     "id": "allears:483f8e30-c5e2-11f1-bace-bb5b7a1a39b5",
-     "title": "AEE: Are You Making This Common Native Speaker Error?",
-     "date": "2026-10-31",
-     "audio": "https://traffic.megaphone.fm/ALLE5890308423.mp3",
-     "dur": 1526,
-     "link": "https://www.allearsenglish.com/business",
-     "desc": "The Business English Course is available for a special price this week only! Speak up with confidence in meetings, impress your colleagues on your next conference call, and build real connections at the office in English. For a limited time, get the course for $199 (regularly $249), or choose Personal Coach for $299 (regularly $399) to get teacher feedback on 12 exercises plus our Live Weekly Q+A.…"
     }
    ]
   },
   "archers": {
    "name": "BBC The Archers",
    "items": [
+    {
+     "id": "archers:urn:bbc:podcast:m0035tqj",
+     "title": "The Archers · 24/12/2026",
+     "date": "2026-12-24",
+     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0pt1qgh.mp3",
+     "dur": 823,
+     "link": "https://www.bbc.co.uk/programmes/m0035tqj",
+     "desc": "Lynda and Robert receive a Christmas Eve bombshell, and Eddie is optimistic about the big day.",
+     "tx": "7260bd890d5fb6c7"
+    },
     {
      "id": "archers:urn:bbc:podcast:m0035ssn",
      "title": "The Archers · 23/12/2026",
@@ -3044,15 +3057,6 @@
      "dur": 766,
      "link": "https://www.bbc.co.uk/programmes/m0033z2h",
      "desc": "Lynda is pitching all the changes her dog field would require to Martyn Gibson. As much as he loves the idea, it’s a business venture and BL will require a share of the profits, and a monthly rent. Lynda is taken back as this wasn’t the plan. Freddie tries to revive his school meals idea from before the attack last year to a very busy Donal. Donal says until Vince says that he wants to do it, he’s…"
-    },
-    {
-     "id": "archers:urn:bbc:podcast:m0033yv2",
-     "title": "The Archers · 08/11/2026",
-     "date": "2026-11-08",
-     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0pl7znx.mp3",
-     "dur": 791,
-     "link": "https://www.bbc.co.uk/programmes/m0033yv2",
-     "desc": "At Lower Loxley, the staff prepare for the two-minute silence as Lily says everyone is really excited about the reopening. When Elizabeth says she’s not visiting Vince today, Lily becomes concerned. Freddie swings by the office to ask if there’s anything he could do to help. Lily starts talking about all the insurance paperwork, losing Freddie. He moves onto his ideas for the abattoir and how he w…"
     }
    ]
   },
