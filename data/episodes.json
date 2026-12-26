@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T00:28:07Z",
+ "updated": "2026-12-26T00:20:05Z",
  "sources": {
   "bbc6": {
    "name": "BBC 6 Minute English",
@@ -417,6 +417,17 @@
    "name": "NPR Short Wave",
    "items": [
     {
+     "id": "shortwave:793d0d24-8577-4941-83da-a9a612a861d8",
+     "title": "AI toys: Why some experts are worried",
+     "date": "2026-12-25",
+     "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/f50b48ae-a9de-417d-95b2-d2e79238ef16/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=f50b48ae-a9de-417d-95b2-d2e79238ef16&feed=F0qJcgXZ&t=podcast&e=nx-s1-6088107&p=510351&d=565&size=9044702",
+     "dur": 565,
+     "link": "https://www.npr.org/2026/12/25/nx-s1-6088107/ai-gift-toy-meat-lab-science",
+     "desc": "Today on Short Wave, two stories that take us into the future. First, there's a slew of new AI companion toys on the market. We’ll hear why some experts warn parents to think twice before buying them for their kids. Plus, a story on meat grown from animal cells, but outside of the animal. If you liked this episode, check out our episode on air taxis . Interested in more futuristic science? Email u…",
+     "transcript": "https://www.npr.org/transcripts/nx-s1-6088107",
+     "tx": "661372147c16fd7a"
+    },
+    {
      "id": "shortwave:6179a63a-bb44-43b8-8bf1-96ef87f24851",
      "title": "How to say goodbye (with science!)",
      "date": "2026-12-23",
@@ -825,22 +836,23 @@
      "link": "https://www.npr.org/2026/10/20/nx-s1-5991784/alien-life-space-planets-nasa",
      "desc": "There are hundreds of billions of stars in the galaxy we live in. Many of them have their own exoplanets. So why haven’t we found proof of alien life yet? And what’s the probability of us contacting or being contacted anyway? That’s exactly what a famous math formula called the Drake Equation tries to answer. It takes into account a whole variety of factors, including the rate at which stars like …",
      "transcript": "https://www.npr.org/transcripts/nx-s1-5991784"
-    },
-    {
-     "id": "shortwave:fed667a4-5fd5-467c-af59-f6ad91ea6b0a",
-     "title": "What the world's leading researchers think about saunas",
-     "date": "2026-10-19",
-     "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/84701610-9737-4496-b60f-4033560b4473/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=84701610-9737-4496-b60f-4033560b4473&feed=F0qJcgXZ&t=podcast&e=nx-s1-5995406&p=510351&d=826&size=13216793",
-     "dur": 826,
-     "link": "https://www.npr.org/2026/10/19/nx-s1-5995406/saunas-health-wellness-thermal",
-     "desc": "Saunas have gone from a Scandinavian tradition to a global wellness phenomenon. But how long should a person endure heat? Do saunas actually work? And if so, what are their benefits? NPR health reporter Will Stone goes as deep as the science will let him to explore the sauna hype waves and find out what happens to our bodies when we step in them. Interested in more about thermal physiology? Email …",
-     "transcript": "https://www.npr.org/transcripts/nx-s1-5995406"
     }
    ]
   },
   "planetmoney": {
    "name": "NPR Planet Money",
    "items": [
+    {
+     "id": "planetmoney:e3c07369-a98a-4c90-a9fe-5cbfb4be51de",
+     "title": "The most economic holiday movie (Classic)",
+     "date": "2026-12-25",
+     "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/80732c8e-ae26-4acd-98b5-0192a41ff5cd/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=80732c8e-ae26-4acd-98b5-0192a41ff5cd&feed=hvWWWzRv&t=podcast&e=nx-s1-6090506&p=510289&d=1446&size=23143720",
+     "dur": 1446,
+     "link": "https://www.npr.org/2026/12/25/nx-s1-6090506/wonderful-life-bank-run-movie-club",
+     "desc": "Go to: donate.npr.org to give to NPR plus.npr.org to join NPR+ for bonus episodes. Hee-haw! Today on the show, Kenny Malone, Wailin Wong, and Willa Rubin watch Frank Capra's 1946 classic 'It's A Wonderful Life' with some very Planet Money commentary celebrating that this just might be the most economic holiday movie of all time. Get ready for: CPI adjustments, how a copyright lapse helped make the…",
+     "transcript": "https://www.npr.org/transcripts/nx-s1-6090506",
+     "tx": "f749cb823ada4eb1"
+    },
     {
      "id": "planetmoney:06fed2ca-9c53-491e-9848-bd9b2e4f80a9",
      "title": "The Santa Suit (update)",
@@ -1140,22 +1152,23 @@
      "link": "https://www.npr.org/2026/09/16/nx-s1-5970391/margin-calls-sports-betting-investing",
      "desc": "Margin borrowing and sports gambling “investments” are both on the rise! Today on the show, two stories from Planet Money’s daily podcast The Indicator about the ways investing is changing, and getting riskier. According to one study, more than half of Gen Zers are using investment dollars for sports gambling. On average, this is not a smart strategy for the long term. It might be that sports bett…",
      "transcript": "https://www.npr.org/transcripts/nx-s1-5970391"
-    },
-    {
-     "id": "planetmoney:e4a2224f-f462-445a-9401-ad628eaee491",
-     "title": "The loan at the heart of a new foreclosure crisis",
-     "date": "2026-09-11",
-     "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/295e4ef9-a287-4ab7-ad1c-8198129dccd2/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=295e4ef9-a287-4ab7-ad1c-8198129dccd2&feed=hvWWWzRv&t=podcast&e=nx-s1-5966574&p=510289&d=1749&size=27996248",
-     "dur": 1749,
-     "link": "https://www.npr.org/2026/09/11/nx-s1-5966574/baltimore-foreclosure-crisis-dscr-loan",
-     "desc": "There is a new type of loan that is sweeping through the country right now. It’s advertised as a super quick and super easy way to get a mortgage to buy a home. In recent years, Wall Street has been funneling billions of dollars into these loans. But these loans are also raising questions. Are they a financial innovation that’s helping the housing market? Or ... a sign that Wall Street might be fo…",
-     "transcript": "https://www.npr.org/transcripts/nx-s1-5966574"
     }
    ]
   },
   "ted": {
    "name": "TED Talks Daily",
    "items": [
+    {
+     "id": "ted:6b2414e4da3f9ce27dbb7208",
+     "title": "You know this song (but the orchestra doesn't) | Jacob Collier and VSO School of Music Orchestra",
+     "date": "2026-12-25",
+     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b2414e4da3f9ce27dbb7208/media.mp3",
+     "dur": 1064,
+     "link": "https://go.ted.com/allyouneedislove",
+     "desc": "Jacob Collier walks onstage to conduct an orchestra ... but none of the musicians know what song they're about to play. In a joyful experiment in live music-making, Collier pieces together an iconic song with the VSO School of Music Orchestra (and a little help from the audience in the TED Theater). Turns out, all you need is some improvisational magic. (This episode originally aired in June 2026.…",
+     "skip": true,
+     "transcript": "https://www.ted.com/talks/jacob_collier_and_vso_school_of_music_orchestra_you_know_this_song_but_the_orchestra_doesn_t/transcript"
+    },
     {
      "id": "ted:6b241498da3f9ce27dbb7207",
      "title": "Is luck random — or can you cultivate it? | Christian Busch (re-release)",
@@ -1574,17 +1587,6 @@
      "desc": "AI data centers are popping up across the US — and the people living next to them are increasingly upset. Brian Janous, whose company finds land for some of the biggest data centers, hears those objections firsthand. He proposes a solution that would change who benefits from the AI boom, putting a bigger share of the wealth directly into the hands of local communities. Hosted on Acast. See acast.c…",
      "transcript": null,
      "tx": "6163c8ee52679c01"
-    },
-    {
-     "id": "ted:6aff1debc1a867006b449928",
-     "title": "A letter to the end of time | Lau Noah",
-     "date": "2026-11-19",
-     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6aff1debc1a867006b449928/media.mp3",
-     "dur": 1184,
-     "link": "https://go.ted.com/launoah",
-     "desc": "Composer Lau Noah has a wish for you: someday you'll look back on your life and feel at peace. In a soulful performance that’s part concert, part story hour, she weaves together songs and short fables that celebrate love, friendship and the natural world. Hosted on Acast. See acast.com/privacy for more information.",
-     "skip": true,
-     "transcript": "https://www.ted.com/talks/lau_noah_a_letter_to_the_end_of_time/transcript"
     }
    ]
   },
@@ -1866,6 +1868,17 @@
   "lifekit": {
    "name": "NPR Life Kit",
    "items": [
+    {
+     "id": "lifekit:c40923e5-09f3-4d59-9509-e2ce65b91530",
+     "title": "How to slow down and reflect ahead of 2027",
+     "date": "2026-12-25",
+     "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510338/npr.simplecastaudio.com/8ae5a040-e346-4b89-ba6b-625f91f1fbd4/episodes/583712d6-f6f7-4f7d-b8f9-c916704f4ab2/audio/128/default.mp3?awCollectionId=8ae5a040-e346-4b89-ba6b-625f91f1fbd4&awEpisodeId=583712d6-f6f7-4f7d-b8f9-c916704f4ab2&feed=XkY2SBZJ&t=podcast&e=nx-s1-6088973&p=510338&d=1170&size=18735065",
+     "dur": 1170,
+     "link": "https://www.npr.org/2026/12/25/nx-s1-6088973/how-to-slow-down-and-reflect-ahead-of-2027",
+     "desc": "The week between Christmas and New Year’s Day is a good time to check in with yourself and take stock of the year. Reporter Kyle Norris talks with Buddhist Lama Rod Owens about how to get reflective during this time. Plus, a creative exercise to help you look back from cartoonist Nicole J. Georges. This episode originally published Dec. 26, 2023. Sign up for our four-week newsletter series: Life K…",
+     "transcript": "https://www.npr.org/transcripts/nx-s1-6088973",
+     "tx": "30a390bcb8700227"
+    },
     {
      "id": "lifekit:fa2b81b7-9c21-4e95-82c8-15453b467b66",
      "title": "We all die. How to talk about it",
@@ -2271,16 +2284,6 @@
      "link": "https://www.npr.org/2026/09/23/nx-s1-5978750/beat-performance-anxiety-with-these-quick-tips",
      "desc": "Whether it’s before a big race, during a job interview, or after meeting a new friend, performance anxiety can feel impossible to beat. So what if you talked to it instead? Certified mental performance coach and author of The Confidence Habit Cindra Kamphoff shares tips to tackle performance anxiety from within. Follow us on Instagram: @nprlifekit Sign up for our newsletter here. Have an episode i…",
      "transcript": "https://www.npr.org/transcripts/nx-s1-5978750"
-    },
-    {
-     "id": "lifekit:a2e087f5-3aa8-4116-b4a3-106d62361bac",
-     "title": "Is IVF actually right for you?",
-     "date": "2026-09-22",
-     "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510338/npr.simplecastaudio.com/8ae5a040-e346-4b89-ba6b-625f91f1fbd4/episodes/0d03ccfc-8ad4-4d0b-b472-8ffca88a9cf1/audio/128/default.mp3?awCollectionId=8ae5a040-e346-4b89-ba6b-625f91f1fbd4&awEpisodeId=0d03ccfc-8ad4-4d0b-b472-8ffca88a9cf1&feed=XkY2SBZJ&t=podcast&e=nx-s1-5977062&p=510338&d=1455&size=23286222",
-     "dur": 1455,
-     "link": "https://www.npr.org/2026/09/22/nx-s1-5977062/is-ivf-actually-right-for-you",
-     "desc": "Interested in having a baby outside of the bedroom? In vitro fertilization is just one of many options on the reproductive technology table. This episode, Life Kit reporter Andee Tagle shares how to choose the right conception method for you -- from planning out your timeline to the financial and legal questions you should ask. Follow us on Instagram: @nprlifekit Sign up for our newsletter here. H…",
-     "transcript": "https://www.npr.org/transcripts/nx-s1-5977062"
     }
    ]
   },
@@ -2670,13 +2673,23 @@
    "name": "BBC The Archers",
    "items": [
     {
+     "id": "archers:urn:bbc:podcast:m0035tr3",
+     "title": "The Archers · 25/12/2026",
+     "date": "2026-12-25",
+     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0pt1qhx.mp3",
+     "dur": 818,
+     "link": "https://www.bbc.co.uk/programmes/m0035tr3",
+     "desc": "Writer: Keri Davies Director: Rosemary Watts Editor: Jeremy Howe Lilian Bellamy … Sunny Ormonde Justin Elliott … Simon Williams Martyn Gibson … Jon Glover Clarrie Grundy … Heather Bell Eddie Grundy … Trevor Harrison Lynda Snell … Carole Boyd Robert Snell … Michael Bertenshaw Leonie Snell … Jasmine Hyde James Bellamy … Roger May",
+     "tx": "81d30bb76ed726b5"
+    },
+    {
      "id": "archers:urn:bbc:podcast:m0035tqj",
      "title": "The Archers · 24/12/2026",
      "date": "2026-12-24",
      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0pt1qgh.mp3",
      "dur": 823,
      "link": "https://www.bbc.co.uk/programmes/m0035tqj",
-     "desc": "Lynda and Robert receive a Christmas Eve bombshell, and Eddie is optimistic about the big day.",
+     "desc": "Using his new landscaping supplier, Eddie is able to get Robert and Lynda’s new gates delivered and fitted. He reveals that he needed the money for a special present for Storm. Lynda’s emotional – she’s received a pawprint in a card from Monty’s new owner. Leonie is thoughtful. She feels her life is shallow and being in the countryside helps. She needs more purpose, especially with Mungo at school…",
      "tx": "7260bd890d5fb6c7"
     },
     {
@@ -2686,7 +2699,7 @@
      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0prj2rc.mp3",
      "dur": 784,
      "link": "https://www.bbc.co.uk/programmes/m0035ssn",
-     "desc": "Martyn has a festive trick up his sleeve, and the Snells are fast reaching the end of their tether.",
+     "desc": "James asks an irritated Justin what is for lunch. Justin reminds him where the kitchen is to prepare his own. Justin’s attempts at sarcasm haven’t worked so far on Lilian’s incompetent son. Robert arrives with a letter from Leonie. It’s a formally written note showing intention to dissolve her marriage to James and that she will be changing the locks. James thinks it’s written by A.I., dressing up…",
      "tx": "488447faafa4076c"
     },
     {
@@ -3048,15 +3061,6 @@
      "dur": 791,
      "link": "https://www.bbc.co.uk/programmes/m0033z5z",
      "desc": "At The Stables, Harrison is trying to find a clean bowl and questions if it annoys Lily that neither of her flatmates can use a dishwasher. Lily says Grey Gables are asking when she’ll be back, but she’s still needed at Lower Loxley. Harrison says the milk is off and invites Lily over to his. Lily is not comfortable, even with Fallon out working. Josh emerges half-dressed from the lounge to their …"
-    },
-    {
-     "id": "archers:urn:bbc:podcast:m0033z2h",
-     "title": "The Archers · 09/11/2026",
-     "date": "2026-11-09",
-     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0pl977b.mp3",
-     "dur": 766,
-     "link": "https://www.bbc.co.uk/programmes/m0033z2h",
-     "desc": "Lynda is pitching all the changes her dog field would require to Martyn Gibson. As much as he loves the idea, it’s a business venture and BL will require a share of the profits, and a monthly rent. Lynda is taken back as this wasn’t the plan. Freddie tries to revive his school meals idea from before the attack last year to a very busy Donal. Donal says until Vince says that he wants to do it, he’s…"
     }
    ]
   },
