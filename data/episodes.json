@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T00:20:05Z",
+ "updated": "2026-12-26T23:50:45Z",
  "sources": {
   "bbc6": {
    "name": "BBC 6 Minute English",
@@ -1159,6 +1159,17 @@
    "name": "TED Talks Daily",
    "items": [
     {
+     "id": "ted:6b2415f3da3f9ce27dbb7209",
+     "title": "The award for best comedy wildlife photo goes to... | Tom Sullam (re-release)",
+     "date": "2026-12-26",
+     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b2415f3da3f9ce27dbb7209/media.mp3",
+     "dur": 917,
+     "link": "https://go.ted.com/tomsullam",
+     "desc": "Where's the best free comedy show in town? Tom Sullam, cofounder of the annual Comedy Wildlife Photography Awards, shares hilarious animal photos that dissolve the distance between humans and nature. The result? A joyful case for caring about what we're at risk of losing. (This episode originally aired in March 2026.) Hosted on Acast. See acast.com/privacy for more information.",
+     "transcript": "https://www.ted.com/talks/tom_sullam_the_award_for_best_comedy_wildlife_photo_goes_to/transcript",
+     "tx": "a8870df0cbef974c"
+    },
+    {
      "id": "ted:6b2414e4da3f9ce27dbb7208",
      "title": "You know this song (but the orchestra doesn't) | Jacob Collier and VSO School of Music Orchestra",
      "date": "2026-12-25",
@@ -1576,17 +1587,6 @@
      "link": "https://go.ted.com/FabiolaReyna",
      "desc": "For guitarist and TED Fellow Fabiola Reyna, music is first and foremost a way of connecting — to ourselves, our ancestors and each other. They take us inside their creative process, discussing why great music starts with intuition, how they turned love and grief into an album and how they’re building space for people who feel stuck between cultures. Hosted on Acast. See acast.com/privacy for more …",
      "transcript": null
-    },
-    {
-     "id": "ted:6afdeb0309ab149ef043dc8e",
-     "title": "Who should profit when AI comes to town? |  Brian Janous",
-     "date": "2026-11-20",
-     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6afdeb0309ab149ef043dc8e/media.mp3",
-     "dur": 837,
-     "link": "https://go.ted.com/BrianJanous",
-     "desc": "AI data centers are popping up across the US — and the people living next to them are increasingly upset. Brian Janous, whose company finds land for some of the biggest data centers, hears those objections firsthand. He proposes a solution that would change who benefits from the AI boom, putting a bigger share of the wealth directly into the hands of local communities. Hosted on Acast. See acast.c…",
-     "transcript": null,
-     "tx": "6163c8ee52679c01"
     }
    ]
   },
@@ -2291,6 +2291,15 @@
    "name": "All Ears English",
    "items": [
     {
+     "id": "allears:231bc6c8-eed7-11f1-82ec-aff428b5d2b6",
+     "title": "AEE: Let Esther Bruhl Cure Your Pronunciation Woes",
+     "date": "2026-12-26",
+     "audio": "https://traffic.megaphone.fm/ALLE6444794148.mp3",
+     "dur": 1530,
+     "link": "https://www.allearsenglish.com/fluencyscore",
+     "desc": "Want to know your English level? Take our free English-level quiz here to find out what your current English level is.  Do you love All Ears English?  Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featur…"
+    },
+    {
      "id": "allears:0364eac6-eed7-11f1-aa04-336b1d5310a9",
      "title": "AEE 2745: Are You Toast? Six Ways to Describe Disaster",
      "date": "2026-12-24",
@@ -2657,15 +2666,6 @@
      "dur": 1119,
      "link": "https://www.allearsenglish.com/fluencyscore",
      "desc": "Want to know your English level? Take our free English-level quiz here to find out what your current English level is.  Do you love All Ears English?  Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featur…"
-    },
-    {
-     "id": "allears:ef20a02a-cab2-11f1-9d1f-73d2d6d147ed",
-     "title": "AEE 2714: Have You Learned English From a Beloved Teacher?",
-     "date": "2026-11-02",
-     "audio": "https://traffic.megaphone.fm/ALLE6466342240.mp3",
-     "dur": 1156,
-     "link": "https://www.allearsenglish.com/fluencyscore",
-     "desc": "Want to know your English level? Take our free English-level quiz here to find out what your current English level is.  Do you love All Ears English?  Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featur…"
     }
    ]
   },
@@ -2679,7 +2679,7 @@
      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0pt1qhx.mp3",
      "dur": 818,
      "link": "https://www.bbc.co.uk/programmes/m0035tr3",
-     "desc": "Writer: Keri Davies Director: Rosemary Watts Editor: Jeremy Howe Lilian Bellamy … Sunny Ormonde Justin Elliott … Simon Williams Martyn Gibson … Jon Glover Clarrie Grundy … Heather Bell Eddie Grundy … Trevor Harrison Lynda Snell … Carole Boyd Robert Snell … Michael Bertenshaw Leonie Snell … Jasmine Hyde James Bellamy … Roger May",
+     "desc": "Justin’s furious to receive a 6am alarm call from Martyn calling him to come and cook. It wakes Lilian too, giving Justin the opportunity to give her his replacement gift – tickets to see Cinderella at Felpersham Arts Centre. Lilian is surprised to see Leonie and James reunited in her kitchen and they fill her in on their relocation plans. Lynda and Robert pass champagne to their chefs and toast t…",
      "tx": "81d30bb76ed726b5"
     },
     {
