@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T23:50:45Z",
+ "updated": "2026-12-28T00:05:28Z",
  "sources": {
   "bbc6": {
    "name": "BBC 6 Minute English",
@@ -1159,6 +1159,16 @@
    "name": "TED Talks Daily",
    "items": [
     {
+     "id": "ted:6b241660da3f9ce27dbb720a",
+     "title": "Our last, best chance to cool the Earth | Bill McKibben (re-release)",
+     "date": "2026-12-27",
+     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b241660da3f9ce27dbb720a/media.mp3",
+     "dur": 2202,
+     "link": "https://go.ted.com/billmckibben",
+     "desc": "We're living through oil wars, wildfire smoke and extreme weather driven by a warming planet. But environmentalist Bill McKibben says one thing is finally going right: the price of clean energy has plunged, making it cheaper than ever to power the world without burning fossil fuels. He breaks down how energy from the sun became the best option on Earth — and why this narrow window of time may be o…",
+     "transcript": "https://www.ted.com/talks/bill_mckibben_our_last_best_chance_to_cool_the_earth/transcript"
+    },
+    {
      "id": "ted:6b2415f3da3f9ce27dbb7209",
      "title": "The award for best comedy wildlife photo goes to... | Tom Sullam (re-release)",
      "date": "2026-12-26",
@@ -1576,16 +1586,6 @@
      "link": "https://audiocollective.ted.com/",
      "desc": "The proliferation of dating apps have people thinking romance is dead. But is that what romance really is? In today’s Sunday Pick, we bring you another episode of the TED podcast, Corner Piece , where host Melissa sets out to discover the true definition of romance, and if it’s even achievable in modern life. She interviews Professor Carrie Jenkins to understand the biological and social foundatio…",
      "skip": true,
-     "transcript": null
-    },
-    {
-     "id": "ted:6b00794904470b737a38a15a",
-     "title": "Why intuition is the heart of music | Fabiola Reyna",
-     "date": "2026-11-21",
-     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b00794904470b737a38a15a/media.mp3",
-     "dur": 2185,
-     "link": "https://go.ted.com/FabiolaReyna",
-     "desc": "For guitarist and TED Fellow Fabiola Reyna, music is first and foremost a way of connecting — to ourselves, our ancestors and each other. They take us inside their creative process, discussing why great music starts with intuition, how they turned love and grief into an album and how they’re building space for people who feel stuck between cultures. Hosted on Acast. See acast.com/privacy for more …",
      "transcript": null
     }
    ]
@@ -2673,6 +2673,16 @@
    "name": "BBC The Archers",
    "items": [
     {
+     "id": "archers:urn:bbc:podcast:m0035ttq",
+     "title": "The Archers · 27/12/2026",
+     "date": "2026-12-27",
+     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0pt5hvs.mp3",
+     "dur": 789,
+     "link": "https://www.bbc.co.uk/programmes/m0035ttq",
+     "desc": "Keira offers some encouragement, and Tracy has reservations.",
+     "tx": "2257163c2937c513"
+    },
+    {
      "id": "archers:urn:bbc:podcast:m0035tr3",
      "title": "The Archers · 25/12/2026",
      "date": "2026-12-25",
@@ -3052,15 +3062,6 @@
      "dur": 788,
      "link": "https://www.bbc.co.uk/programmes/m0033zgv",
      "desc": "Alan spots Eddie in the community orchard, it’s looking better after the village’s help. Eddie confesses he can’t see the orchard getting back up to what it was. Alan tries to comfort him. Lynda spots them and says it’s good to see them hard at work. Alan is impressed with Eddie literally bolting a branch back together. Lynda laments the poetry readings Alan organised falling through. Alan leaves …"
-    },
-    {
-     "id": "archers:urn:bbc:podcast:m0033z5z",
-     "title": "The Archers · 10/11/2026",
-     "date": "2026-11-10",
-     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0pldm11.mp3",
-     "dur": 791,
-     "link": "https://www.bbc.co.uk/programmes/m0033z5z",
-     "desc": "At The Stables, Harrison is trying to find a clean bowl and questions if it annoys Lily that neither of her flatmates can use a dishwasher. Lily says Grey Gables are asking when she’ll be back, but she’s still needed at Lower Loxley. Harrison says the milk is off and invites Lily over to his. Lily is not comfortable, even with Fallon out working. Josh emerges half-dressed from the lounge to their …"
     }
    ]
   },
