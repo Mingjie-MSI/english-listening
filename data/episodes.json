@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T00:05:28Z",
+ "updated": "2026-12-29T03:05:50Z",
  "sources": {
   "bbc6": {
    "name": "BBC 6 Minute English",
@@ -417,6 +417,17 @@
    "name": "NPR Short Wave",
    "items": [
     {
+     "id": "shortwave:b6260942-09d9-4230-b7d2-f3d2a5de12e5",
+     "title": "What happens to your body under anaesthesia?",
+     "date": "2026-12-28",
+     "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/4b5b9861-1080-4c4e-bae1-478a28240c89/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=4b5b9861-1080-4c4e-bae1-478a28240c89&feed=F0qJcgXZ&t=podcast&e=nx-s1-6089098&p=510351&d=838&size=13417787",
+     "dur": 838,
+     "link": "https://www.npr.org/2026/12/28/nx-s1-6089098/body-medical-science-anesthesia-surgery",
+     "desc": "We’re taking a trip to the operating room… and going under. That’s right, we’re going back to a 2025 episode exploring the science of anaesthesia – with Dr. Alopi Patel as our guide. She walks us through the origins of the practice, explains the difference between different anaesthetics and tells us what’s really going on in your body when all this is occurring. If you liked this episode, check ou…",
+     "transcript": "https://www.npr.org/transcripts/nx-s1-6089098",
+     "tx": "6dd1b676be8a0fba"
+    },
+    {
      "id": "shortwave:793d0d24-8577-4941-83da-a9a612a861d8",
      "title": "AI toys: Why some experts are worried",
      "date": "2026-12-25",
@@ -826,16 +837,6 @@
      "link": "https://www.npr.org/2026/10/21/nx-s1-5953066/fall-allergies-pollen-trees-asthma",
      "desc": "Trees provide shade and clean air in congested cities, so planting more of them seems like a straightforward solution. But trees also produce a natural pollutant— pollen. In this episode, producer Juan Diego Ramirez reports on the link between growing urban canopies and allergy exposure, and what you can do to protect yourself. Interested in more health stories? Email us your question at shortwave…",
      "transcript": "https://www.npr.org/transcripts/nx-s1-5953066"
-    },
-    {
-     "id": "shortwave:ac157442-53ea-4afb-b5f8-8800fec6d29d",
-     "title": "What are the odds we're not alone in the universe?",
-     "date": "2026-10-20",
-     "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/22d170a0-3466-44ca-831b-70ca1b0d34c3/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=22d170a0-3466-44ca-831b-70ca1b0d34c3&feed=F0qJcgXZ&t=podcast&e=nx-s1-5991784&p=510351&d=895&size=14325596",
-     "dur": 895,
-     "link": "https://www.npr.org/2026/10/20/nx-s1-5991784/alien-life-space-planets-nasa",
-     "desc": "There are hundreds of billions of stars in the galaxy we live in. Many of them have their own exoplanets. So why haven’t we found proof of alien life yet? And what’s the probability of us contacting or being contacted anyway? That’s exactly what a famous math formula called the Drake Equation tries to answer. It takes into account a whole variety of factors, including the rate at which stars like …",
-     "transcript": "https://www.npr.org/transcripts/nx-s1-5991784"
     }
    ]
   },
@@ -1158,6 +1159,17 @@
   "ted": {
    "name": "TED Talks Daily",
    "items": [
+    {
+     "id": "ted:6b2416b3da3f9ce27dbb720b",
+     "title": "Is AI turning us all into the same person? | Sandra Matz (re-release)",
+     "date": "2026-12-28",
+     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b2416b3da3f9ce27dbb720b/media.mp3",
+     "dur": 1030,
+     "link": "https://go.ted.com/sandramatz",
+     "desc": "When you need to make a decision, you might turn to AI for advice. But what happens when you let algorithms decide more and more things for you? Computational social scientist Sandra Matz reveals how AI models limit what you see, discover and try, subtly flattening what makes you unique. Hear her tips for how to use AI to fuel your curiosity and expand your world instead. (This episode originally …",
+     "transcript": "https://www.ted.com/talks/sandra_matz_is_ai_turning_us_all_into_the_same_person/transcript",
+     "tx": "70d77ad4aef750e6"
+    },
     {
      "id": "ted:6b241660da3f9ce27dbb720a",
      "title": "Our last, best chance to cool the Earth | Bill McKibben (re-release)",
@@ -1576,23 +1588,21 @@
      "desc": "Government is slow at solving problems — and technologist Li Hongyi wants to fix that. In a quick talk, he introduces his experimental team in the Singaporean government, which visits schools, hospitals, fire stations and communities with one goal: to find problems and prototype solutions. Check out some real-world examples that prove government can be faster, cheaper and more effective. Hosted on…",
      "transcript": null,
      "tx": "399bdfee61960385"
-    },
-    {
-     "id": "ted:6b007e1204470b737a38a15b",
-     "title": "Sunday Pick: Romance is dead, long live romance | from Corner Piece",
-     "date": "2026-11-22",
-     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b007e1204470b737a38a15b/media.mp3",
-     "dur": 2629,
-     "link": "https://audiocollective.ted.com/",
-     "desc": "The proliferation of dating apps have people thinking romance is dead. But is that what romance really is? In today’s Sunday Pick, we bring you another episode of the TED podcast, Corner Piece , where host Melissa sets out to discover the true definition of romance, and if it’s even achievable in modern life. She interviews Professor Carrie Jenkins to understand the biological and social foundatio…",
-     "skip": true,
-     "transcript": null
     }
    ]
   },
   "inourtime": {
    "name": "BBC In Our Time",
    "items": [
+    {
+     "id": "inourtime:urn:bbc:podcast:p0pqlp2s",
+     "title": "Archive: Silicon",
+     "date": "2026-12-28",
+     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0pqlppm.mp3",
+     "dur": 3207,
+     "link": "https://www.bbc.co.uk/programmes/p0pqlp2s",
+     "desc": "Silicon is one of the most abundant elements in the earth’s crust. Its presence has a great impact on our atmosphere, and our technology. In this archive episode, first broadcast in March 2026, Misha Glenny and guests discuss the physics, biology and chemistry of the element silicon which is at the heart of some of the most useful and beautiful objects on the planet. While it is still being create…"
+    },
     {
      "id": "inourtime:urn:bbc:podcast:m0034mg5",
      "title": "Rare Earth Elements",
@@ -1853,21 +1863,23 @@
      "dur": 3063,
      "link": "https://www.bbc.co.uk/programmes/p0nxnf0t",
      "desc": "Misha Glenny delves in to the In Our Time archive to select ten episodes for listeners to revisit. His fifth choice, first released in May 2024, is the Empress Dowager Cixi, the woman who, for almost fifty years, was the most powerful figure in the Chinese court. Cixi (1835-1908) started out at court as one of the Emperor's many concubines, yet was the only one who gave him a son to succeed him an…"
-    },
-    {
-     "id": "inourtime:urn:bbc:podcast:p0nxf46w",
-     "title": "Archive: Plate Tectonics",
-     "date": "2026-08-27",
-     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0p09f1b.mp3",
-     "dur": 2667,
-     "link": "https://www.bbc.co.uk/programmes/p0nxf46w",
-     "desc": "Misha Glenny delves in to the In Our Time archive to select ten episodes for listeners to revisit. His fourth choice, first released in January 2008, explores how the science of plate tectonics revolutionised our understanding of the planet on which we live. America is getting further away from Europe. This is not a political statement but a geological fact. Just as the Pacific is getting smaller,…"
     }
    ]
   },
   "lifekit": {
    "name": "NPR Life Kit",
    "items": [
+    {
+     "id": "lifekit:b2e5f5a6-3887-46ac-b8ae-6d620caa70e9",
+     "title": "2027 is around the corner. Why don’t you try again?",
+     "date": "2026-12-28",
+     "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510338/npr.simplecastaudio.com/8ae5a040-e346-4b89-ba6b-625f91f1fbd4/episodes/44fbc2ad-6458-444e-9ad9-e7f2cc3da433/audio/128/default.mp3?awCollectionId=8ae5a040-e346-4b89-ba6b-625f91f1fbd4&awEpisodeId=44fbc2ad-6458-444e-9ad9-e7f2cc3da433&feed=XkY2SBZJ&t=podcast&e=nx-s1-6085716&p=510338&d=862&size=13795622",
+     "dur": 862,
+     "link": "https://www.npr.org/2026/12/28/nx-s1-6085716/2027-is-around-the-corner-why-dont-you-try-again",
+     "desc": "This year, instead of picking a brand-new resolution, consider picking up a goal you abandoned in the past. There’s a reason that learning a new language or strength training is still on your mind. In this episode of Life Kit, we talk with experts to help you find your “why,” guide you through questions to ask yourself and make your goal specific and measurable so this time will be different. Sign…",
+     "transcript": "https://www.npr.org/transcripts/nx-s1-6085716",
+     "tx": "16993fc74be6ea86"
+    },
     {
      "id": "lifekit:c40923e5-09f3-4d59-9509-e2ce65b91530",
      "title": "How to slow down and reflect ahead of 2027",
@@ -2274,22 +2286,21 @@
      "link": "https://www.npr.org/2026/09/28/nx-s1-5978933/a-head-to-toe-check-in-for-your-health",
      "desc": "Fall is officially here. Why not use this new season as a chance to check in with your health? This episode of Life Kit, medical professionals share advice to help you care for your ears, eyes, teeth, feet and skin. We hope these tips leave you feeling healthy and strong. This episode was originally published on Sept. 4, 2025. Follow us on Instagram: @nprlifekit Sign up for our newsletter here. Ha…",
      "transcript": "https://www.npr.org/transcripts/nx-s1-5978933"
-    },
-    {
-     "id": "lifekit:bb868bf6-4419-4551-9b2a-da438d17e33a",
-     "title": "Beat performance anxiety with these quick tips",
-     "date": "2026-09-24",
-     "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510338/npr.simplecastaudio.com/8ae5a040-e346-4b89-ba6b-625f91f1fbd4/episodes/01b6c449-2b05-4f3c-85fc-86221e88f2f1/audio/128/default.mp3?awCollectionId=8ae5a040-e346-4b89-ba6b-625f91f1fbd4&awEpisodeId=01b6c449-2b05-4f3c-85fc-86221e88f2f1&feed=XkY2SBZJ&t=podcast&e=nx-s1-5978750&p=510338&d=959&size=15360880",
-     "dur": 959,
-     "link": "https://www.npr.org/2026/09/23/nx-s1-5978750/beat-performance-anxiety-with-these-quick-tips",
-     "desc": "Whether it’s before a big race, during a job interview, or after meeting a new friend, performance anxiety can feel impossible to beat. So what if you talked to it instead? Certified mental performance coach and author of The Confidence Habit Cindra Kamphoff shares tips to tackle performance anxiety from within. Follow us on Instagram: @nprlifekit Sign up for our newsletter here. Have an episode i…",
-     "transcript": "https://www.npr.org/transcripts/nx-s1-5978750"
     }
    ]
   },
   "allears": {
    "name": "All Ears English",
    "items": [
+    {
+     "id": "allears:c760186c-f2cc-11f1-a833-0f6f3e8d7996",
+     "title": "AEE 2746: How Much Should You Tip in the U.S.?",
+     "date": "2026-12-28",
+     "audio": "https://traffic.megaphone.fm/ALLE4711426289.mp3",
+     "dur": 1435,
+     "link": "https://www.allearsenglish.com/fluencyscore",
+     "desc": "Want to know your English level? Take our free English-level quiz here to find out what your current English level is.  Do you love All Ears English?  Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featur…"
+    },
     {
      "id": "allears:231bc6c8-eed7-11f1-82ec-aff428b5d2b6",
      "title": "AEE: Let Esther Bruhl Cure Your Pronunciation Woes",
@@ -2657,15 +2668,6 @@
      "dur": 1113,
      "link": "https://www.allearsenglish.com/fluencyscore",
      "desc": "Want to know your English level? Take our free English-level quiz here to find out what your current English level is.  Do you love All Ears English?  Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featur…"
-    },
-    {
-     "id": "allears:11b283f6-cab3-11f1-815b-0f86da34f552",
-     "title": "AEE 2715: Giving Up on English? Hang on Now!",
-     "date": "2026-11-03",
-     "audio": "https://traffic.megaphone.fm/ALLE5623637822.mp3",
-     "dur": 1119,
-     "link": "https://www.allearsenglish.com/fluencyscore",
-     "desc": "Want to know your English level? Take our free English-level quiz here to find out what your current English level is.  Do you love All Ears English?  Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featur…"
     }
    ]
   },
@@ -2673,13 +2675,23 @@
    "name": "BBC The Archers",
    "items": [
     {
+     "id": "archers:urn:bbc:podcast:m0035tvg",
+     "title": "The Archers · 28/12/2026",
+     "date": "2026-12-28",
+     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0pt5hxb.mp3",
+     "dur": 788,
+     "link": "https://www.bbc.co.uk/programmes/m0035tvg",
+     "desc": "Akram’s at Meadow Farm to fix Esme’s water trough. Keira arrives, telling Esme that her grandpa has been trying to reach her for a few weeks now about a Tumble Tussock tree. Esme is unwilling to let Eddie dig up her orchard or give away her saplings, as they’re the last trees her dad planted before he died. Keira explains that Tumble Tussocks are part of the Grundy family’s history and they want t…",
+     "tx": "5f12fc28f869c619"
+    },
+    {
      "id": "archers:urn:bbc:podcast:m0035ttq",
      "title": "The Archers · 27/12/2026",
      "date": "2026-12-27",
      "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0pt5hvs.mp3",
      "dur": 789,
      "link": "https://www.bbc.co.uk/programmes/m0035ttq",
-     "desc": "Keira offers some encouragement, and Tracy has reservations.",
+     "desc": "Neil and Jazzer are using Chelsea’s horsebox to transport the new garden fence panels. Jazzer plots to give Helen the worst side of the panels for being an annoying neighbour. After installing the panels, Neil warns Jazzer and Tracy that Helen won’t be pleased she’s ended up with the bad side and may rip them out. Jazzer says Helen wouldn’t do that as she’d be destroying a piece of art – he’s had …",
      "tx": "2257163c2937c513"
     },
     {
@@ -3053,15 +3065,6 @@
      "dur": 773,
      "link": "https://www.bbc.co.uk/programmes/m003418l",
      "desc": "Early at Lower Loxley, Elizabeth bumps into Freddie who is leaving for work. She makes a comment about Vince’s experienced staff which bristles Freddie. At the Abattoir, Donal is looking for a solution to their excess meat from Freddie who has only left messages with a local procurement manager. Later, Freddie calls Vince with the good news, his idea has worked and Freddie has got a new contract t…"
-    },
-    {
-     "id": "archers:urn:bbc:podcast:m0033zgv",
-     "title": "The Archers · 11/11/2026",
-     "date": "2026-11-11",
-     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0plf52h.mp3",
-     "dur": 788,
-     "link": "https://www.bbc.co.uk/programmes/m0033zgv",
-     "desc": "Alan spots Eddie in the community orchard, it’s looking better after the village’s help. Eddie confesses he can’t see the orchard getting back up to what it was. Alan tries to comfort him. Lynda spots them and says it’s good to see them hard at work. Alan is impressed with Eddie literally bolting a branch back together. Lynda laments the poetry readings Alan organised falling through. Alan leaves …"
     }
    ]
   },
