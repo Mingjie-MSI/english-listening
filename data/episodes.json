@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T03:05:50Z",
+ "updated": "2026-12-30T01:26:12Z",
  "sources": {
   "bbc6": {
    "name": "BBC 6 Minute English",
@@ -417,6 +417,17 @@
    "name": "NPR Short Wave",
    "items": [
     {
+     "id": "shortwave:f5918846-a321-4c2d-be84-9b791837f987",
+     "title": "AI looked for Planet Nine: Here’s what it found",
+     "date": "2026-12-29",
+     "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/ededd902-5a18-4fd4-bd0c-e0040af8af1c/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=ededd902-5a18-4fd4-bd0c-e0040af8af1c&feed=F0qJcgXZ&t=podcast&e=nx-s1-6088101&p=510351&d=552&size=8846151",
+     "dur": 552,
+     "link": "https://www.npr.org/2026/12/29/nx-s1-6088101/space-science-ai-planet-solar-system",
+     "desc": "We bring you two new findings all the way from space. One includes space particles traveling through you RIGHT. NOW. And how they might be able to help scientists measure soil moisture on Earth. Also: the quest for the hypothetical ninth planet in our solar system. How scientists are using AI to search for it, and what else they’re finding along the way. If you liked this episode, check out why sc…",
+     "transcript": "https://www.npr.org/transcripts/nx-s1-6088101",
+     "tx": "2b361f381e3e3a5d"
+    },
+    {
      "id": "shortwave:b6260942-09d9-4230-b7d2-f3d2a5de12e5",
      "title": "What happens to your body under anaesthesia?",
      "date": "2026-12-28",
@@ -827,16 +838,6 @@
      "link": "https://www.npr.org/2026/10/23/nx-s1-5985807/dormant-viruses-stress-immune-covid",
      "desc": "Virtually every human on Earth has a slew of different types of dormant viruses in our bodies. They are remnants of past infections and are—generally—harmless. Unless they wake up, which can be triggered by extreme stress or something that severely compromises the immune system. But now, through a unique study on the immune systems of astronauts, scientists are considering broadening their ideas a…",
      "transcript": "https://www.npr.org/transcripts/nx-s1-5985807"
-    },
-    {
-     "id": "shortwave:20bf1a4f-9c8e-4317-aa09-d1c1ffbef44e",
-     "title": "Can planting more trees make allergies worse?",
-     "date": "2026-10-21",
-     "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/db22198b-4a47-40fd-a9eb-cfb7ae81f1b3/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=db22198b-4a47-40fd-a9eb-cfb7ae81f1b3&feed=F0qJcgXZ&t=podcast&e=nx-s1-5953066&p=510351&d=700&size=11201394",
-     "dur": 700,
-     "link": "https://www.npr.org/2026/10/21/nx-s1-5953066/fall-allergies-pollen-trees-asthma",
-     "desc": "Trees provide shade and clean air in congested cities, so planting more of them seems like a straightforward solution. But trees also produce a natural pollutant— pollen. In this episode, producer Juan Diego Ramirez reports on the link between growing urban canopies and allergy exposure, and what you can do to protect yourself. Interested in more health stories? Email us your question at shortwave…",
-     "transcript": "https://www.npr.org/transcripts/nx-s1-5953066"
     }
    ]
   },
@@ -1159,6 +1160,17 @@
   "ted": {
    "name": "TED Talks Daily",
    "items": [
+    {
+     "id": "ted:6b241bb0da3f9ce27dbb720c",
+     "title": "The rising cost of dissent in America | Miles Taylor (re-release)",
+     "date": "2026-12-29",
+     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b241bb0da3f9ce27dbb720c/media.mp3",
+     "dur": 1317,
+     "link": "https://go.ted.com/milestaylor",
+     "desc": "Former senior US national security official Miles Taylor shares a personal account that raises a broader civic concern: the growing cost of dissent in American public life. Drawing on his experience inside government and living the consequences of speaking openly, he says that the real threat to US democracy isn't the politicians or hard-liners — it's the two-thirds of Americans who don’t speak up…",
+     "transcript": "https://www.ted.com/talks/miles_taylor_the_rising_cost_of_dissent_in_america_oct_2026/transcript",
+     "tx": "e18cf4e35d0cf036"
+    },
     {
      "id": "ted:6b2416b3da3f9ce27dbb720b",
      "title": "Is AI turning us all into the same person? | Sandra Matz (re-release)",
@@ -1577,17 +1589,6 @@
      "desc": "Union electrician Tonya Hicks is one of very few women in her trade, and for years she had to fight people’s assumptions just to do her job. Then one day at a steel mill, her crew put their own work on the line for her. Drawing on more than two decades running her own contracting company, she shows how today’s skilled-labor shortage opens a crucial window to decide who gets trained and hired to bu…",
      "transcript": null,
      "tx": "427b337da2673511"
-    },
-    {
-     "id": "ted:6b045e0af068e148d201778b",
-     "title": "Why government is slow — and how to fix it | Li Hongyi",
-     "date": "2026-11-23",
-     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b045e0af068e148d201778b/media.mp3",
-     "dur": 570,
-     "link": "https://go.ted.com/LiHongyi",
-     "desc": "Government is slow at solving problems — and technologist Li Hongyi wants to fix that. In a quick talk, he introduces his experimental team in the Singaporean government, which visits schools, hospitals, fire stations and communities with one goal: to find problems and prototype solutions. Check out some real-world examples that prove government can be faster, cheaper and more effective. Hosted on…",
-     "transcript": null,
-     "tx": "399bdfee61960385"
     }
    ]
   },
@@ -2293,6 +2294,16 @@
    "name": "All Ears English",
    "items": [
     {
+     "id": "allears:da9b9550-f2cc-11f1-a6ef-4f74789959f6",
+     "title": "AEE 2747: Get Fired Up About Your English",
+     "date": "2026-12-29",
+     "audio": "https://traffic.megaphone.fm/ALLE9507670375.mp3",
+     "dur": 1011,
+     "link": "https://www.allearsenglish.com/fluencyscore",
+     "desc": "Want to know your English level? Take our free English-level quiz here to find out what your current English level is.  Do you love All Ears English?  Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featur…",
+     "tx": "5ab92eae8d9e4743"
+    },
+    {
      "id": "allears:c760186c-f2cc-11f1-a833-0f6f3e8d7996",
      "title": "AEE 2746: How Much Should You Tip in the U.S.?",
      "date": "2026-12-28",
@@ -2659,21 +2670,22 @@
      "dur": 1590,
      "link": "https://www.allearsenglish.com/fluencyscore",
      "desc": "Want to know your English level? Take our free English-level quiz here to find out what your current English level is.  Do you love All Ears English?  Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featur…"
-    },
-    {
-     "id": "allears:d41b97f0-cab5-11f1-aac7-ff4501a63172",
-     "title": "AEE 2716: This is Us Breaking Down English Grammar",
-     "date": "2026-11-04",
-     "audio": "https://traffic.megaphone.fm/ALLE3455647051.mp3",
-     "dur": 1113,
-     "link": "https://www.allearsenglish.com/fluencyscore",
-     "desc": "Want to know your English level? Take our free English-level quiz here to find out what your current English level is.  Do you love All Ears English?  Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featur…"
     }
    ]
   },
   "archers": {
    "name": "BBC The Archers",
    "items": [
+    {
+     "id": "archers:urn:bbc:podcast:m0035t8c",
+     "title": "The Archers · 29/12/2026",
+     "date": "2026-12-29",
+     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0pt5hxx.mp3",
+     "dur": 791,
+     "link": "https://www.bbc.co.uk/programmes/m0035t8c",
+     "desc": "Akram has a potential solution, and George finds himself with a big decision to make",
+     "tx": "24a2a02c6d60e124"
+    },
     {
      "id": "archers:urn:bbc:podcast:m0035tvg",
      "title": "The Archers · 28/12/2026",
@@ -3056,15 +3068,6 @@
      "dur": 786,
      "link": "https://www.bbc.co.uk/programmes/m00342ln",
      "desc": "At St Stephen’s, Lynda pitches an art exhibition to Alan. She is conscious they need something to pull the village together at Christmas. Lynda realises Alan’s been looking at the Ambridge community page and at the comments written about him. Usha and Neil arrive catching half a comment, Alan tells Usha not to worry. Neil tells Alan off for allowing kids inside the church unchaperoned. Alan points…"
-    },
-    {
-     "id": "archers:urn:bbc:podcast:m003418l",
-     "title": "The Archers · 12/11/2026",
-     "date": "2026-11-12",
-     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0pm0xpf.mp3",
-     "dur": 773,
-     "link": "https://www.bbc.co.uk/programmes/m003418l",
-     "desc": "Early at Lower Loxley, Elizabeth bumps into Freddie who is leaving for work. She makes a comment about Vince’s experienced staff which bristles Freddie. At the Abattoir, Donal is looking for a solution to their excess meat from Freddie who has only left messages with a local procurement manager. Later, Freddie calls Vince with the good news, his idea has worked and Freddie has got a new contract t…"
     }
    ]
   },
