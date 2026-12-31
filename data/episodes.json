@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T01:26:12Z",
+ "updated": "2026-12-31T01:11:17Z",
  "sources": {
   "bbc6": {
    "name": "BBC 6 Minute English",
@@ -417,6 +417,17 @@
    "name": "NPR Short Wave",
    "items": [
     {
+     "id": "shortwave:22a4a0c7-5f81-4018-9e53-12b35bbb27e3",
+     "title": "What if time was just an illusion?",
+     "date": "2026-12-30",
+     "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/3259b83d-297b-4a10-a7e3-32642f3dfa8e/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=3259b83d-297b-4a10-a7e3-32642f3dfa8e&feed=F0qJcgXZ&t=podcast&e=nx-s1-6094507&p=510351&d=823&size=13178320",
+     "dur": 823,
+     "link": "https://www.npr.org/2026/12/30/nx-s1-6094507/time-clocks-atomic-collisions-expansion-universe",
+     "desc": "Time is a concept so central to our daily lives. Yet, the closer scientists look at it, the more it seems to fall apart. Time ticks by differently at sea level than it does on a mountaintop. The universe's expansion slows the passing of time. There are periods of the universe's existence where time gets twisted beyond recognition. \"And some scientists think time might not even be 'real' — or at le…",
+     "transcript": "https://www.npr.org/transcripts/nx-s1-6094507",
+     "tx": "ea33a3f6931c8970"
+    },
+    {
      "id": "shortwave:f5918846-a321-4c2d-be84-9b791837f987",
      "title": "AI looked for Planet Nine: Here’s what it found",
      "date": "2026-12-29",
@@ -429,12 +440,12 @@
     },
     {
      "id": "shortwave:b6260942-09d9-4230-b7d2-f3d2a5de12e5",
-     "title": "What happens to your body under anaesthesia?",
+     "title": "What happens to your body under anesthesia?",
      "date": "2026-12-28",
      "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/4b5b9861-1080-4c4e-bae1-478a28240c89/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=4b5b9861-1080-4c4e-bae1-478a28240c89&feed=F0qJcgXZ&t=podcast&e=nx-s1-6089098&p=510351&d=838&size=13417787",
      "dur": 838,
      "link": "https://www.npr.org/2026/12/28/nx-s1-6089098/body-medical-science-anesthesia-surgery",
-     "desc": "We’re taking a trip to the operating room… and going under. That’s right, we’re going back to a 2025 episode exploring the science of anaesthesia – with Dr. Alopi Patel as our guide. She walks us through the origins of the practice, explains the difference between different anaesthetics and tells us what’s really going on in your body when all this is occurring. If you liked this episode, check ou…",
+     "desc": "We’re taking a trip to the operating room… and going under. That’s right, we’re going back to a 2025 episode exploring the science of anesthesia – with Dr. Alopi Patel as our guide. She walks us through the origins of the practice, explains the difference between different anesthetics and tells us what’s really going on in your body when all this is occurring. If you liked this episode, check out …",
      "transcript": "https://www.npr.org/transcripts/nx-s1-6089098",
      "tx": "6dd1b676be8a0fba"
     },
@@ -828,22 +839,23 @@
      "link": "https://www.npr.org/2026/10/26/nx-s1-6005516/space-matter-universe-neutrino",
      "desc": "At the beginning of our universe, in addition to matter, there was also an equal amount of antimatter , matter's opposite. But today, there's lots more matter than antimatter. So how did that happen? Well, the answer might have to do with neutrinos, a very mysterious, elusive particle. They're incredibly difficult to catch and study because they don't really interact with anything. But a group of …",
      "transcript": "https://www.npr.org/transcripts/nx-s1-6005516"
-    },
-    {
-     "id": "shortwave:706a5fd2-0061-4311-be6a-6762da9b64a5",
-     "title": "The dormant viruses in all of us may help explain long COVID",
-     "date": "2026-10-23",
-     "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/70d14efb-5797-4acd-b8aa-a16f9e9963b9/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=70d14efb-5797-4acd-b8aa-a16f9e9963b9&feed=F0qJcgXZ&t=podcast&e=nx-s1-5985807&p=510351&d=865&size=13842477",
-     "dur": 865,
-     "link": "https://www.npr.org/2026/10/23/nx-s1-5985807/dormant-viruses-stress-immune-covid",
-     "desc": "Virtually every human on Earth has a slew of different types of dormant viruses in our bodies. They are remnants of past infections and are—generally—harmless. Unless they wake up, which can be triggered by extreme stress or something that severely compromises the immune system. But now, through a unique study on the immune systems of astronauts, scientists are considering broadening their ideas a…",
-     "transcript": "https://www.npr.org/transcripts/nx-s1-5985807"
     }
    ]
   },
   "planetmoney": {
    "name": "NPR Planet Money",
    "items": [
+    {
+     "id": "planetmoney:0ea9cc4c-b99a-479d-9f54-31b161890625",
+     "title": "The Rest of the Story, 2026",
+     "date": "2026-12-30",
+     "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/9b152b4e-99d9-46ef-8c84-dd8b86d30917/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=9b152b4e-99d9-46ef-8c84-dd8b86d30917&feed=hvWWWzRv&t=podcast&e=nx-s1-6095514&p=510289&d=2047&size=32757618",
+     "dur": 2047,
+     "link": "https://www.npr.org/2026/12/30/nx-s1-6095514/dan-ariely-epstein-ken-jouppi-supreme-court-helium-shortage",
+     "desc": "Here’s the link to donate Out with the old, in with the new, right? Drop bad habits, make resolutions? Well, the thing about news stories is that they’re a little harder to leave behind. They don’t end when the credits roll. They keep going. That's why, at the end of each year, we check in with our stories from the previous year and beyond. We call this tradition \"The Rest of the Story.\" We bring …",
+     "transcript": "https://www.npr.org/transcripts/nx-s1-6095514",
+     "tx": "69ac1bf4990e8f46"
+    },
     {
      "id": "planetmoney:e3c07369-a98a-4c90-a9fe-5cbfb4be51de",
      "title": "The most economic holiday movie (Classic)",
@@ -1144,22 +1156,23 @@
      "link": "https://www.npr.org/2026/09/18/nx-s1-5974101/dominos-pizza-tracker-labor-illusion",
      "desc": "Did a pizza restaurant’s humble status page change how we wait forever? When you order a Lyft or Uber, you get texts every few minutes about your car approaching and arriving. When you have a package coming, you get a notification when it’s shipped, when it’s en route, and when it’s out for delivery. Why do so many companies send these constant updates? We have a theory: It’s because of Domino’s. …",
      "transcript": "https://www.npr.org/transcripts/nx-s1-5974101"
-    },
-    {
-     "id": "planetmoney:1dadb75e-d29b-400a-bb49-f6df18e28213",
-     "title": "How investing is getting riskier (Two Indicators)",
-     "date": "2026-09-16",
-     "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/b0b5534c-b76f-4eae-9704-7ad3815db5fe/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=b0b5534c-b76f-4eae-9704-7ad3815db5fe&feed=hvWWWzRv&t=podcast&e=nx-s1-5970391&p=510289&d=1085&size=17367127",
-     "dur": 1085,
-     "link": "https://www.npr.org/2026/09/16/nx-s1-5970391/margin-calls-sports-betting-investing",
-     "desc": "Margin borrowing and sports gambling “investments” are both on the rise! Today on the show, two stories from Planet Money’s daily podcast The Indicator about the ways investing is changing, and getting riskier. According to one study, more than half of Gen Zers are using investment dollars for sports gambling. On average, this is not a smart strategy for the long term. It might be that sports bett…",
-     "transcript": "https://www.npr.org/transcripts/nx-s1-5970391"
     }
    ]
   },
   "ted": {
    "name": "TED Talks Daily",
    "items": [
+    {
+     "id": "ted:6b241d524a4890356c910f50",
+     "title": "Can you picture things in your mind? I can't | Alex Rosenthal (re-release)",
+     "date": "2026-12-30",
+     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b241d524a4890356c910f50/media.mp3",
+     "dur": 620,
+     "link": "https://go.ted.com/alexrosenthal26",
+     "desc": "Picture this: a rocket ship crash-lands on a planet, and an alien approaches the spacecraft. What do you see in your mind when you visualize this scene? For Alex Rosenthal (and many others), the answer is: absolutely nothing. Exploring the fascinating science of aphantasia, or the inability to generate mental images, he shows why our minds are much more different than we think. (This episode origi…",
+     "transcript": "https://www.ted.com/talks/alex_rosenthal_can_you_picture_things_in_your_mind_i_can_t/transcript",
+     "tx": "96cab86890cdbf35"
+    },
     {
      "id": "ted:6b241bb0da3f9ce27dbb720c",
      "title": "The rising cost of dissent in America | Miles Taylor (re-release)",
@@ -1578,17 +1591,6 @@
      "desc": "Language is central to nearly every moment of our lives, yet researchers know surprisingly little about how it works. Using AI models as a new kind of lab for studying how humans learn language, computational cognitive scientist Jennifer Hu shows where machines succeed, where they stumble — and what those results reveal about our own minds. Hosted on Acast. See acast.com/privacy for more informati…",
      "transcript": null,
      "tx": "d95cd4fe0aaff109"
-    },
-    {
-     "id": "ted:6b0461613ec60db8fc5cfeba",
-     "title": "The skilled workers that the economy is overlooking | Tonya Hicks",
-     "date": "2026-11-24",
-     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b0461613ec60db8fc5cfeba/media.mp3",
-     "dur": 868,
-     "link": "https://go.ted.com/TonyaHicks",
-     "desc": "Union electrician Tonya Hicks is one of very few women in her trade, and for years she had to fight people’s assumptions just to do her job. Then one day at a steel mill, her crew put their own work on the line for her. Drawing on more than two decades running her own contracting company, she shows how today’s skilled-labor shortage opens a crucial window to decide who gets trained and hired to bu…",
-     "transcript": null,
-     "tx": "427b337da2673511"
     }
    ]
   },
@@ -1870,6 +1872,17 @@
   "lifekit": {
    "name": "NPR Life Kit",
    "items": [
+    {
+     "id": "lifekit:cb1bfe42-d82c-4a01-96a5-d81f2dfda689",
+     "title": "How to drink less this January",
+     "date": "2026-12-30",
+     "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510338/npr.simplecastaudio.com/8ae5a040-e346-4b89-ba6b-625f91f1fbd4/episodes/2ed75f9d-d1ba-4169-95c7-1935339261a1/audio/128/default.mp3?awCollectionId=8ae5a040-e346-4b89-ba6b-625f91f1fbd4&awEpisodeId=2ed75f9d-d1ba-4169-95c7-1935339261a1&feed=XkY2SBZJ&t=podcast&e=nx-s1-6088976&p=510338&d=1145&size=18328809",
+     "dur": 1145,
+     "link": "https://www.npr.org/2026/12/30/nx-s1-6088976/how-to-drink-less-this-january",
+     "desc": "If you want to drink less or give up alcohol completely, it’s natural to feel scared or anxious at first. What do you do at parties? What if people think you’re boring? And how can you deal with temptation? Casey Davidson, sobriety coach and host of the Hello Someday podcast, has tips for those starting a sobriety journey. And she argues that everyone would benefit from an evaluation of when and h…",
+     "transcript": "https://www.npr.org/transcripts/nx-s1-6088976",
+     "tx": "151940d421d4eee2"
+    },
     {
      "id": "lifekit:b2e5f5a6-3887-46ac-b8ae-6d620caa70e9",
      "title": "2027 is around the corner. Why don’t you try again?",
@@ -2277,22 +2290,22 @@
      "link": "https://www.npr.org/2026/09/29/nx-s1-5983674/worried-youre-being-overcharged-when-shopping-online-listen-to-this",
      "desc": "When shopping online, you and another person could be buying the exact same item, and you'll pay more because of who you are, where you are and your purchase history. In this episode of Life Kit, author Lindsay Owens shares tips from her new book Gouged on how to avoid getting ripped off by surveillance pricing — and get a fair price. Follow us on Instagram: @nprlifekit Sign up for our newsletter …",
      "transcript": "https://www.npr.org/transcripts/nx-s1-5983674"
-    },
-    {
-     "id": "lifekit:b391807f-2d3f-4866-8b4e-e083728a42d9",
-     "title": "A head-to-toe check in for your health",
-     "date": "2026-09-28",
-     "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510338/npr.simplecastaudio.com/8ae5a040-e346-4b89-ba6b-625f91f1fbd4/episodes/bcb8b7de-dfe5-4578-9e52-ade7ba295687/audio/128/default.mp3?awCollectionId=8ae5a040-e346-4b89-ba6b-625f91f1fbd4&awEpisodeId=bcb8b7de-dfe5-4578-9e52-ade7ba295687&feed=XkY2SBZJ&t=podcast&e=nx-s1-5978933&p=510338&d=1374&size=21991802",
-     "dur": 1374,
-     "link": "https://www.npr.org/2026/09/28/nx-s1-5978933/a-head-to-toe-check-in-for-your-health",
-     "desc": "Fall is officially here. Why not use this new season as a chance to check in with your health? This episode of Life Kit, medical professionals share advice to help you care for your ears, eyes, teeth, feet and skin. We hope these tips leave you feeling healthy and strong. This episode was originally published on Sept. 4, 2025. Follow us on Instagram: @nprlifekit Sign up for our newsletter here. Ha…",
-     "transcript": "https://www.npr.org/transcripts/nx-s1-5978933"
     }
    ]
   },
   "allears": {
    "name": "All Ears English",
    "items": [
+    {
+     "id": "allears:f21361ae-f2cc-11f1-aa7f-ef5173f6fcea",
+     "title": "AEE 2748: Pushy, Handy, Cinnamony: Can You Add \"-y\" to Any Word?",
+     "date": "2026-12-30",
+     "audio": "https://traffic.megaphone.fm/ALLE3639221966.mp3",
+     "dur": 1115,
+     "link": "https://www.allearsenglish.com/fluencyscore",
+     "desc": "Want to know your English level? Take our free English-level quiz here to find out what your current English level is.  Do you love All Ears English?  Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featur…",
+     "tx": "dea7bf0faabc8caa"
+    },
     {
      "id": "allears:da9b9550-f2cc-11f1-a6ef-4f74789959f6",
      "title": "AEE 2747: Get Fired Up About Your English",
@@ -2661,21 +2674,22 @@
      "dur": 1191,
      "link": "https://www.allearsenglish.com/fluencyscore",
      "desc": "Want to know your English level? Take our free English-level quiz here to find out what your current English level is.  Do you love All Ears English?  Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featur…"
-    },
-    {
-     "id": "allears:90ef2be4-cabb-11f1-9558-13c8c2a31f3b",
-     "title": "AEE 2717: Are These English Phrases Condescending?",
-     "date": "2026-11-05",
-     "audio": "https://traffic.megaphone.fm/ALLE2580221597.mp3",
-     "dur": 1590,
-     "link": "https://www.allearsenglish.com/fluencyscore",
-     "desc": "Want to know your English level? Take our free English-level quiz here to find out what your current English level is.  Do you love All Ears English?  Try our other podcasts here: Business English Podcast: Improve your Business English with 3 episodes per week, featuring Lindsay, Michelle, and Aubrey IELTS Energy Podcast: Learn IELTS from a former Examiner and achieve your Band 7 or higher, featur…"
     }
    ]
   },
   "archers": {
    "name": "BBC The Archers",
    "items": [
+    {
+     "id": "archers:urn:bbc:podcast:m0035t8r",
+     "title": "The Archers · 30/12/2026",
+     "date": "2026-12-30",
+     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0pt5hzq.mp3",
+     "dur": 783,
+     "link": "https://www.bbc.co.uk/programmes/m0035t8r",
+     "desc": "Kirsty makes introductions, and Azra considers a surprise suggestion.",
+     "tx": "d32e1af16d9050d3"
+    },
     {
      "id": "archers:urn:bbc:podcast:m0035t8c",
      "title": "The Archers · 29/12/2026",
@@ -3059,15 +3073,6 @@
      "dur": 778,
      "link": "https://www.bbc.co.uk/programmes/m00349my",
      "desc": "As people assemble for church, Rex pulls over to talk to Natasha. Martyn Gisbon has revealed the tree was Rewilding’s responsibility to Kirsty who was fuming and knocking on doors. Natasha offers to help talk to her. Alan is happy with the turnout of supporters today. Whilst Alan goes to sort prayer books, Natasha asks what’s the truth as she’s heard rumours she wants to correct. Harrison simply s…"
-    },
-    {
-     "id": "archers:urn:bbc:podcast:m00342ln",
-     "title": "The Archers · 13/11/2026",
-     "date": "2026-11-13",
-     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0pm1fb4.mp3",
-     "dur": 786,
-     "link": "https://www.bbc.co.uk/programmes/m00342ln",
-     "desc": "At St Stephen’s, Lynda pitches an art exhibition to Alan. She is conscious they need something to pull the village together at Christmas. Lynda realises Alan’s been looking at the Ambridge community page and at the comments written about him. Usha and Neil arrive catching half a comment, Alan tells Usha not to worry. Neil tells Alan off for allowing kids inside the church unchaperoned. Alan points…"
     }
    ]
   },
