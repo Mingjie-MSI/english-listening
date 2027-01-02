@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T01:29:17Z",
+ "updated": "2027-01-02T01:23:55Z",
  "sources": {
   "bbc6": {
    "name": "BBC 6 Minute English",
@@ -418,6 +418,17 @@
    "name": "NPR Short Wave",
    "items": [
     {
+     "id": "shortwave:c1f0d640-5a0b-44f9-9167-e9e60c13a150",
+     "title": "Why big numbers break our brains",
+     "date": "2027-01-01",
+     "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/e8d674de-897e-47d5-9966-b7d99eaf6e63/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=e8d674de-897e-47d5-9966-b7d99eaf6e63&feed=F0qJcgXZ&t=podcast&e=nx-s1-6088129&p=510351&d=691&size=11060916",
+     "dur": 691,
+     "link": "https://www.npr.org/2027/01/01/nx-s1-6088129/how-many-math-brain-human-numbers",
+     "desc": "Happy New Year, Short Wavers! A standard year is 365 days, 8,760 hours, or 525,600 minutes… and in honor of THIS year, 2027, we’re wrapping our heads around big numbers. This episode originally aired in 2024, when educational neuroscientist Elizabeth Toomarian chatted with us about why our brains are so bad at comprehending large quantities – like national debt and the size of the universe. We get…",
+     "transcript": "https://www.npr.org/transcripts/nx-s1-6088129",
+     "tx": "7bb0b2c55e294060"
+    },
+    {
      "id": "shortwave:22a4a0c7-5f81-4018-9e53-12b35bbb27e3",
      "title": "What if time was just an illusion?",
      "date": "2026-12-30",
@@ -830,22 +841,23 @@
      "link": "https://www.npr.org/2026/10/27/nx-s1-6012707/elizabeth-holmes-nathan-fielder-documentary-analysis",
      "desc": "It feels like everyone we know is talking about the new documentary You Can See Everything. It tracks the effort of comedian and documentarian Nathan Fielder to suss out how deceptive Elizabeth Holmes, disgraced founder of the company Theranos, is. And after watching the film, we all left the theater wondering -- what could we see? How possible is it to ever really spot someone lying? So we of cou…",
      "transcript": "https://www.npr.org/transcripts/nx-s1-6012707"
-    },
-    {
-     "id": "shortwave:2996d45d-b1d9-4f9d-8969-0342b3beece4",
-     "title": "The battle between matter and antimatter",
-     "date": "2026-10-26",
-     "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/264d2592-5591-455b-b334-1f1bb38b1eb6/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=264d2592-5591-455b-b334-1f1bb38b1eb6&feed=F0qJcgXZ&t=podcast&e=nx-s1-6005516&p=510351&d=677&size=10842324",
-     "dur": 677,
-     "link": "https://www.npr.org/2026/10/26/nx-s1-6005516/space-matter-universe-neutrino",
-     "desc": "At the beginning of our universe, in addition to matter, there was also an equal amount of antimatter , matter's opposite. But today, there's lots more matter than antimatter. So how did that happen? Well, the answer might have to do with neutrinos, a very mysterious, elusive particle. They're incredibly difficult to catch and study because they don't really interact with anything. But a group of …",
-     "transcript": "https://www.npr.org/transcripts/nx-s1-6005516"
     }
    ]
   },
   "planetmoney": {
    "name": "NPR Planet Money",
    "items": [
+    {
+     "id": "planetmoney:c4af1752-b360-4e46-9418-29edfbd9aa4f",
+     "title": "AI is killing the web. What’s coming next?",
+     "date": "2027-01-01",
+     "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/16280609-9661-4b29-8092-463fb2fb89d9/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=16280609-9661-4b29-8092-463fb2fb89d9&feed=hvWWWzRv&t=podcast&e=nx-s1-6082857&p=510289&d=1594&size=25510623",
+     "dur": 1594,
+     "link": "https://www.npr.org/2027/01/01/nx-s1-6082857/ai-shopify-npr-reddit-search",
+     "desc": "The web as we know it is facing an existential threat. We talk to three businesses on the frontlines: Reddit, Shopify, and our very own NPR. A lot of people aren’t clicking through to websites anymore. They just read the AI summaries. That’s killing the business models for many companies. On top of that, companies are trying to figure out how to protect their content from being scraped by AI bots.…",
+     "transcript": "https://www.npr.org/transcripts/nx-s1-6082857",
+     "tx": "42991d3276ad4d30"
+    },
     {
      "id": "planetmoney:0ea9cc4c-b99a-479d-9f54-31b161890625",
      "title": "The Rest of the Story, 2026",
@@ -1147,22 +1159,84 @@
      "link": "https://www.npr.org/2026/09/23/nx-s1-5978114/national-debt-rogoff-dynan-red-line",
      "desc": "(Note: A version of this episode originally ran in 2024 .) $40,000,000,000,000. Four commas. Thirteen zeroes. It’s an eye-popping, almost infinite-sounding pile of money. And every time the debt passes a big round number, almost everyone asks the same question: How much debt is too much? It’s maybe the most important question in macroeconomics. It’s also surprisingly hard to answer. When two econo…",
      "transcript": "https://www.npr.org/transcripts/nx-s1-5978114"
-    },
-    {
-     "id": "planetmoney:f22761e6-409c-4d57-91d6-5d9a8cca840b",
-     "title": "The Domino’s Pizza Tracker Theory of Everything",
-     "date": "2026-09-18",
-     "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/015802bf-f8a4-4fdc-8b55-f82788d39640/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=015802bf-f8a4-4fdc-8b55-f82788d39640&feed=hvWWWzRv&t=podcast&e=nx-s1-5974101&p=510289&d=1942&size=31077025",
-     "dur": 1942,
-     "link": "https://www.npr.org/2026/09/18/nx-s1-5974101/dominos-pizza-tracker-labor-illusion",
-     "desc": "Did a pizza restaurant’s humble status page change how we wait forever? When you order a Lyft or Uber, you get texts every few minutes about your car approaching and arriving. When you have a package coming, you get a notification when it’s shipped, when it’s en route, and when it’s out for delivery. Why do so many companies send these constant updates? We have a theory: It’s because of Domino’s. …",
-     "transcript": "https://www.npr.org/transcripts/nx-s1-5974101"
     }
    ]
   },
   "ted": {
    "name": "TED Talks Daily",
    "items": [
+    {
+     "id": "ted:6b258f527a69a9a3f69cd1ed",
+     "title": "Sitting all day is killing you — here's what to do about it | Manoush Zomorodi (re-release)",
+     "date": "2027-01-01",
+     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b258f527a69a9a3f69cd1ed/media.mp3",
+     "dur": 767,
+     "link": "https://go.ted.com/manoushzomorodi26",
+     "desc": "You've heard that too much time online is bad for your mental health, but what is it doing to your body? In this energizing talk, journalist and author Manoush Zomorodi explains how tech habits (including sitting all day) affect your physical health, from making you feel exhausted to raising rates of chronic illness. With early results from a 20,000-person experiment, she shares a practical soluti…",
+     "transcript": "https://www.ted.com/talks/manoush_zomorodi_sitting_all_day_is_killing_you_here_s_what_to_do_about_it/transcript",
+     "tx": "f81256c1f98e5a1e"
+    },
+    {
+     "id": "ted:6b258f2c7a69a9a3f69cd1ec",
+     "title": "Stress resets, the ultimate mental health hack | Jenny Taitz (re-release)",
+     "date": "2027-01-01",
+     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b258f2c7a69a9a3f69cd1ec/media.mp3",
+     "dur": 816,
+     "link": "https://ted.com/podcasts",
+     "desc": "Stress is contagious — but so is calm. Psychologist Jenny Taitz explains why one stressful moment tends to snowball into the next, and shares small, immediate resets you can practice anywhere to break the spiral before it starts. (This episode originally aired in March 2026.) Hosted on Acast. See acast.com/privacy for more information.",
+     "transcript": null
+    },
+    {
+     "id": "ted:6b258f017a69a9a3f69cd1eb",
+     "title": "I taught rats to drive. They taught me to enjoy the ride | Kelly Lambert (re-release)",
+     "date": "2027-01-01",
+     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b258f017a69a9a3f69cd1eb/media.mp3",
+     "dur": 1019,
+     "link": "https://go.ted.com/kellylambert",
+     "desc": "What can happy rats teach us about human joy? Behavioral neuroscientist Kelly Lambert describes how her team trained rats to drive tiny cars to earn treats — and noticed something surprising about how effort and anticipation affect the brain. The experiment opens new questions about how reward, agency and \"behaviorceuticals\" might help build resilience and support mental health. (This episode orig…",
+     "transcript": "https://www.ted.com/talks/kelly_lambert_i_taught_rats_to_drive_they_taught_me_to_enjoy_the_ride/transcript",
+     "tx": "5c7c9833800875d3"
+    },
+    {
+     "id": "ted:6b258ed27a69a9a3f69cd1ea",
+     "title": "Why I’m obsessed with health wearables (and you should be too) | Michael Snyder | Your Body on Tech (re-release)",
+     "date": "2027-01-01",
+     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b258ed27a69a9a3f69cd1ea/media.mp3",
+     "dur": 2961,
+     "link": "https://ted.com/podcasts",
+     "desc": "Genome researcher Michael Snyder believes health wearables, such as smart watches and glucose monitors, can transform medicine, shifting from reactive to predictive. (In fact, he's such a big fan of these devices that he wears eight of them every single day.) From spotting an illness days before symptoms appear to helping prevent the onset of diabetes, learn why the future of health care may be on…",
+     "transcript": null
+    },
+    {
+     "id": "ted:6b258e867a69a9a3f69cd1e9",
+     "title": "The simple habit for a happier social life | Nicholas Epley (re-release)",
+     "date": "2027-01-01",
+     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b258e867a69a9a3f69cd1e9/media.mp3",
+     "dur": 1013,
+     "link": "https://go.ted.com/nicholasepley",
+     "desc": "We are wired for connection, and yet many of us spend most of our lives avoiding it, says behavioral scientist Nicholas Epley. Drawing on decades of research into happiness, loneliness and well-being, he reveals why we consistently underestimate how receptive others are to connecting — and invites us to seize the small moments that lead to a more social life. (This episode originally aired in May …",
+     "transcript": "https://www.ted.com/talks/nicholas_epley_the_simple_habit_for_a_happier_social_life/transcript"
+    },
+    {
+     "id": "ted:6b258e687a69a9a3f69cd1e8",
+     "title": "How play boosts your creativity and resilience | Katina Bajaj (re-release)",
+     "date": "2027-01-01",
+     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b258e687a69a9a3f69cd1e8/media.mp3",
+     "dur": 891,
+     "link": "https://ted.com/podcasts",
+     "desc": "When was the last time you just ... played? Creative health scientist Katina Bajaj thinks adults are in a \"play deprivation crisis,\" where we've replaced our fun-loving human nature with optimization and efficiency. She makes the case that play isn't a reward for productivity but rather a survival skill — and invites you to rediscover the freedom of not knowing where something will end up. (This e…",
+     "transcript": null
+    },
+    {
+     "id": "ted:6b258d417a69a9a3f69cd1e7",
+     "title": "The secret to lasting love | Eli J Finkel (re-release)",
+     "date": "2027-01-01",
+     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b258d417a69a9a3f69cd1e7/media.mp3",
+     "dur": 968,
+     "link": "https://go.ted.com/elijfinkel",
+     "desc": "Social psychologist Eli J. Finkel has spent decades studying what makes partnerships successful. In a practical talk drawing on lessons from pop culture, he explores why so many of us struggle to be true to ourselves in our relationships — and what the happiest couples do differently. (This episode originally aired in October 2026.) Hosted on Acast. See acast.com/privacy for more information.",
+     "transcript": "https://www.ted.com/talks/eli_j_finkel_the_secret_to_lasting_love/transcript"
+    },
     {
      "id": "ted:6b241f2e4a4890356c910f51",
      "title": "How I set myself free | Keke Palmer (re-release)",
@@ -1520,78 +1594,6 @@
      "desc": "When you’re looking for a new job or reevaluating your position, it can feel like your job title is what determines your value at a company. But how much do titles really matter? According to Gokul Rajaram , not much at all. Gokul is known in the tech industry as an exceptional product leader, but he’s also an expert at picking great companies to work for. In this episode of How to Get What You Wa…",
      "skip": true,
      "transcript": null
-    },
-    {
-     "id": "ted:6b0714d75f5f2316633ac0c8",
-     "title": "How to weave a cultural legacy through storytelling | Cohen Bradley (re-release)",
-     "date": "2026-11-28",
-     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b0714d75f5f2316633ac0c8/media.mp3",
-     "dur": 794,
-     "link": "https://audiocollective.ted.com/",
-     "desc": "\"I think of legacy as the weaving together of our stories passed on as a whole,\" says Haida storyteller Cohen Bradley. Highlighting the significance of potlatch ceremonies (or gift-giving feasts) and other Indigenous traditions of the Haida Nation, Bradley shares why we all should prioritize our collective legacies -- and how they live on through the stories we tell. Hosted on Acast. See acast.com…",
-     "transcript": null,
-     "tx": "2004f1cc006da396"
-    },
-    {
-     "id": "ted:6b05d68657045eccfdcd6ecc",
-     "title": "Want to be happy? Be grateful | David Steindl-Rast",
-     "date": "2026-11-27",
-     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b05d68657045eccfdcd6ecc/media.mp3",
-     "dur": 1005,
-     "link": "https://audiocollective.ted.com/",
-     "desc": "The one thing all humans have in common is that each of us wants to be happy, says Brother David Steindl-Rast, a monk and interfaith scholar. And happiness, he suggests, is born from gratitude. An inspiring lesson in slowing down, looking where you're going, and above all, being grateful. Hosted on Acast. See acast.com/privacy for more information.",
-     "transcript": null,
-     "tx": "e05cbdd79cc38b80"
-    },
-    {
-     "id": "ted:6b05d6f557045eccfdcd6ecd",
-     "title": "Why thinking about death helps you live a better life | Alua Arthur (re-release)",
-     "date": "2026-11-27",
-     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b05d6f557045eccfdcd6ecd/media.mp3",
-     "dur": 1247,
-     "link": "https://audiocollective.ted.com/",
-     "desc": "As a death doula, or someone who supports dying people and their loved ones, Alua Arthur spends a lot of time thinking about the end of life. In a profound talk that examines our brief, perfectly human time on this planet, she asks us to look at our lives through the lens of our deaths in seeking to answer the question: \"What must I do to be at peace with myself so that I may live presently and di…",
-     "transcript": null
-    },
-    {
-     "id": "ted:6b05d60657045eccfdcd6ecb",
-     "title": "How gratitude rewires your brain | Christina Costa (re-release)",
-     "date": "2026-11-27",
-     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b05d60657045eccfdcd6ecb/media.mp3",
-     "dur": 807,
-     "link": "https://audiocollective.ted.com/",
-     "desc": "When a psychologist who studies well-being ends up with a brain tumor, what happens when she puts her own research into practice? Christina Costa goes beyond the \"fight\" narrative of cancer — or any formidable personal journey — to highlight the brain benefits of an empowering alternative to fostering resilience in the face of unexpected challenges: gratitude. Hosted on Acast. See acast.com/privac…",
-     "transcript": null
-    },
-    {
-     "id": "ted:6b05d776ee05a70a1cd339f8",
-     "title": "How acts of kindness sparked a global movement | Asha Curran (re-release)",
-     "date": "2026-11-27",
-     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b05d776ee05a70a1cd339f8/media.mp3",
-     "dur": 903,
-     "link": "https://audiocollective.ted.com/",
-     "desc": "\"We underestimate the power of our own generous actions,\" says Asha Curran, CEO of the global generosity movement GivingTuesday. Sharing stories of people making a difference through simple acts of kindness, she shows how generosity, even in its simplest forms, can be a transformative force — and explains why we all benefit from a world grounded in giving. Hosted on Acast. See acast.com/privacy fo…",
-     "transcript": null
-    },
-    {
-     "id": "ted:6b06093572d1cc0de1586165",
-     "title": "The profound power of gratitude and \"living eulogies\" | Andrea Driessen (re-release)",
-     "date": "2026-11-27",
-     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b06093572d1cc0de1586165/media.mp3",
-     "dur": 903,
-     "link": "https://audiocollective.ted.com/",
-     "desc": "Why do we often wait so long to recognize each other's gifts? Why are the truest compliments for the people we love often said only after they're no longer around to hear and savor them? Andrea Driessen makes the case for writing eulogies for the living, sharing the power of \"Gracenotes\" to offer connection on a deeper level and dispel any regrets of waiting until a loved one's death to appreciate…",
-     "transcript": null
-    },
-    {
-     "id": "ted:6b05afcc7eeadadee4f9e424",
-     "title": "Why you should share a recipe with a stranger | Anuj Gupta",
-     "date": "2026-11-26",
-     "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b05afcc7eeadadee4f9e424/media.mp3",
-     "dur": 1740,
-     "link": "https://go.ted.com/AnujGupta",
-     "desc": "Can we eat our way to a stronger democracy? Civic leader Anuj Gupta believes that food is one of our last common denominators. Drawing on a decade spent bringing together strangers for shared meals, he explains how the stories and memories behind our recipes can bridge divides that seem insurmountable. Hosted on Acast. See acast.com/privacy for more information.",
-     "transcript": null
     }
    ]
   },
@@ -1873,6 +1875,17 @@
   "lifekit": {
    "name": "NPR Life Kit",
    "items": [
+    {
+     "id": "lifekit:06fcd6e4-80c2-47d2-958d-c13f764346de",
+     "title": "Trying to make a resolution stick? Consider your surroundings",
+     "date": "2027-01-01",
+     "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510338/npr.simplecastaudio.com/8ae5a040-e346-4b89-ba6b-625f91f1fbd4/episodes/9603b0da-d268-4ed8-8e9d-d9071d77aecc/audio/128/default.mp3?awCollectionId=8ae5a040-e346-4b89-ba6b-625f91f1fbd4&awEpisodeId=9603b0da-d268-4ed8-8e9d-d9071d77aecc&feed=XkY2SBZJ&t=podcast&e=nx-s1-6096524&p=510338&d=1137&size=18197151",
+     "dur": 1137,
+     "link": "https://www.npr.org/2027/01/01/nx-s1-6096524/trying-to-make-a-resolution-stick-consider-your-surroundings",
+     "desc": "If you’re setting a new goal or picking up an old hobby again in 2027, you’ll likely encounter obstacles and setbacks. But that doesn’t mean you should give up. Whatever your goal, psychologist Angela Duckworth has this tip: change your environment. Research shows that reaching your goals isn’t just about willpower—it’s also about your physical space and the people around you. Sign up for Life Kit…",
+     "transcript": "https://www.npr.org/transcripts/nx-s1-6096524",
+     "tx": "eb6de006d89789d7"
+    },
     {
      "id": "lifekit:cb1bfe42-d82c-4a01-96a5-d81f2dfda689",
      "title": "How to drink less this January",
@@ -2281,16 +2294,6 @@
      "link": "https://www.npr.org/2026/10/01/nx-s1-5986354/theres-still-time-to-reach-your-2026-money-goals",
      "desc": "Companies look at their financial picture on a quarterly basis. We can do the same for our personal finances. In this episode, how to do a financial check-in ahead of Q4. CBS News business analyst Jill Schlesinger says it's not too late to get back on track with your money goals and set yourself up for success in 2027. Follow us on Instagram: @nprlifekit Sign up for our newsletter here. Have an ep…",
      "transcript": "https://www.npr.org/transcripts/nx-s1-5986354"
-    },
-    {
-     "id": "lifekit:e745e5ce-7cd4-48bc-b55d-2a44104d8100",
-     "title": "Worried you’re being overcharged when shopping online? Listen to this",
-     "date": "2026-09-29",
-     "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510338/npr.simplecastaudio.com/8ae5a040-e346-4b89-ba6b-625f91f1fbd4/episodes/0942c6f1-f32a-43d0-976c-f60541028943/audio/128/default.mp3?awCollectionId=8ae5a040-e346-4b89-ba6b-625f91f1fbd4&awEpisodeId=0942c6f1-f32a-43d0-976c-f60541028943&feed=XkY2SBZJ&t=podcast&e=nx-s1-5983674&p=510338&d=1390&size=22254698",
-     "dur": 1390,
-     "link": "https://www.npr.org/2026/09/29/nx-s1-5983674/worried-youre-being-overcharged-when-shopping-online-listen-to-this",
-     "desc": "When shopping online, you and another person could be buying the exact same item, and you'll pay more because of who you are, where you are and your purchase history. In this episode of Life Kit, author Lindsay Owens shares tips from her new book Gouged on how to avoid getting ripped off by surveillance pricing — and get a fair price. Follow us on Instagram: @nprlifekit Sign up for our newsletter …",
-     "transcript": "https://www.npr.org/transcripts/nx-s1-5983674"
     }
    ]
   },
@@ -2683,6 +2686,16 @@
    "name": "BBC The Archers",
    "items": [
     {
+     "id": "archers:urn:bbc:podcast:m0035tzl",
+     "title": "The Archers · 01/01/2027",
+     "date": "2027-01-01",
+     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0pt5tq2.mp3",
+     "dur": 781,
+     "link": "https://www.bbc.co.uk/programmes/m0035tzl",
+     "desc": "Writer: Sarah McDonald Hughes Director: Peter Leslie Wild Editor: Jeremy Howe Josh Archer … Sam Wilkinson Neil Carter … Brian Hewlett Martyn Gibson … Jon Glover Amber Gordon … Olivia Bernstone Clarrie Grundy … Heather Bell Eddie Grundy … Trevor Harrison Ed Grundy … Barry Farrimond George Grundy … Angus Stobie Keira Grundy … Mollie Kruczek Tracy Horrobin … Susie Riddell Akram Malik … Asif Khan Azra…",
+     "tx": "8097448a5f5bc496"
+    },
+    {
      "id": "archers:urn:bbc:podcast:m0035tz6",
      "title": "The Archers · 31/12/2026",
      "date": "2026-12-31",
@@ -3067,15 +3080,6 @@
      "dur": 777,
      "link": "https://www.bbc.co.uk/programmes/m00349g9",
      "desc": "Denise calls Pip about the concerns with Lower Loxley’s Cotswold sheep. Pip arrives at the rare breeds to the good news that only two sheep are affected and just need antibiotic spray. Denise tries to subtly ask if Brookfield are considering ending the contract with Lovell James. Pip admits that they are checking with other vets after the price hike. Fallon arrives for work and checks if everythin…"
-    },
-    {
-     "id": "archers:urn:bbc:podcast:m00349fx",
-     "title": "The Archers · 16/11/2026",
-     "date": "2026-11-16",
-     "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/p0pmdqmk.mp3",
-     "dur": 790,
-     "link": "https://www.bbc.co.uk/programmes/m00349fx",
-     "desc": "Beth is keeping Vince company as she talks about Elizabeth and tells Vince he has a keeper. The pair of them visited the spinal centre and liked it, but Vince just wants a date to move. All of Vince’s daughters are there for him but it helps having Elizabeth too. He asks about Beth’s time in Canada. Beth asks if he’s going to sue over the tree. Vince takes his fourth work call as he confesses Fred…"
     }
    ]
   },
